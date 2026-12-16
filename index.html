@@ -222,6 +222,29 @@ nav.tabs a span{position:relative}
 .s-fab{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:99px;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:40}
 @media (max-width:980px){.s-cats{grid-template-columns:repeat(4,minmax(0,1fr))}.s-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.s-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.s-app{grid-template-columns:1fr}.s-nav{display:none}}
 @media (max-width:640px){.s-wrap{padding:0 16px}.s-head .s-wrap{height:60px;gap:10px}.s-head .s-btn{min-height:42px;padding:0 14px;font-size:14px}.s-logo b{display:none}.s-hero{min-height:520px}.s-hero p{font-size:16px}.s-stats{gap:22px}.s-stats b{font-size:22px}.s-promo,.s-grid,.s-steps{grid-template-columns:1fr}.s-cats{grid-template-columns:repeat(2,minmax(0,1fr))}.s-sec{padding:52px 0}.s-cta{padding:28px}.s-foot .cols{grid-template-columns:1fr}.s-foot .credits{columns:1}.s-phone{display:none}}
+.s-head{position:sticky;top:0}
+.s-tabs{background:#fff;border-bottom:1px solid var(--line)}
+.s-tabs .s-wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;height:56px;align-items:stretch}
+.s-tabs .s-wrap::-webkit-scrollbar{display:none}
+.s-tabs a{flex:none;display:flex;align-items:center;gap:8px;padding:0 16px;color:var(--mute);font-weight:600;font-size:15px;text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
+.s-tabs a:hover{color:var(--navy);background:var(--ivory)}
+.s-tabs a.on{color:var(--navy);border-bottom-color:var(--gold)}
+.s-tabs a.on svg{color:var(--gold)}
+.s-panel{min-height:60vh}
+@media (prefers-reduced-motion:no-preference){.s-panel{animation:sfade .25s ease-out}@keyframes sfade{from{opacity:0;transform:translateY(6px)}}}
+.s-mini{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:22px}
+.s-mini a{border:1.5px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:6px;background:#fff}
+.s-mini a:hover{border-color:var(--gold);box-shadow:0 6px 18px rgba(8,28,53,.08)}
+.s-mini b{font:700 16px Montserrat;color:var(--navy)}.s-mini span{font-size:13px;color:var(--mute)}
+.s-qgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.s-qc{background:var(--ivory);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:4px;border-top:4px solid var(--gold)}
+.s-qc span{font-size:13px;color:var(--mute);font-weight:600}.s-qc b{font:800 24px Montserrat;color:var(--navy)}.s-qc em{font-style:normal;font-size:12px;color:var(--mute)}
+.s-qnote{margin-top:24px;background:var(--navy);color:#fff;border-radius:20px;padding:26px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.s-qnote h3{color:var(--goldl);font-size:18px;margin-bottom:6px}.s-qnote p{color:#C4CEDB;max-width:640px}.s-qnote .s-btn.navy{background:#fff;color:var(--navy)}
+.s-contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.s-contact div{border:1.5px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:4px}.s-contact b{font:700 16px Montserrat;color:var(--navy);margin-top:6px}.s-contact span{color:var(--mute);font-size:14px}.s-contact a{color:var(--goldt);font-weight:700}
+@media (max-width:980px){.s-mini{grid-template-columns:repeat(2,minmax(0,1fr))}.s-qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.s-tabs .s-wrap{height:50px}.s-tabs a{padding:0 12px;font-size:14px}.s-tabs a svg{display:none}.s-contact{grid-template-columns:1fr}.s-qgrid{grid-template-columns:1fr 1fr}.s-qc b{font-size:19px}}
 </style>
 </head>
 <body>
@@ -248,6 +271,8 @@ const ICON = {
   heart:'M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z',
   chat:'M4 20l1.3-4A8 8 0 1 1 8 18.7z',
   check:'M5 12l4 4 10-10',
+  grid:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',
+  chart:'M4 20V10M10 20V4M16 20v-8M22 20H2',
   cart:'M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6.2M9 19.5h.01M17 19.5h.01',
   truck:'M3 6h11v10H3zM14 10h4l3 3v3h-7M7 19.5h.01M17 19.5h.01'
 };
@@ -387,41 +412,54 @@ const sCard = (it) => `<article class="s-card"><a class="im" href="#anuncio-${it
   <div class="pr">${it.preco ? 'Preço por ' + it.un : 'Preço'}<b>${it.preco ? brl(it.preco) : 'Sob consulta'}</b></div>
   <div class="ac"><a class="s-btn navy" href="#anuncio-${it.id}">Ver anúncio</a><a class="s-btn wa" href="${waLink(`Olá! Vi no site da Nortgen o anúncio "${it.t}" (${it.cidade}-${it.uf}). Pode me passar mais informações?`)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} WhatsApp</a></div>
   <span class="cr">${credTxt(it.foto)}</span></div></article>`;
+const STABS = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['como','Como funciona','check'],['contato','Contato','chat']];
+const QSRC = ['Canal Rural / CEPEA','Agrolink','CEPEA / Compre Rural','Compre Rural','Canal Rural / CEPEA','Agrolink','Compre Rural / Scot'];
 function siteHTML() {
+  const tab = STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio';
   const sf = S.sf || 'todos', all = L.filter(it => sfMatch(it, sf)), shown = S.sfAll ? all : all.slice(0, 9);
   const nCat = (k) => L.filter(it => { const c = S.cat; S.cat = k; const r = inCat(it); S.cat = c; return r; }).length;
-  return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#site"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
-    <nav class="s-nav" aria-label="Seções do site"><a href="#s-vitrine" data-scroll="s-vitrine">Vitrine</a><a href="#s-cats" data-scroll="s-cats">Categorias</a><a href="#s-como" data-scroll="s-como">Como funciona</a><a href="#cadastro">Pré-cadastro</a></nav>
-    <a class="s-btn gold" href="#inicio">Abrir o app</a></div></header>
-  <section class="s-hero"><img src="fotos/hero-boiada.jpg" alt="Boiada Nelore sendo conduzida por vaqueiro a cavalo"><div class="s-wrap">
-    <span class="s-kick">Central Genética de Doadoras · Marketplace do agro</span>
-    <h1>Genética Boran e o agro do semiárido na palma da mão</h1>
-    <p>Animais, silagem, palma, feno, insumos, máquinas e serviços rurais. Compre da Central Nortgen ou de vendedores validados, com frete estimado e contato direto pelo WhatsApp.</p>
-    <div class="s-ctas"><a class="s-btn gold" href="#s-vitrine" data-scroll="s-vitrine">Explorar vitrine</a><a class="s-btn line" href="#inicio">Abrir o app</a></div>
-    <div class="s-stats"><div><b>${L.length}</b><span>anúncios demonstrativos</span></div><div><b>${TILES.length}</b><span>categorias</span></div><div><b>R$ 395/@</b><span>arroba CEPEA · 11/12/2026</span></div><div><b>Brasil</b><span>busca por região</span></div></div>
-  </div></section>
-  <section class="s-quotes" aria-label="Cotações de referência"><div class="s-wrap"><h3>Cotações de referência</h3>${QUOTES.map(([l, v, d]) => `<div class="s-q">${l}<b>${v}</b>${d}</div>`).join('')}</div></section>
-  <section class="s-sec"><div class="s-wrap"><div class="s-promo">
-    <a class="s-pc" href="#anuncio-1"><img src="fotos/boran-touro.jpg" alt="" loading="lazy"><div><small>Produtos da Central</small><strong>Genética Boran: reprodutor PO e sêmen</strong><u>Ver oferta</u></div></a>
-    <button class="s-pc" data-gocat="Silagem e alimentação animal" style="border:0;padding:0;text-align:left"><img src="fotos/silagem-bolsa.jpg" alt="" loading="lazy"><div><small>Para a seca</small><strong>Silagem, palma e feno perto de você</strong><u>Ver estoques</u></div></button>
-    <button class="s-pc" data-gocat="Máquinas e implementos" style="border:0;padding:0;text-align:left"><img src="fotos/trator.jpg" alt="" loading="lazy"><div><small>Máquinas e serviços</small><strong>Tratores, ensilagem e frete boiadeiro</strong><u>Ver anúncios</u></div></button>
-  </div></div></section>
-  <section class="s-sec alt" id="s-cats"><div class="s-wrap"><div class="s-title"><div><h2>Navegue por categoria</h2><p>Da pecuária à alimentação do rebanho: tudo o que a fazenda do semiárido precisa.</p></div></div>
-    <div class="s-cats">${TILES.map(([k, l, f]) => `<button class="s-cat" data-gocat="${esc(k)}"><img src="fotos/${f}.jpg" alt="" loading="lazy"><span>${l}<em>${nCat(k)} ${nCat(k) === 1 ? 'anúncio' : 'anúncios'}</em></span></button>`).join('')}</div></div></section>
-  <section class="s-sec" id="s-vitrine"><div class="s-wrap"><div class="s-title"><div><h2>Vitrine</h2><p>Preços de referência baseados na arroba e em cotações de mercado de 2026. Anúncios, vendedores e fotos são demonstrativos.</p></div><a class="s-btn navy" href="#buscar">Buscar com filtros</a></div>
-    <div class="s-chips" role="group" aria-label="Filtrar vitrine">${SF.map(([k, l]) => `<button class="${sf === k ? 'on' : ''}" data-sf="${esc(k)}">${l}<i>${L.filter(it => sfMatch(it, k)).length}</i></button>`).join('')}</div>
-    <div class="s-grid">${shown.map(sCard).join('')}</div>
-    ${all.length > shown.length ? `<div class="s-more"><button class="s-btn navy" data-sfall="1">Ver todos os ${all.length} anúncios</button></div>` : ''}</div></section>
-  <section class="s-sec alt" id="s-como"><div class="s-wrap"><div class="s-title"><div><h2>Como funciona</h2><p>Simples para quem compra e para quem vende.</p></div></div>
-    <div class="s-steps"><div class="s-step"><h3>Pré-cadastro</h3><p>Comprador ou vendedor informa nome, WhatsApp, cidade e interesses.</p></div><div class="s-step"><h3>Validação</h3><p>A Central confere os dados do vendedor e aprova cada anúncio antes de publicar.</p></div><div class="s-step"><h3>Carrinho e pedido</h3><p>Escolha produtos de vários vendedores, veja o frete estimado e envie o pedido.</p></div><div class="s-step"><h3>Entrega com segurança</h3><p>A Central confirma estoque, frete e pagamento. Animais viajam com GTA.</p></div></div></div></section>
-  <section class="s-sec"><div class="s-wrap s-app"><div><span class="s-kick" style="color:var(--goldt)">App Nortgen</span><h2 style="font-size:clamp(26px,3vw,36px);margin-top:8px">O marketplace inteiro no seu celular</h2>
-    <ul><li>Busca por raça, categoria, região e preço</li><li>Carrinho com frete estimado por vendedor</li><li>Pedido enviado direto para a Central pelo WhatsApp</li><li>Pré-cadastro de compradores e vendedores em 1 minuto</li></ul>
-    <div class="s-ctas"><a class="s-btn gold" href="#inicio">Abrir o app</a><a class="s-btn navy" href="#cadastro">Fazer pré-cadastro</a></div>
-    <p class="small" style="margin-top:14px">No Android: abra o app no Chrome, toque nos três pontinhos e escolha "Adicionar à tela inicial".</p></div>
-    <div class="s-phone" aria-hidden="true" inert><div>${header()}</div><div class="list">${L.filter(it => it.central).slice(0, 4).map(cardHTML).join('')}</div></div></div></div></section>
-  <section class="s-sec" style="padding-top:0"><div class="s-wrap"><div class="s-cta"><div><h2>Quer comprar ou anunciar?</h2><p>Faça seu pré-cadastro e receba as ofertas primeiro. Vendedores validados anunciam sem custo na fase de lançamento.</p></div><div class="s-ctas" style="margin:0"><a class="s-btn gold" href="#cadastro">Quero me cadastrar</a><a class="s-btn wa" href="${waLink('Olá! Vim pelo site da Nortgen e quero saber mais sobre o marketplace.')}" target="_blank" rel="noopener">${ic('chat','#fff',18)} Falar no WhatsApp</a></div></div></div></section>
+  const waBtn = (msg, label) => `<a class="s-btn wa" href="${waLink(msg)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} ${label}</a>`;
+  const title = (h, p, extra = '') => `<div class="s-title"><div><h2>${h}</h2>${p ? `<p>${p}</p>` : ''}</div>${extra}</div>`;
+  const P = {
+    inicio: () => `<section class="s-hero"><img src="fotos/hero-boiada.jpg" alt="Boiada Nelore sendo conduzida por vaqueiro a cavalo"><div class="s-wrap">
+      <span class="s-kick">Central Genética de Doadoras · Marketplace do agro</span>
+      <h1>Genética Boran e o agro do semiárido na palma da mão</h1>
+      <p>Animais, silagem, palma, feno, insumos, máquinas e serviços rurais. Compre da Central Nortgen ou de vendedores validados, com frete estimado e contato direto pelo WhatsApp.</p>
+      <div class="s-ctas"><a class="s-btn gold" href="#s-vitrine">Explorar vitrine</a><a class="s-btn line" href="#inicio">Abrir o app</a></div>
+      <div class="s-stats"><div><b>${L.length}</b><span>anúncios demonstrativos</span></div><div><b>${TILES.length}</b><span>categorias</span></div><div><b>R$ 395/@</b><span>arroba CEPEA · 11/12/2026</span></div><div><b>Brasil</b><span>busca por região</span></div></div>
+      </div></section>
+      <section class="s-sec"><div class="s-wrap">${title('Destaques', 'O que está saindo agora na Central e no marketplace.')}<div class="s-promo">
+      <a class="s-pc" href="#anuncio-1"><img src="fotos/boran-touro.jpg" alt=""><div><small>Produtos da Central</small><strong>Genética Boran: reprodutor PO e sêmen</strong><u>Ver oferta</u></div></a>
+      <button class="s-pc" data-gocat="Silagem e alimentação animal" style="border:0;padding:0;text-align:left"><img src="fotos/silagem-bolsa.jpg" alt=""><div><small>Para a seca</small><strong>Silagem, palma e feno perto de você</strong><u>Ver estoques</u></div></button>
+      <button class="s-pc" data-gocat="Máquinas e implementos" style="border:0;padding:0;text-align:left"><img src="fotos/trator.jpg" alt=""><div><small>Máquinas e serviços</small><strong>Tratores, ensilagem e frete boiadeiro</strong><u>Ver anúncios</u></div></button>
+      </div>
+      <div class="s-mini">${STABS.slice(1).map(([k, l, i]) => `<a href="#s-${k}">${ic(i, '#8A5F14', 22)}<b>${l}</b><span>${{ vitrine: L.length + ' anúncios com foto e preço', categorias: TILES.length + ' categorias do agro', cotacoes: 'Arroba, bezerro, boi magro e milho', como: 'Do pré-cadastro à entrega', contato: 'WhatsApp e pré-cadastro' }[k]}</span></a>`).join('')}</div></div></section>`,
+    vitrine: () => `<section class="s-sec"><div class="s-wrap">${title('Vitrine', 'Preços de referência baseados na arroba e em cotações de mercado de 2026. Anúncios, vendedores e fotos são demonstrativos.', '<a class="s-btn navy" href="#buscar">Buscar com filtros</a>')}
+      <div class="s-chips" role="group" aria-label="Filtrar vitrine">${SF.map(([k, l]) => `<button class="${sf === k ? 'on' : ''}" data-sf="${esc(k)}">${l}<i>${L.filter(it => sfMatch(it, k)).length}</i></button>`).join('')}</div>
+      <div class="s-grid">${shown.map(sCard).join('')}</div>
+      ${all.length > shown.length ? `<div class="s-more"><button class="s-btn navy" data-sfall="1">Ver todos os ${all.length} anúncios</button></div>` : ''}</div></section>`,
+    categorias: () => `<section class="s-sec"><div class="s-wrap">${title('Categorias', 'Da pecuária à alimentação do rebanho: tudo o que a fazenda do semiárido precisa. Toque para ver no app.')}
+      <div class="s-cats">${TILES.map(([k, l, f]) => `<button class="s-cat" data-gocat="${esc(k)}"><img src="fotos/${f}.jpg" alt=""><span>${l}<em>${nCat(k)} ${nCat(k) === 1 ? 'anúncio' : 'anúncios'}</em></span></button>`).join('')}</div></div></section>`,
+    cotacoes: () => `<section class="s-sec"><div class="s-wrap">${title('Cotações de referência', 'Valores públicos usados para formar os preços dos anúncios. Servem como referência e não substituem a negociação.')}
+      <div class="s-qgrid">${QUOTES.map(([l, v, d], i) => `<div class="s-qc"><span>${l}</span><b>${v}</b><em>${d} · ${QSRC[i]}</em></div>`).join('')}</div>
+      <div class="s-qnote"><div><h3>Como lemos a arroba</h3><p>1 arroba (@) = 15 kg de carcaça. Um boi de ~540 kg vivo rende cerca de 18 @. Com a arroba a R$ 390, o animal vale perto de R$ 7.020, que é o preço do lote de bois gordos na vitrine.</p></div><a class="s-btn navy" href="#anuncio-7">Ver lote de bois gordos</a></div></div></section>`,
+    como: () => `<section class="s-sec"><div class="s-wrap">${title('Como funciona', 'Simples para quem compra e para quem vende.')}
+      <div class="s-steps"><div class="s-step"><h3>Pré-cadastro</h3><p>Comprador ou vendedor informa nome, WhatsApp, cidade e interesses.</p></div><div class="s-step"><h3>Validação</h3><p>A Central confere os dados do vendedor e aprova cada anúncio antes de publicar.</p></div><div class="s-step"><h3>Carrinho e pedido</h3><p>Escolha produtos de vários vendedores, veja o frete estimado e envie o pedido.</p></div><div class="s-step"><h3>Entrega com segurança</h3><p>A Central confirma estoque, frete e pagamento. Animais viajam com GTA.</p></div></div>
+      <div class="s-app" style="margin-top:56px"><div><span class="s-kick" style="color:var(--goldt)">App Nortgen</span><h2 style="font-size:clamp(26px,3vw,36px);margin-top:8px">O marketplace inteiro no seu celular</h2>
+      <ul><li>Busca por raça, categoria, região e preço</li><li>Carrinho com frete estimado por vendedor</li><li>Pedido enviado direto para a Central pelo WhatsApp</li><li>Pré-cadastro de compradores e vendedores em 1 minuto</li></ul>
+      <div class="s-ctas"><a class="s-btn gold" href="#inicio">Abrir o app</a><a class="s-btn navy" href="#cadastro">Fazer pré-cadastro</a></div>
+      <p class="small" style="margin-top:14px">No Android: abra o app no Chrome, toque nos três pontinhos e escolha "Adicionar à tela inicial".</p></div>
+      <div class="s-phone" aria-hidden="true" inert><div>${header()}</div><div class="list">${L.filter(it => it.central).slice(0, 4).map(cardHTML).join('')}</div></div></div></div></section>`,
+    contato: () => `<section class="s-sec"><div class="s-wrap">${title('Contato', 'Fale com a Central ou faça seu pré-cadastro para comprar e anunciar.')}
+      <div class="s-cta"><div><h2>Quer comprar ou anunciar?</h2><p>Faça seu pré-cadastro e receba as ofertas primeiro. Vendedores validados anunciam sem custo na fase de lançamento.</p></div><div class="s-ctas" style="margin:0"><a class="s-btn gold" href="#cadastro">Quero me cadastrar</a>${waBtn('Olá! Vim pelo site da Nortgen e quero saber mais sobre o marketplace.', 'Falar no WhatsApp')}</div></div>
+      <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div><div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#entrar">Entrar no painel</a></span></div></div></div></section>`
+  };
+  return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#s-inicio"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
+    <a class="s-btn gold" href="#inicio" style="margin-left:auto">Abrir o app</a></div>
+    <nav class="s-tabs" role="tablist" aria-label="Seções do site"><div class="s-wrap">${STABS.map(([k, l, i]) => `<a role="tab" href="#s-${k}" aria-selected="${tab === k}" class="${tab === k ? 'on' : ''}">${ic(i, 'currentColor', 18)}${l}</a>`).join('')}</div></nav></header>
+  <main class="s-panel" role="tabpanel" aria-label="${(STABS.find(t => t[0] === tab) || [])[1]}">${P[tab]()}</main>
   <footer class="s-foot"><div class="s-wrap"><div class="cols"><div><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" style="width:200px;background:#fff;border-radius:12px;padding:8px"><p style="margin-top:14px;max-width:340px">Marketplace do agro da Central Genética de Doadoras Nortgen. Foco na raça Boran e na pecuária do semiárido.</p></div>
-    <div><h4>Navegação</h4><a href="#s-vitrine" data-scroll="s-vitrine">Vitrine</a><a href="#inicio">Abrir o app</a><a href="#buscar">Buscar anúncios</a><a href="#cadastro">Pré-cadastro</a><a href="#entrar">Área da Central</a></div>
+    <div><h4>Navegação</h4>${STABS.map(([k, l]) => `<a href="#s-${k}">${l}</a>`).join('')}<a href="#inicio">Abrir o app</a></div>
     <div><h4>Contato</h4><a href="${waLink('Olá! Vim pelo site da Nortgen.')}" target="_blank" rel="noopener">WhatsApp (34) 9 9797-4485</a><p style="margin-top:10px;font-size:12px">Protótipo. Anúncios, preços, vendedores e fotos são demonstrativos. Preços de referência com base em cotações públicas de 2026.</p></div></div>
     <details><summary>Créditos das fotos (licenças livres)</summary><div class="credits">${Object.entries(CRED).filter(([k]) => !['boran-touro2','hero-boiada'].includes(k)).map(([k, [a, l, u]]) => `<div><a href="${u}" target="_blank" rel="noopener">${esc(a)}</a>, ${l}</div>`).join('')}</div><p style="font-size:12px;margin-top:10px">Fotos de Wikimedia Commons e Flickr, recortadas e redimensionadas. As fotos ilustram a raça ou o produto e não mostram os itens anunciados.</p></details>
     <p style="margin-top:24px;font-size:12px">© 2026 Nortgen · Northeast Genetics</p></div></footer>
@@ -586,7 +624,7 @@ const waText = (r) => `Pré-cadastro Nortgen\nNome: ${r.nome}\nWhatsApp: ${r.wha
 function route() {
   const raw = location.hash.slice(1), isSite = !raw || raw === 'site' || raw.startsWith('s-');
   $('#site').hidden = !isSite; $('#app').hidden = isSite;
-  if (isSite) { $('#site').innerHTML = siteHTML(); document.title = 'Nortgen Marketplace'; if (raw.startsWith('s-')) setTimeout(() => document.getElementById(raw)?.scrollIntoView(), 0); return; }
+  if (isSite) { S.stab = raw.startsWith('s-') ? raw.slice(2) : 'inicio'; $('#site').innerHTML = siteHTML(); document.title = 'Nortgen Marketplace'; return; }
   const h = raw;
   const [name, arg] = h.startsWith('anuncio-') ? ['anuncio', h.slice(8)] : [h, null];
   const fn = V[name] || V.inicio;
