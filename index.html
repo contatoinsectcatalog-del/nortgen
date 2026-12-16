@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081C35">
+<title>Nortgen Marketplace</title>
+<meta name="claude:search" content="Site e aplicativo do marketplace do agro da Nortgen: vitrine com fotos de gado Boran, Nelore, Sindi, Guzerá e Gir, silagem, palma, feno, insumos, máquinas e serviços rurais, preços de referência pela arroba de 2026, carrinho com frete, pré-cadastro e painel administrativo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#081C35;--navy2:#15304F;--gold:#B37D23;--goldt:#8A5F14;--goldl:#E2BE72;--sand:#EADBC0;--ivory:#F5F2EB;--ink:#0B1A2E;--mute:#5A6577;--line:#E6E1D6;--ok:#1E5C38;--okbg:#E8F1EA;--wa:#1FA855}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:#DCD3C2;color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;margin:0;line-height:1.15}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#app{max-width:480px;margin:0 auto;min-height:100%;background:#fff;position:relative;display:flex;flex-direction:column;box-shadow:0 0 40px rgba(8,28,53,.18)}
+#view{flex:1;padding-bottom:84px}
+.top{background:var(--navy);color:#fff;padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand .lg{display:flex;align-items:center;gap:8px}
+.brand .lg span{background:#fff;border-radius:10px;padding:4px 8px;display:flex}
+.brand .lg img{height:30px;display:block}
+.brand b{font-family:Montserrat;font-weight:800;letter-spacing:1px;font-size:17px}
+.reg{font-size:12px;color:#C4CEDB;text-align:right;line-height:1.3}
+.reg b{color:#fff;font-size:14px;letter-spacing:0;font-family:Inter}
+.search{display:flex;align-items:center;gap:10px;background:#fff;color:var(--mute);border-radius:12px;height:48px;padding:0 14px;border:0;width:100%;text-align:left}
+.seg{display:flex;background:var(--navy2);border-radius:12px;padding:4px}
+.seg button{flex:1;border:0;background:none;color:#DDE4EE;padding:10px 0;border-radius:9px;font-weight:600;font-size:14px;min-height:40px}
+.seg button.on{background:var(--gold);color:var(--navy)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 16px 4px;scrollbar-width:none}
+.wrap{display:flex;gap:6px;flex-wrap:wrap}
+.chip{flex:none;border:1.5px solid #D6CFC2;background:#fff;border-radius:99px;padding:9px 14px;font-weight:600;font-size:14px;min-height:40px}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.banner{margin:14px 16px 0;background:var(--gold);color:var(--navy);border-radius:18px;display:flex;overflow:hidden;border:0;width:calc(100% - 32px);text-align:left;padding:0}
+.banner div{flex:1;padding:16px;display:flex;flex-direction:column;gap:6px;justify-content:center}
+.banner small{font-size:12px;font-weight:700;letter-spacing:.5px}
+.banner strong{font-family:Montserrat;font-size:18px;line-height:1.2}
+.banner u{font-size:13px;font-weight:600}
+.sec{display:flex;justify-content:space-between;align-items:baseline;padding:20px 16px 10px}
+.sec h2{font-size:19px}
+.sec span{font-size:13px;color:var(--mute)}
+.list{display:flex;flex-direction:column;gap:12px;padding:0 16px}
+.card{display:flex;gap:12px;padding:10px;border:1.5px solid var(--line);border-radius:16px;background:#fff;text-align:left;width:100%}
+.card .ph{flex:none;border-radius:12px;object-fit:cover;background:var(--ivory)}
+.card .tx{flex:1;display:flex;flex-direction:column;gap:3px}
+.badge{align-self:flex-start;font-size:11px;font-weight:700;padding:3px 7px;border-radius:6px;background:var(--okbg);color:var(--ok)}
+.badge.c{background:var(--gold);color:var(--navy)}
+.card b{font-size:15px;line-height:1.25}
+.small{font-size:12px;color:var(--mute)}
+.price{margin-top:auto;font-family:Montserrat;font-weight:800;font-size:17px}
+.price i{font:500 12px Inter;color:var(--mute);font-style:normal}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:0 16px 4px}
+.tile{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:6px 4px 8px;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;font-weight:600;line-height:1.15;text-align:center;min-height:92px}
+.tile .ph{border-radius:10px;width:100%!important;max-width:72px;height:54px!important;object-fit:cover}
+.tile.on{border-color:var(--navy);background:var(--navy);color:#fff}
+.soon{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:4px 16px 8px}
+.soon div{background:var(--ivory);border-radius:14px;padding:12px 10px;min-height:74px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;font-weight:600;line-height:1.2}
+.soon em{font-style:normal;font-size:11px;color:#6B4A10}
+.cta{margin:20px 16px 8px;background:var(--navy);color:#fff;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.cta h3{font-size:19px}
+.cta p{font-size:14px;color:#C4CEDB}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;min-height:52px;padding:0 18px;font-weight:700;font-size:16px;text-decoration:none;width:100%}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.ghost{background:#fff;color:var(--navy);border:1.5px solid #C9CFD8}
+.pad{padding:18px 16px;display:flex;flex-direction:column;gap:14px}
+.ttl{font-size:24px}
+.lbl{font-size:12px;font-weight:700;color:var(--mute)}
+.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.field input,.field select,.field textarea{font-size:16px;font-weight:400;padding:12px;border:1.5px solid #D6CFC2;border-radius:10px;background:#fff;width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--navy);outline:none}
+.row2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45}
+.check input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--navy)}
+.err{color:#B3261E;font-size:13px;font-weight:600}
+.hero{position:relative}
+.hero .ph{display:block;object-fit:cover;background:var(--ivory)}.cred{position:absolute;left:8px;bottom:8px;background:rgba(8,28,53,.72);color:#fff;font-size:11px;padding:3px 8px;border-radius:6px}.banner .ph{flex:none;object-fit:cover}.ref b{display:block;color:var(--ink);font-size:12px;margin-bottom:2px}
+.round{position:absolute;top:12px;width:44px;height:44px;border-radius:99px;background:#fff;border:0;display:flex;align-items:center;justify-content:center}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.grid2 div{background:var(--ivory);border-radius:12px;padding:10px 12px;font-size:12px;color:var(--mute)}
+.grid2 b{display:block;font-size:14px;color:var(--ink)}
+.box{border:1.5px solid var(--line);border-radius:14px;padding:12px;display:flex;gap:12px;align-items:center}
+.note{font-size:12px;line-height:1.5;color:var(--mute);background:#F7F5F0;border-radius:10px;padding:10px 12px}
+.bar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;background:#fff;border-top:1px solid var(--line);padding:10px 16px 14px;display:flex;gap:10px;z-index:5}
+nav.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;height:72px;background:#fff;border-top:1px solid var(--line);display:flex;z-index:5}
+nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;font-weight:600;color:var(--mute);text-decoration:none}
+nav.tabs a.on{color:var(--goldt)}
+nav.tabs a.mid span{background:var(--gold);color:var(--navy);border-radius:14px;padding:6px 12px;display:flex}
+.sheet{position:fixed;inset:0;background:rgba(8,28,53,.55);display:flex;align-items:flex-end;justify-content:center;z-index:9}
+.sheet>div{background:#fff;width:100%;max-width:480px;border-radius:22px 22px 0 0;padding:18px 16px 22px;display:flex;flex-direction:column;gap:12px}
+.bubble{background:#E7F6EC;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:14px;line-height:1.5}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kpi{border-radius:14px;padding:14px;background:var(--ivory)}
+.kpi b{display:block;font-family:Montserrat;font-size:28px;line-height:1.1}
+.kpi span{font-size:12px;color:var(--mute)}
+.kpi.n{background:var(--navy);color:#fff}.kpi.n span{color:#C4CEDB}
+.kpi.g{background:var(--gold);color:var(--navy)}.kpi.g span{color:var(--navy)}
+.hb{display:flex;align-items:center;gap:8px;font-size:13px}
+.hb>span:first-child{width:92px;flex:none}
+.hb div{flex:1;height:12px;background:var(--ivory);border-radius:99px}
+.hb i{display:block;height:12px;border-radius:99px;background:var(--navy)}
+.rec{border:1.5px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.rec .h{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.tag{flex:none;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;background:var(--ivory)}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.acts a,.acts button{font-size:13px;font-weight:700;padding:9px 12px;border-radius:9px;min-height:40px;display:flex;align-items:center;text-decoration:none}
+nav.tabs a span{position:relative}
+.bd{position:absolute;top:-7px;right:-12px;background:var(--gold);color:var(--navy);font:700 11px Inter;font-style:normal;border-radius:99px;min-width:18px;height:18px;padding:0 4px;display:flex;align-items:center;justify-content:center}
+.round .bd{top:-4px;right:-4px}
+.round{text-decoration:none}
+.seg.light{background:var(--ivory)}.seg.light button{color:var(--ink)}.seg.light button.on{background:var(--navy);color:#fff}
+.grp{border:1.5px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.gh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.ci{display:flex;gap:10px;align-items:flex-start}.ci .ph{border-radius:10px;flex:none;object-fit:cover}.ci .tx{flex:1;display:flex;flex-direction:column;gap:2px}.ci .tx b{font-size:14px;line-height:1.25}.ct{font-family:Montserrat;font-size:14px;flex:none}
+.step{display:flex;align-items:center;gap:12px;margin-top:4px}
+.qty{display:flex;align-items:center;border:1.5px solid #D6CFC2;border-radius:10px;flex:none;background:#fff}.qty button{width:40px;height:40px;border:0;background:none;font-size:20px;font-weight:700;color:var(--navy)}.qty span{min-width:36px;text-align:center;font-weight:700;font-size:15px}
+.bar .qty button{height:48px}
+.lnk{border:0;background:none;color:var(--goldt);font-weight:700;font-size:13px;min-height:40px;padding:0}
+.fl{display:flex;align-items:center;gap:8px;background:var(--ivory);border-radius:10px;padding:10px;font-size:13px}.fl span{flex:1}
+.sum{border-radius:14px;background:var(--ivory);padding:12px 14px;display:flex;flex-direction:column;gap:6px;font-size:14px}.sum div{display:flex;justify-content:space-between;gap:10px}.sum .t{border-top:1px solid #DDD5C6;padding-top:8px;font-size:17px}.sum .t b{font-family:Montserrat}
+.opts{display:flex;flex-direction:column;gap:8px}.opt{border:1.5px solid #D6CFC2;background:#fff;border-radius:12px;padding:12px 14px;text-align:left;display:flex;flex-direction:column;gap:2px}.opt span{font-size:12px;color:var(--mute)}.opt.on{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy);background:#F4F6FA}
+.tl{display:flex;flex-direction:column;gap:10px;border:1.5px solid var(--line);border-radius:14px;padding:14px}.tl div{display:flex;gap:10px;align-items:center;font-size:14px}.tl i{width:26px;height:26px;border-radius:99px;background:var(--ivory);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700;font-size:12px;flex:none}.tl .d i{background:var(--okbg);color:var(--ok)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;z-index:20}
+@media (prefers-reduced-motion:no-preference){#view{animation:fade .18s ease-out}@keyframes fade{from{opacity:.4}}}
+/* ===== Site (navegador) ===== */
+#site{background:#fff;min-height:100%}
+#site[hidden],#app[hidden]{display:none}
+.s-wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.s-head{position:sticky;top:0;z-index:30;background:var(--navy);color:#fff;box-shadow:0 2px 12px rgba(8,28,53,.25)}
+.s-head .s-wrap{display:flex;align-items:center;gap:20px;height:68px}
+.s-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.s-logo span{background:#fff;border-radius:10px;padding:4px 8px;display:flex}.s-logo img{height:32px;display:block}
+.s-logo b{font:800 18px Montserrat;letter-spacing:1.5px}
+.s-nav{display:flex;gap:4px;margin-left:auto}
+.s-nav a{color:#DDE4EE;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:8px}
+.s-nav a:hover{color:#fff;background:var(--navy2)}
+.s-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;min-height:48px;padding:0 20px;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.s-btn.gold{background:var(--gold);color:var(--navy)}.s-btn.gold:hover{background:#C48C2C}
+.s-btn.line{border:1.5px solid rgba(255,255,255,.7);color:#fff;background:rgba(8,28,53,.2)}
+.s-btn.navy{background:var(--navy);color:#fff}
+.s-btn.wa{background:var(--wa);color:#fff}
+.s-hero{position:relative;color:#fff;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
+.s-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.s-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,28,53,.92) 0%,rgba(8,28,53,.7) 45%,rgba(8,28,53,.15) 100%)}
+.s-hero .s-wrap{position:relative;z-index:1;padding-top:80px;padding-bottom:56px;width:100%}
+.s-kick{display:inline-block;color:var(--goldl);font-weight:700;font-size:14px;letter-spacing:.6px;text-transform:uppercase}
+.s-hero h1{font-size:clamp(34px,5vw,58px);max-width:640px;margin:12px 0 16px;color:#fff}
+.s-hero p{font-size:18px;max-width:560px;color:#DDE4EE}
+.s-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.s-stats{display:flex;gap:36px;flex-wrap:wrap;margin-top:42px;padding-top:22px;border-top:1px solid rgba(255,255,255,.2)}
+.s-stats b{display:block;font:800 28px Montserrat;color:var(--goldl)}.s-stats span{font-size:13px;color:#C4CEDB}
+.s-quotes{background:var(--ivory);border-bottom:1px solid var(--line)}
+.s-quotes .s-wrap{display:flex;align-items:center;gap:22px;overflow-x:auto;padding-top:14px;padding-bottom:14px;scrollbar-width:thin}
+.s-quotes h3{font-size:14px;flex:none;color:var(--goldt);text-transform:uppercase;letter-spacing:.5px}
+.s-q{flex:none;display:flex;flex-direction:column;font-size:12px;color:var(--mute);border-left:2px solid var(--goldl);padding-left:10px}
+.s-q b{font:800 16px Montserrat;color:var(--ink)}
+.s-sec{padding:72px 0}
+.s-sec.alt{background:var(--ivory)}
+.s-title{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.s-title h2{font-size:clamp(26px,3vw,36px);color:var(--navy)}
+.s-title p{color:var(--mute);max-width:560px;margin-top:8px}
+.s-promo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.s-pc{position:relative;border-radius:20px;overflow:hidden;min-height:300px;display:flex;align-items:flex-end;color:#fff;text-decoration:none}
+.s-pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.s-pc:hover img{transform:scale(1.04)}
+.s-pc:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,28,53,.92),rgba(8,28,53,.1) 70%)}
+.s-pc div{position:relative;z-index:1;padding:22px;display:flex;flex-direction:column;gap:6px}
+.s-pc small{color:var(--goldl);font-weight:700;font-size:12px;letter-spacing:.5px;text-transform:uppercase}
+.s-pc strong{font:800 22px/1.2 Montserrat}.s-pc u{font-weight:600;font-size:14px}
+.s-cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.s-cat{border:1.5px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;padding:0;text-align:left;display:flex;flex-direction:column}
+.s-cat:hover{border-color:var(--gold);box-shadow:0 6px 18px rgba(8,28,53,.1)}
+.s-cat img{width:100%;height:110px;object-fit:cover;display:block}
+.s-cat span{padding:10px 12px;font-weight:700;font-size:14px;color:var(--navy)}
+.s-cat em{display:block;font-style:normal;font-weight:500;font-size:12px;color:var(--mute)}
+.s-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.s-chips button{border:1.5px solid #D6CFC2;background:#fff;border-radius:99px;padding:9px 16px;font-weight:600;font-size:14px;min-height:42px}
+.s-chips button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.s-chips button i{font-style:normal;opacity:.65;margin-left:4px}
+.s-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.s-card{border:1.5px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.s-card:hover{box-shadow:0 10px 26px rgba(8,28,53,.12)}
+.s-card .im{position:relative;display:block}
+.s-card .im img{width:100%;height:220px;object-fit:cover;display:block}
+.s-card .im .badge{position:absolute;top:12px;left:12px}
+.s-card .bd2{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.s-card h3{font-size:18px}.s-card h3 a{text-decoration:none;color:var(--navy)}
+.s-card .meta{font-size:13px;color:var(--mute)}
+.s-card .pr{margin-top:8px;font-size:12px;color:var(--mute)}
+.s-card .pr b{display:block;font:800 22px Montserrat;color:var(--goldt)}
+.s-card .ac{display:flex;gap:8px;margin-top:12px}
+.s-card .ac a{flex:1;min-height:44px;font-size:14px;padding:0 12px}
+.s-card .cr{font-size:10.5px;color:#8A93A3}
+.s-more{display:flex;justify-content:center;margin-top:30px}
+.s-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:st}
+.s-step{background:#fff;border-radius:18px;padding:24px;border:1.5px solid var(--line);counter-increment:st}
+.s-step:before{content:counter(st);display:flex;width:40px;height:40px;border-radius:12px;background:var(--navy);color:var(--goldl);font:800 18px Montserrat;align-items:center;justify-content:center;margin-bottom:14px}
+.s-step h3{font-size:18px;margin-bottom:6px}.s-step p{font-size:14px;color:var(--mute)}
+.s-app{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.s-app ul{margin:18px 0 26px;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.s-app li{display:flex;gap:10px;align-items:flex-start}.s-app li:before{content:"✓";color:var(--gold);font-weight:800}
+.s-phone{justify-self:center;width:300px;height:600px;border-radius:44px;background:var(--navy);padding:12px;box-shadow:0 30px 60px rgba(8,28,53,.3)}
+.s-phone>div{width:100%;height:100%;border-radius:34px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.s-phone .top{padding:12px 12px 12px}.s-phone .list{padding:10px 10px;gap:8px}.s-phone .card{padding:8px;gap:8px}.s-phone .card b{font-size:13px}.s-phone .price{font-size:14px}
+.s-cta{background:var(--navy);color:#fff;border-radius:24px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.s-cta h2{color:#fff;font-size:30px}.s-cta p{color:#C4CEDB;margin-top:8px;max-width:560px}
+.s-foot{background:#06152A;color:#C4CEDB;padding:56px 0 28px;font-size:14px}
+.s-foot .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.s-foot h4{color:#fff;font:700 15px Montserrat;margin:0 0 12px}
+.s-foot a{color:#C4CEDB;text-decoration:none;display:block;padding:3px 0}.s-foot a:hover{color:#fff}
+.s-foot details{margin-top:28px;border-top:1px solid #1C3250;padding-top:18px}
+.s-foot summary{cursor:pointer;color:#fff;font-weight:600}
+.s-foot .credits{columns:2;font-size:12px;margin-top:12px;line-height:1.7}
+.s-foot .credits a{display:inline;padding:0;text-decoration:underline}
+.s-fab{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:99px;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:40}
+@media (max-width:980px){.s-cats{grid-template-columns:repeat(4,minmax(0,1fr))}.s-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.s-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.s-app{grid-template-columns:1fr}.s-nav{display:none}}
+@media (max-width:640px){.s-wrap{padding:0 16px}.s-head .s-wrap{height:60px;gap:10px}.s-head .s-btn{min-height:42px;padding:0 14px;font-size:14px}.s-logo b{display:none}.s-hero{min-height:520px}.s-hero p{font-size:16px}.s-stats{gap:22px}.s-stats b{font-size:22px}.s-promo,.s-grid,.s-steps{grid-template-columns:1fr}.s-cats{grid-template-columns:repeat(2,minmax(0,1fr))}.s-sec{padding:52px 0}.s-cta{padding:28px}.s-foot .cols{grid-template-columns:1fr}.s-foot .credits{columns:1}.s-phone{display:none}}
+</style>
+</head>
+<body>
+<div id="site" hidden></div>
+<div id="app">
+<main id="view"><div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div></div></div><p class="pad">Carregando…</p></main>
+<nav class="tabs" id="tabs" aria-label="Navegação principal"></nav>
+</div>
+<script>
+{
+const CENTRAL_WA = '34997974485'; // número da Central com DDD, só dígitos, ex.: 85999998888
+const ADM_USER = 'edmilson', ADM_PASS = 'ADM 123';
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl = (n) => 'R$ ' + n.toLocaleString('pt-BR');
+const COW = 'M14 24 C16 18 24 16 34 16 L62 16 C64 10 70 8 74 12 L78 18 C82 18 86 18 90 20 L98 26 C99 29 97 31 94 31 L89 31 C87 34 84 36 82 38 L82 56 L77 56 L76 42 L70 42 L68 56 L63 56 L62 42 L34 42 L33 56 L28 56 L27 42 L22 42 L20 56 L15 56 L14 38 C11 34 11 28 14 24 Z';
+const PAL = [['#B37D23','#EBD3A0','#D9C3A0'],['#DCE3EE','#B37D23','#9FB0C8'],['#EADBC0','#FFF6E6','#C4A878'],['#C9D3E2','#E2BE72','#8EA0BC']];
+const ICON = {
+  home:'M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z',
+  search:'M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14zM20 20l-4-4',
+  plus:'M12 5v14M5 12h14',
+  user:'M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8zM4 21c1-4 4-6 8-6s7 2 8 6',
+  back:'M15 5l-7 7 7 7',
+  heart:'M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z',
+  chat:'M4 20l1.3-4A8 8 0 1 1 8 18.7z',
+  check:'M5 12l4 4 10-10',
+  cart:'M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6.2M9 19.5h.01M17 19.5h.01',
+  truck:'M3 6h11v10H3zM14 10h4l3 3v3h-7M7 19.5h.01M17 19.5h.01'
+};
+const ic = (k, c = 'currentColor', s = 22) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICON[k]}"/></svg>`;
+
+// Animais: [id, título, categoria, raça, central, preço, unidade, qtd, cidade, UF, km, idade, peso, vendedor, registro, foto, referência de preço]
+const RAW = [
+  [1,'Reprodutor Boran PO','Reprodutores','Boran',1,45000,'cabeça',1,'Quixadá','CE',0,'36 meses','~780 kg','Central Nortgen','registro genealógico apresentado','boran-touro','Ainda não há cotação pública de Boran no Brasil (raça recém-chegada). Base: mediana de touros Nelore PO em leilões de 2026, R$ 21 mil, mais prêmio por raridade. Preço ilustrativo.'],
+  [2,'Reprodutor Nelore PO','Reprodutores','Nelore',0,21000,'cabeça',1,'Crateús','CE',230,'30 meses','~760 kg','Nelore Ibiapaba','registro apresentado','nelore-touro','Mediana de touros Nelore PO em leilões de produção, abr. a set. de 2026: R$ 21 mil (levantamento de 328 leilões).'],
+  [3,'Touro Nelore PO de pista','Reprodutores','Nelore',0,26000,'cabeça',1,'Uberaba','MG',2400,'40 meses','~850 kg','Nelore Triângulo','registro apresentado','nelore-touro2','Médias de leilões Nelore em 2026 variaram de R$ 17 mil a R$ 26 mil por touro.'],
+  [4,'Matrizes Nelore prenhes','Matrizes','Nelore',1,6900,'cabeça',12,'Quixadá','CE',0,'4 a 6 anos','~450 kg (15 @)','Central Nortgen','prenhez confirmada pelo vendedor','nelore-matrizes','Vaca gorda a R$ 350–365/@ (CEPEA, nov./2026) × 15 @, mais o valor da prenhez. Estimativa.'],
+  [5,'Bezerros Nelore desmamados','Bezerros','Nelore',0,3650,'cabeça',30,'Canindé','CE',95,'8 meses','~200 kg','Fazenda Serra Verde','não se aplica','nelore-bezerros','Indicador CEPEA do bezerro (MS): R$ 3.519 em 23/10/2026 e R$ 3.676 em nov./2026.'],
+  [6,'Lote 40 garrotes Nelore','Lotes','Nelore',0,4300,'cabeça',40,'Limoeiro do Norte','CE',130,'12 a 15 meses','~280 kg','Fazenda Jaguaribe','não se aplica','nelore-boiada','Entre o bezerro (R$ 3,6 mil) e o boi magro (R$ 4.749 em SP, nov./2026). Estimativa.'],
+  [7,'Lote 30 bois gordos (~18 @)','Lotes','Nelore',0,7020,'cabeça',30,'Morada Nova','CE',160,'30 a 36 meses','~540 kg (18 @)','Fazenda Banabuiú','não se aplica','nelore-pasto','Arroba a R$ 390 × 18 @. Referências: CEPEA/SP R$ 395/@ (11/12/2026) e Bahia R$ 401/@ (nov./2026).'],
+  [8,'Lote 20 novilhas Nelore','Lotes','Nelore',0,4400,'cabeça',20,'Quixeramobim','CE',45,'18 a 20 meses','~300 kg','Sítio Boa Vista','não se aplica','nelore-lote','Faixa de reposição entre bezerra e vaca, nov./2026. Estimativa.'],
+  [9,'Novilhas Sindi','Outras raças','Sindi',0,7500,'cabeça',8,'Iguatu','CE',230,'18 a 20 meses','~280 kg','Criatório Vale do Cariús','registro apresentado','sindi-novilhas','Sem cotação pública por raça. Estimativa a partir de novilhas zebuínas registradas.'],
+  [10,'Vaca Sindi parida','Outras raças','Sindi',0,8200,'cabeça',3,'Patos','PB',420,'5 anos','~400 kg','Fazenda Espinharas','registro apresentado','sindi-vaca','Sem cotação pública por raça. Estimativa.'],
+  [11,'Touro Guzerá PO','Outras raças','Guzerá',0,18000,'cabeça',1,'Petrolina','PE',620,'4 anos','~820 kg','Agro São Francisco','registro apresentado','guzera-touro','Sem média pública por raça em 2026. Estimativa próxima à de touros zebuínos PO.'],
+  [12,'Novilhas Guzerá','Outras raças','Guzerá',0,6800,'cabeça',10,'Petrolina','PE',620,'20 meses','~320 kg','Agro São Francisco','registro apresentado','guzera-novilha','Sem cotação pública por raça. Estimativa.'],
+  [13,'Touro Gir leiteiro PO','Outras raças','Gir',0,25000,'cabeça',1,'Garanhuns','PE',560,'4 anos','~700 kg','Fazenda Agreste Leiteiro','registro apresentado','gir-touro','Touros Gir leiteiro foram vendidos entre R$ 15 mil e R$ 45 mil em 2026. Estimativa.'],
+  [14,'Novilhas Gir leiteiro','Outras raças','Gir',0,12000,'cabeça',5,'Garanhuns','PE',560,'22 meses','~330 kg','Fazenda Agreste Leiteiro','registro apresentado','gir-rebanho','Novilhas Gir PO: R$ 8 mil a R$ 20 mil. Estimativa.']
+];
+// Produtos: [id, título, categoria, central, preço (0 = sob consulta), unidade, qtd, cidade, UF, km, vendedor, foto, atributos, referência, raça]
+const AGRO = [
+  [20,'Silagem de milho em silo bolsa','Silagem e alimentação animal',0,420,'tonelada',120,'Morada Nova','CE',160,'Fazenda Banabuiú','silagem-bolsa',[['Tipo','Milho planta inteira'],['Armazenamento','Silo bolsa'],['Retirada','Na fazenda ou frete'],['Pedido mínimo','5 toneladas']],'Scot Consultoria: R$ 330 a R$ 543 por tonelada, média de R$ 419.'],
+  [21,'Silagem de sorgo','Silagem e alimentação animal',0,340,'tonelada',80,'Quixeramobim','CE',45,'Sítio Boa Vista','silagem-trincheira',[['Tipo','Sorgo forrageiro'],['Armazenamento','Silo trincheira'],['Retirada','Na fazenda'],['Pedido mínimo','3 toneladas']],'Estimativa: 15 a 20% abaixo da silagem de milho.'],
+  [22,'Palma forrageira em raquete','Silagem e alimentação animal',0,250,'tonelada',60,'Quixadá','CE',0,'Fazenda Pedra Branca','palma',[['Variedade','Miúda (doce)'],['Uso','Trato do rebanho na seca'],['Retirada','Na fazenda'],['Pedido mínimo','2 toneladas']],'Sem cotação pública. Preço ilustrativo.'],
+  [23,'Feno de Tifton 85 em fardos','Feno e volumosos',0,22,'fardo',2000,'Limoeiro do Norte','CE',130,'Fazenda Jaguaribe','feno-fardos',[['Fardo','~13 kg'],['Armazenamento','Galpão coberto'],['Entrega','Frete a combinar'],['Pedido mínimo','100 fardos']],'Anúncios no MF Rural: R$ 15 a R$ 25 por fardo.'],
+  [24,'Feno em rolo','Feno e volumosos',0,240,'rolo',60,'Tauá','CE',250,'Fazenda Inhamuns','feno-rolos',[['Rolo','~170 kg'],['Armazenamento','Galpão coberto'],['Retirada','Na fazenda'],['Pedido mínimo','5 rolos']],'Anúncios: R$ 220 a R$ 265 por rolo de 150 a 180 kg.'],
+  [25,'Sêmen Boran PO','Insumos agropecuários',1,60,'dose',400,'Quixadá','CE',0,'Central Nortgen','boran-touro2',[['Raça','Boran'],['Armazenamento','Botijão de nitrogênio'],['Retirada','Na Central ou envio'],['Pedido mínimo','10 doses']],'Sêmen Boran no Brasil: R$ 48 a R$ 76 por dose (Compre Rural, nov./2025).','Boran'],
+  [26,'Arame farpado 500 m','Insumos agropecuários',0,520,'rolo',40,'Juazeiro do Norte','CE',330,'Casa do Criador Cariri','arame',[['Comprimento','500 m'],['Uso','Cercas'],['Entrega','Frete a combinar'],['Pedido mínimo','1 rolo']],'Varejo: R$ 470 a R$ 560 o rolo de 500 m.'],
+  [27,'Sementes de capim-buffel','Sementes e mudas',0,38,'kg',300,'Petrolina','PE',620,'Agro São Francisco','buffel',[['Espécie','Capim-buffel'],['Uso','Formação de pasto no semiárido'],['Envio','Transportadora'],['Pedido mínimo','5 kg']],'Anúncios: R$ 35 a R$ 41 por kg.'],
+  [28,'Trator Massey Ferguson 275 4x4','Máquinas e implementos',0,135000,'unidade',1,'Sobral','CE',210,'Agropecuária Ibiapaba','trator',[['Potência','75 cv'],['Tração','4x4'],['Estado','Usado, revisado'],['Horas','~6.000 h (informado)']],'MF 275 4x4 usado: R$ 110 mil a R$ 180 mil (MF Rural).'],
+  [29,'Ensilagem terceirizada','Serviços rurais',0,0,'hora-máquina',1,'Quixeramobim','CE',45,'Ensila Sertão Serviços','ensilagem',[['Serviço','Colheita e picagem de milho e sorgo'],['Atendimento','Na fazenda'],['Área','Sertão Central do CE'],['Agenda','Sob consulta']],''],
+  [30,'Frete boiadeiro (carreta)','Serviços rurais',0,10,'km rodado',1,'Quixadá','CE',0,'Transportes Sertão Central','caminhao',[['Capacidade','Até 30 bois adultos'],['Área','CE e estados vizinhos'],['Documentos','Exige GTA dos animais'],['Agenda','Sob consulta']],'Frete rodoviário médio de R$ 8,72/km (Edenred, ago./2026). Carreta boiadeira: R$ 8 a R$ 12/km. Estimativa.']
+];
+// Créditos das fotos (licenças livres)
+const CRED = {
+  'boran-touro':['Ngangaesther','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Boran_bull_at_kasarani.jpg'],
+  'nelore-touro':['Jose Reynaldo da Fonseca','CC BY 2.5','https://commons.wikimedia.org/wiki/File:Touro_Nelore_REFON.jpg'],
+  'nelore-touro2':['Oleg Yunakov','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Nelore_bull.jpg'],
+  'nelore-matrizes':['agriculturasp','CC BY 2.0','https://commons.wikimedia.org/wiki/File:Fazenda_do_IZ_em_Colina_(49195700161).jpg'],
+  'nelore-bezerros':['agriculturasp','CC BY 2.0','https://commons.wikimedia.org/wiki/File:Fazenda_do_IZ_em_Colina_(49195877092).jpg'],
+  'nelore-boiada':['Christopher Borges','CC BY 2.0','https://commons.wikimedia.org/wiki/File:Tocando_a_Boiada.png'],
+  'nelore-lote':['agriculturasp','CC BY 2.0','https://commons.wikimedia.org/wiki/File:Fazenda_do_IZ_em_Colina_(49195215803).jpg'],
+  'nelore-pasto':['agriculturasp','CC BY 2.0','https://commons.wikimedia.org/wiki/File:Fazenda_do_IZ_em_Colina_(49195201288).jpg'],
+  'sindi-novilhas':['Saravanan Durairaj','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Red_Sindhi_calves.jpg'],
+  'sindi-vaca':['Pavanaja','CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:Sindhi_01.JPG'],
+  'guzera-touro':['Jose Reynaldo da Fonseca','CC BY 2.5','https://commons.wikimedia.org/wiki/File:Guzer%C3%A1_macho_-_EMAPA_100307_REFON_1.jpg'],
+  'guzera-novilha':['TiagoLubiana','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Gado_guzer%C3%A1_-_Fazenda_Carna%C3%BAba.jpg'],
+  'gir-touro':['Rivadavia.vila','CC0','https://commons.wikimedia.org/wiki/File:Gir_cattle.jpg'],
+  'gir-rebanho':['Scott Bauer, USDA ARS','Domínio público','https://commons.wikimedia.org/wiki/File:Brazilian_Gyr_Cattle.jpg'],
+  'silagem-bolsa':['Darliton','CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:Silo_Bolsa_Produ%C3%A7%C3%A3o_de_Milho_-_panoramio.jpg'],
+  'silagem-trincheira':['Felagund','CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:Loaders_compacting_silage,_Revivim_2007.jpg'],
+  'palma':['André Koehne','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Planta%C3%A7%C3%A3o_de_palma_forrageira_em_Caetit%C3%A9_2.jpg'],
+  'feno-fardos':['Glendon Kuhns','CC0','https://commons.wikimedia.org/wiki/File:Three_15_Bale_Accumulators_with_small_square_bales.jpg'],
+  'feno-rolos':['W.carter','CC0','https://commons.wikimedia.org/wiki/File:Round_hay_bales_in_Brodalen_2.jpg'],
+  'arame':['Logan King','CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:Barbed_Wire_Roll.jpg'],
+  'buffel':['Krzysztof Ziarnek, Kenraiz','CC BY 4.0','https://commons.wikimedia.org/wiki/File:Cenchrus_ciliaris_kz07.jpg'],
+  'trator':['Túllio F','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Massey_Ferguson_275.jpg'],
+  'ensilagem':['Wikideas1','CC0','https://commons.wikimedia.org/wiki/File:Forage_harvester.jpg'],
+  'caminhao':['NotrucksNolife','CC BY 2.0','https://www.flickr.com/photos/25328551@N08/3297974392'],
+  'paisagem':['Carlos Ebert','CC BY 2.0','https://commons.wikimedia.org/wiki/File:Nelore_cattle_Brasil.jpg']
+};
+CRED['boran-touro2'] = CRED['boran-touro']; CRED['hero-boiada'] = CRED['nelore-boiada'];
+const ANIMAL_CATS = ['Reprodutores','Matrizes','Bezerros','Lotes','Outras raças'];
+const L = [
+  ...RAW.map((r) => { const [id,t,cat,raca,central,preco,un,qtd,cidade,uf,km,idade,peso,vend,reg,foto,ref] = r;
+    return { id,t,cat,raca,central:!!central,preco,un,qtd,cidade,uf,km,vend,reg,foto,ref,pec:true,attrs:[['Raça',raca],['Categoria',cat],['Idade',idade],['Peso (informado)',peso]] }; }),
+  ...AGRO.map((r) => { const [id,t,cat,central,preco,un,qtd,cidade,uf,km,vend,foto,attrs,ref,raca] = r;
+    return { id,t,cat,raca:raca||'',central:!!central,preco,un,qtd,cidade,uf,km,vend,foto,ref,pec:false,attrs }; })
+].map((it) => ({ ...it, local: it.cidade + ', ' + it.uf + (it.km ? ' · ' + it.km.toLocaleString('pt-BR') + ' km' : ' · na sua cidade') }));
+const px = (v) => typeof v === 'number' ? v + 'px' : v;
+const art = (it, w, h, alt = '') => `<img class="ph" src="fotos/${it.foto}.jpg" alt="${esc(alt)}" loading="lazy" decoding="async" style="width:${px(w)};height:${px(h)}">`;
+const precoTxt = (it) => it.preco ? `${brl(it.preco)} <i>por ${it.un}</i>` : 'Sob consulta';
+const credTxt = (f) => { const c = CRED[f]; return c ? `Foto ilustrativa: ${c[0]}, ${c[1]}` : 'Foto ilustrativa'; };
+const cardHTML = (it) => `<a class="card" href="#anuncio-${it.id}" style="text-decoration:none">${art(it,104,96)}<div class="tx"><span class="badge ${it.central?'c':''}">${it.central?'Central':'Vendedor validado'}</span><b>${it.t}</b><span class="small">${it.pec ? it.raca : it.cat}</span><span class="small">${it.local}</span><span class="price">${precoTxt(it)}</span></div></a>`;
+
+const S = { tab:'todos', cat:'Todos', raca:'Todas', reg:'brasil', pmax:0, q:'', favs:{}, form:{ perfil:'', interesses:[] }, err:'', sent:null, recs:[], dbState:'loading', adm:false, af:'todos', aq:'' };
+try { S.adm = sessionStorage.getItem('ng-adm') === '1'; } catch (e) {}
+let db = null, unsub = null;
+Object.assign(S, { cart: [], dq: {}, ship: 'entrega', pay: 'pix', addr: { nome: '', whats: '', local: '', cidade: 'Quixadá, CE' }, order: null, oerr: '' });
+try { S.cart = JSON.parse(localStorage.getItem('ng-cart') || '[]').filter(c => L.some(x => x.id === c.id)); } catch (e) {}
+const saveCart = () => { try { localStorage.setItem('ng-cart', JSON.stringify(S.cart)); } catch (e) {} };
+const minQ = (it) => { const m = (it.attrs.find(a => a[0] === 'Pedido mínimo') || [])[1]; return m ? parseInt(m, 10) || 1 : 1; };
+const maxQ = (it) => Math.max(it.qtd, minQ(it));
+const canBuy = (it) => it.cat !== 'Serviços rurais';
+const freteDe = (items) => {
+  const km = items[0].it.km, pec = items.some(x => x.it.pec), maq = items.some(x => x.it.cat === 'Máquinas e implementos');
+  if (S.ship === 'retira') return { tipo: 'Retirada no vendedor', v: 0, km: 0 };
+  const [tipo, rate, min, local] = pec ? ['Carreta boiadeira', 10, 450, 250] : maq ? ['Prancha para máquinas', 12, 600, 300] : ['Caminhão de carga', 5, 180, 120];
+  return { tipo, v: km ? Math.max(min, Math.round(km * rate)) : local, km };
+};
+const totals = () => {
+  const g = {};
+  S.cart.forEach(c => { const it = L.find(x => x.id === c.id); if (it) (g[it.vend] = g[it.vend] || []).push({ it, q: c.q }); });
+  const gs = Object.entries(g).map(([vend, items]) => ({ vend, items, sub: items.reduce((s, x) => s + x.it.preco * x.q, 0), frete: freteDe(items) }));
+  const sub = gs.reduce((s, x) => s + x.sub, 0), fr = gs.reduce((s, x) => s + x.frete.v, 0);
+  return { gs, sub, fr, tot: sub + fr };
+};
+const stepper = (it, q, k) => `<div class="qty"><button type="button" data-q="${it.id}" data-k="${k}" data-d="-1" aria-label="Diminuir quantidade">−</button><span>${q.toLocaleString('pt-BR')}</span><button type="button" data-q="${it.id}" data-k="${k}" data-d="1" aria-label="Aumentar quantidade">+</button></div>`;
+const sumBox = (sub, fr, tot) => `<div class="sum"><div><span>Produtos</span><b>${brl(sub)}</b></div><div><span>Frete (estimado)</span><b>${fr ? brl(fr) : 'Grátis'}</b></div><div class="t"><span>Total</span><b>${brl(tot)}</b></div></div>`;
+const PAYS = [['pix','Pix','Pago depois que a Central confirmar o pedido'],['boleto','Boleto','Vence em 3 dias úteis'],['parcelado','Parcelado com a Central','Sujeito a análise de crédito'],['entrega','Na entrega ou retirada','Somente entrega local ou retirada']];
+const orderText = (o) => `Pedido ${o.num} · App Nortgen\n\n${o.lines.map(l => `${l.q} x ${l.t} (${l.vend}) = ${brl(l.v)}`).join('\n')}\n\nFrete: ${o.fr ? brl(o.fr) : 'grátis'} (${o.ship === 'entrega' ? 'entrega' : 'retirada'})\nTotal: ${brl(o.tot)}\nPagamento: ${o.payL}\n\nNome: ${o.nome}\nWhatsApp: ${o.whats}${o.ship === 'entrega' ? `\nEntrega: ${o.local}, ${o.cidade}` : ''}`;
+function readAddr() {
+  if (!$('#fchk')) return;
+  const g = (i) => (document.getElementById(i) || {}).value;
+  Object.assign(S.addr, { nome: g('o-nome') ?? S.addr.nome, whats: g('o-whats') ?? S.addr.whats, local: g('o-local') ?? S.addr.local, cidade: g('o-cidade') ?? S.addr.cidade });
+}
+
+const TILES = [['Boran','Boran','boran-touro'],['Reprodutores','Reprodutores','nelore-touro'],['Matrizes','Matrizes','nelore-matrizes'],['Bezerros','Bezerros','nelore-bezerros'],['Lotes','Lotes','nelore-boiada'],['Outras raças','Outras raças','gir-touro'],
+  ['Silagem e alimentação animal','Silagem e palma','silagem-bolsa'],['Feno e volumosos','Feno','feno-rolos'],['Insumos agropecuários','Insumos e sêmen','arame'],['Sementes e mudas','Sementes','buffel'],['Máquinas e implementos','Máquinas','trator'],['Serviços rurais','Serviços','caminhao']];
+const CATS = [['Todos','Todos'], ...TILES.map(([k, l]) => [k, l])];
+const NE = ['CE','PE','PB','RN','PI','BA','MA','AL','SE'];
+const UFS = ['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','PB','PR','PE','PI','RJ','RN','RS','RO','RR','SC','SP','SE','TO'];
+const INTER = ['Boran','Reprodutores','Matrizes','Bezerros','Lotes de animais','Outras raças','Silagem','Ração e palma','Feno e volumosos','Insumos','Sêmen e genética','Sementes e mudas','Máquinas e implementos','Frete e serviços'];
+
+const inCat = (it) => S.cat === 'Todos' || (S.cat === 'Boran' ? it.raca.startsWith('Boran') : S.cat === 'Outras raças' ? it.pec && !['Boran','Nelore'].includes(it.raca) : it.cat === S.cat);
+function filtered(useFilters) {
+  const ql = S.q.trim().toLowerCase();
+  return L.filter(it => inCat(it) &&
+    (useFilters ? ((S.reg === 'brasil' || (S.reg === 'raio' ? it.km <= 150 : S.reg === 'ce' ? it.uf === 'CE' : NE.includes(it.uf))) &&
+      (S.raca === 'Todas' || it.raca.startsWith(S.raca)) && (!S.pmax || it.preco <= S.pmax) &&
+      (!ql || (it.t + ' ' + it.raca + ' ' + it.cidade + ' ' + it.cat + ' ' + it.vend).toLowerCase().includes(ql)))
+    : (S.tab === 'todos' || (S.tab === 'central') === it.central))).sort((a, b) => a.km - b.km || a.id - b.id);
+}
+const chipRow = (key, opts, cls = 'wrap') => `<div class="${cls}">${opts.map(([v, l]) => `<button class="chip ${S[key] === v ? 'on' : ''}" data-set="${key}" data-v="${esc(v)}">${l}</button>`).join('')}</div>`;
+const header = () => `<div class="top"><div class="brand"><a class="lg" href="#site" style="text-decoration:none;color:#fff" aria-label="Nortgen: ir para o site"><span><img src="marca-ng.png" alt=""></span><b>NORTGEN</b></a><div class="reg">Sua região<br><b>Quixadá, CE</b></div></div>`;
+
+// ===== Site (abre no navegador; o app fica em #inicio) =====
+const QUOTES = [['Arroba do boi · CEPEA/SP','R$ 395/@','11/12/2026'],['Arroba do boi · Bahia','R$ 401/@','nov./2026'],['Bezerro Nelore · CEPEA/MS','R$ 3.676/cab.','nov./2026'],['Boi magro · SP','R$ 4.749/cab.','nov./2026'],['Vaca gorda','R$ 350–365/@','nov./2026'],['Milho · Fortaleza','R$ 75,39/sc 60 kg','2026'],['Silagem de milho','R$ 419/t (média)','Scot Consultoria']];
+const SF = [['todos','Todos'],['Boran','Boran'],['Nelore','Nelore'],['Sindi','Sindi'],['Guzerá','Guzerá'],['Gir','Gir'],['volumoso','Silagem, palma e feno'],['insumos','Insumos e sementes'],['maq','Máquinas e serviços']];
+const sfMatch = (it, k) => k === 'todos' || (k === 'volumoso' ? ['Silagem e alimentação animal','Feno e volumosos'].includes(it.cat) : k === 'insumos' ? ['Insumos agropecuários','Sementes e mudas'].includes(it.cat) : k === 'maq' ? ['Máquinas e implementos','Serviços rurais'].includes(it.cat) : it.raca === k);
+const waLink = (msg) => `https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent(msg)}`;
+const sCard = (it) => `<article class="s-card"><a class="im" href="#anuncio-${it.id}" aria-label="${esc(it.t)}">${art(it,'100%',220)}<span class="badge ${it.central?'c':''}">${it.central?'Central Nortgen':'Vendedor validado'}</span></a>
+  <div class="bd2"><h3><a href="#anuncio-${it.id}">${it.t}</a></h3><span class="meta">${it.pec ? it.raca + ' · ' + it.cat : it.cat} · ${it.cidade}, ${it.uf}</span>
+  <div class="pr">${it.preco ? 'Preço por ' + it.un : 'Preço'}<b>${it.preco ? brl(it.preco) : 'Sob consulta'}</b></div>
+  <div class="ac"><a class="s-btn navy" href="#anuncio-${it.id}">Ver anúncio</a><a class="s-btn wa" href="${waLink(`Olá! Vi no site da Nortgen o anúncio "${it.t}" (${it.cidade}-${it.uf}). Pode me passar mais informações?`)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} WhatsApp</a></div>
+  <span class="cr">${credTxt(it.foto)}</span></div></article>`;
+function siteHTML() {
+  const sf = S.sf || 'todos', all = L.filter(it => sfMatch(it, sf)), shown = S.sfAll ? all : all.slice(0, 9);
+  const nCat = (k) => L.filter(it => { const c = S.cat; S.cat = k; const r = inCat(it); S.cat = c; return r; }).length;
+  return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#site"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
+    <nav class="s-nav" aria-label="Seções do site"><a href="#s-vitrine" data-scroll="s-vitrine">Vitrine</a><a href="#s-cats" data-scroll="s-cats">Categorias</a><a href="#s-como" data-scroll="s-como">Como funciona</a><a href="#cadastro">Pré-cadastro</a></nav>
+    <a class="s-btn gold" href="#inicio">Abrir o app</a></div></header>
+  <section class="s-hero"><img src="fotos/hero-boiada.jpg" alt="Boiada Nelore sendo conduzida por vaqueiro a cavalo"><div class="s-wrap">
+    <span class="s-kick">Central Genética de Doadoras · Marketplace do agro</span>
+    <h1>Genética Boran e o agro do semiárido na palma da mão</h1>
+    <p>Animais, silagem, palma, feno, insumos, máquinas e serviços rurais. Compre da Central Nortgen ou de vendedores validados, com frete estimado e contato direto pelo WhatsApp.</p>
+    <div class="s-ctas"><a class="s-btn gold" href="#s-vitrine" data-scroll="s-vitrine">Explorar vitrine</a><a class="s-btn line" href="#inicio">Abrir o app</a></div>
+    <div class="s-stats"><div><b>${L.length}</b><span>anúncios demonstrativos</span></div><div><b>${TILES.length}</b><span>categorias</span></div><div><b>R$ 395/@</b><span>arroba CEPEA · 11/12/2026</span></div><div><b>Brasil</b><span>busca por região</span></div></div>
+  </div></section>
+  <section class="s-quotes" aria-label="Cotações de referência"><div class="s-wrap"><h3>Cotações de referência</h3>${QUOTES.map(([l, v, d]) => `<div class="s-q">${l}<b>${v}</b>${d}</div>`).join('')}</div></section>
+  <section class="s-sec"><div class="s-wrap"><div class="s-promo">
+    <a class="s-pc" href="#anuncio-1"><img src="fotos/boran-touro.jpg" alt="" loading="lazy"><div><small>Produtos da Central</small><strong>Genética Boran: reprodutor PO e sêmen</strong><u>Ver oferta</u></div></a>
+    <button class="s-pc" data-gocat="Silagem e alimentação animal" style="border:0;padding:0;text-align:left"><img src="fotos/silagem-bolsa.jpg" alt="" loading="lazy"><div><small>Para a seca</small><strong>Silagem, palma e feno perto de você</strong><u>Ver estoques</u></div></button>
+    <button class="s-pc" data-gocat="Máquinas e implementos" style="border:0;padding:0;text-align:left"><img src="fotos/trator.jpg" alt="" loading="lazy"><div><small>Máquinas e serviços</small><strong>Tratores, ensilagem e frete boiadeiro</strong><u>Ver anúncios</u></div></button>
+  </div></div></section>
+  <section class="s-sec alt" id="s-cats"><div class="s-wrap"><div class="s-title"><div><h2>Navegue por categoria</h2><p>Da pecuária à alimentação do rebanho: tudo o que a fazenda do semiárido precisa.</p></div></div>
+    <div class="s-cats">${TILES.map(([k, l, f]) => `<button class="s-cat" data-gocat="${esc(k)}"><img src="fotos/${f}.jpg" alt="" loading="lazy"><span>${l}<em>${nCat(k)} ${nCat(k) === 1 ? 'anúncio' : 'anúncios'}</em></span></button>`).join('')}</div></div></section>
+  <section class="s-sec" id="s-vitrine"><div class="s-wrap"><div class="s-title"><div><h2>Vitrine</h2><p>Preços de referência baseados na arroba e em cotações de mercado de 2026. Anúncios, vendedores e fotos são demonstrativos.</p></div><a class="s-btn navy" href="#buscar">Buscar com filtros</a></div>
+    <div class="s-chips" role="group" aria-label="Filtrar vitrine">${SF.map(([k, l]) => `<button class="${sf === k ? 'on' : ''}" data-sf="${esc(k)}">${l}<i>${L.filter(it => sfMatch(it, k)).length}</i></button>`).join('')}</div>
+    <div class="s-grid">${shown.map(sCard).join('')}</div>
+    ${all.length > shown.length ? `<div class="s-more"><button class="s-btn navy" data-sfall="1">Ver todos os ${all.length} anúncios</button></div>` : ''}</div></section>
+  <section class="s-sec alt" id="s-como"><div class="s-wrap"><div class="s-title"><div><h2>Como funciona</h2><p>Simples para quem compra e para quem vende.</p></div></div>
+    <div class="s-steps"><div class="s-step"><h3>Pré-cadastro</h3><p>Comprador ou vendedor informa nome, WhatsApp, cidade e interesses.</p></div><div class="s-step"><h3>Validação</h3><p>A Central confere os dados do vendedor e aprova cada anúncio antes de publicar.</p></div><div class="s-step"><h3>Carrinho e pedido</h3><p>Escolha produtos de vários vendedores, veja o frete estimado e envie o pedido.</p></div><div class="s-step"><h3>Entrega com segurança</h3><p>A Central confirma estoque, frete e pagamento. Animais viajam com GTA.</p></div></div></div></section>
+  <section class="s-sec"><div class="s-wrap s-app"><div><span class="s-kick" style="color:var(--goldt)">App Nortgen</span><h2 style="font-size:clamp(26px,3vw,36px);margin-top:8px">O marketplace inteiro no seu celular</h2>
+    <ul><li>Busca por raça, categoria, região e preço</li><li>Carrinho com frete estimado por vendedor</li><li>Pedido enviado direto para a Central pelo WhatsApp</li><li>Pré-cadastro de compradores e vendedores em 1 minuto</li></ul>
+    <div class="s-ctas"><a class="s-btn gold" href="#inicio">Abrir o app</a><a class="s-btn navy" href="#cadastro">Fazer pré-cadastro</a></div>
+    <p class="small" style="margin-top:14px">No Android: abra o app no Chrome, toque nos três pontinhos e escolha "Adicionar à tela inicial".</p></div>
+    <div class="s-phone" aria-hidden="true" inert><div>${header()}</div><div class="list">${L.filter(it => it.central).slice(0, 4).map(cardHTML).join('')}</div></div></div></div></section>
+  <section class="s-sec" style="padding-top:0"><div class="s-wrap"><div class="s-cta"><div><h2>Quer comprar ou anunciar?</h2><p>Faça seu pré-cadastro e receba as ofertas primeiro. Vendedores validados anunciam sem custo na fase de lançamento.</p></div><div class="s-ctas" style="margin:0"><a class="s-btn gold" href="#cadastro">Quero me cadastrar</a><a class="s-btn wa" href="${waLink('Olá! Vim pelo site da Nortgen e quero saber mais sobre o marketplace.')}" target="_blank" rel="noopener">${ic('chat','#fff',18)} Falar no WhatsApp</a></div></div></div></section>
+  <footer class="s-foot"><div class="s-wrap"><div class="cols"><div><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" style="width:200px;background:#fff;border-radius:12px;padding:8px"><p style="margin-top:14px;max-width:340px">Marketplace do agro da Central Genética de Doadoras Nortgen. Foco na raça Boran e na pecuária do semiárido.</p></div>
+    <div><h4>Navegação</h4><a href="#s-vitrine" data-scroll="s-vitrine">Vitrine</a><a href="#inicio">Abrir o app</a><a href="#buscar">Buscar anúncios</a><a href="#cadastro">Pré-cadastro</a><a href="#entrar">Área da Central</a></div>
+    <div><h4>Contato</h4><a href="${waLink('Olá! Vim pelo site da Nortgen.')}" target="_blank" rel="noopener">WhatsApp (34) 9 9797-4485</a><p style="margin-top:10px;font-size:12px">Protótipo. Anúncios, preços, vendedores e fotos são demonstrativos. Preços de referência com base em cotações públicas de 2026.</p></div></div>
+    <details><summary>Créditos das fotos (licenças livres)</summary><div class="credits">${Object.entries(CRED).filter(([k]) => !['boran-touro2','hero-boiada'].includes(k)).map(([k, [a, l, u]]) => `<div><a href="${u}" target="_blank" rel="noopener">${esc(a)}</a>, ${l}</div>`).join('')}</div><p style="font-size:12px;margin-top:10px">Fotos de Wikimedia Commons e Flickr, recortadas e redimensionadas. As fotos ilustram a raça ou o produto e não mostram os itens anunciados.</p></details>
+    <p style="margin-top:24px;font-size:12px">© 2026 Nortgen · Northeast Genetics</p></div></footer>
+  <a class="s-fab" href="${waLink('Olá! Vim pelo site da Nortgen.')}" target="_blank" rel="noopener" aria-label="Falar com a Central no WhatsApp">${ic('chat','#fff',28)}</a>`;
+}
+const V = {
+  inicio() {
+    const arr = filtered(false);
+    const catLabel = (CATS.find(c => c[0] === S.cat) || [])[1];
+    return header() + `<a class="search" href="#buscar" style="text-decoration:none">${ic('search','#081C35',20)} Boran, silagem, feno, trator…</a>
+      <div class="seg">${[['todos','Tudo'],['central','Central'],['market','Marketplace']].map(([k,l]) => `<button class="${S.tab===k?'on':''}" data-set="tab" data-v="${k}">${l}</button>`).join('')}</div></div>
+      <div class="sec" style="padding-bottom:6px"><h2>Categorias</h2>${S.cat !== 'Todos' ? `<button data-set="cat" data-v="Todos" style="border:0;background:none;color:var(--goldt);font-weight:700;font-size:14px;min-height:40px">Ver todas</button>` : ''}</div>
+      <div class="tiles">${TILES.map(([k, l, a], i) => `<button class="tile ${S.cat === k ? 'on' : ''}" data-set="cat" data-v="${esc(k)}">${art({ foto: a }, 64, 54)}<span>${l}</span></button>`).join('')}</div>
+      ${S.tab !== 'market' && S.cat === 'Todos' ? `<button class="banner" data-set="tab" data-v="central"><div><small>PRODUTOS DA CENTRAL</small><strong>Reprodutor e sêmen Boran, matrizes Nelore</strong><u>Ver ofertas</u></div>${art({ foto: 'boran-touro' }, 130, 128)}</button>
+      <button class="banner" style="background:var(--navy);color:#fff" data-set="cat" data-v="Silagem e alimentação animal"><div><small style="color:var(--goldl)">PARA A SECA</small><strong>Silagem, palma e feno perto de você</strong><u>Ver estoques</u></div>${art({ foto: 'silagem-bolsa' }, 130, 128)}</button>` : ''}
+      <div class="sec"><h2>${S.cat !== 'Todos' ? esc(catLabel) : S.tab === 'central' ? 'Ofertas da Central' : 'Perto de você'}</h2><span>${arr.length} anúncios</span></div>
+      <div class="list">${arr.map(cardHTML).join('') || '<p class="small" style="text-align:center;padding:20px">Nenhum anúncio nesta categoria ainda.</p>'}</div>
+      <div class="cta"><h3>Faça seu pré-cadastro</h3><p>Compradores e vendedores de animais, silagem, feno, insumos, máquinas e serviços: cadastre-se para receber ofertas e anunciar primeiro.</p><a class="btn gold" href="#cadastro">Quero me cadastrar</a></div>
+      <p class="small" style="padding:10px 16px 20px">Anúncios, preços e vendedores exibidos são demonstrativos.</p>`;
+  },
+  buscar() {
+    const arr = filtered(true);
+    const showRaca = S.cat === 'Todos' || S.cat === 'Boran' || ANIMAL_CATS.includes(S.cat);
+    return `<div class="pad" style="border-bottom:1px solid var(--line)"><h1 class="ttl">Buscar</h1>
+      <label class="search" style="background:var(--ivory)">${ic('search','#081C35',20)}<input id="q" aria-label="Buscar anúncios" value="${esc(S.q)}" placeholder="Produto, raça, cidade ou vendedor" style="border:0;background:none;flex:1;font-size:16px;outline:none;color:var(--ink)"></label>
+      <span class="lbl">Categoria</span>${chipRow('cat', CATS)}
+      ${showRaca ? `<span class="lbl">Raça (animais)</span>${chipRow('raca', ['Todas','Boran','Nelore','Sindi','Guzerá','Gir'].map(r => [r, r]))}` : ''}
+      <span class="lbl">Localização (a partir de Quixadá, CE)</span>${chipRow('reg', [['raio','Até 150 km'],['ce','Ceará'],['nordeste','Nordeste'],['brasil','Todo o Brasil']])}
+      <span class="lbl">Preço por unidade</span>${chipRow('pmax', [[0,'Qualquer'],[500,'Até R$ 500'],[10000,'Até R$ 10 mil'],[50000,'Até R$ 50 mil']])}</div>
+      <div class="sec"><h2 style="font-size:16px">${arr.length} ${arr.length === 1 ? 'anúncio' : 'anúncios'}</h2><button data-act="clear" style="border:0;background:none;color:var(--goldt);font-weight:700;font-size:14px;min-height:44px">Limpar filtros</button></div>
+      <div class="list">${arr.map(cardHTML).join('') || '<p class="small" style="text-align:center;padding:24px">Nenhum anúncio com esses filtros. Amplie a região ou o preço.</p>'}</div>`;
+  },
+  anuncio(id) {
+    const it = L.find(x => x.id === +id) || L[0];
+    S.sel = it;
+    return `<div class="hero">${art(it,'100%',260,it.t)}<span class="cred">${credTxt(it.foto)}</span><button class="round" style="left:12px" data-act="back" aria-label="Voltar">${ic('back','#081C35')}</button><button class="round" style="right:12px" data-act="fav" aria-label="Favoritar">${ic('heart', '#B37D23').replace('fill="none"', `fill="${S.favs[it.id] ? '#B37D23' : 'none'}"`)}</button><a class="round" href="#carrinho" style="right:64px" aria-label="Carrinho, ${S.cart.length} itens">${ic('cart','#081C35')}${S.cart.length ? `<em class="bd">${S.cart.length}</em>` : ''}</a></div>
+      <div class="pad"><span class="badge ${it.central?'c':''}">${it.central?'Produtos da Central':'Vendedor validado'} · ${esc(it.cat)}</span>
+      <h1 class="ttl">${it.t}</h1>
+      <div><span style="font-family:Montserrat;font-weight:800;font-size:28px;color:var(--goldt)">${it.preco ? brl(it.preco) : 'Sob consulta'}</span> <span class="small" style="font-size:14px">${it.preco ? 'por ' + it.un : ''}${it.qtd > 1 ? ' · ' + it.qtd.toLocaleString('pt-BR') + ' disponíveis' : ''}</span></div>
+      <div class="grid2">${it.attrs.map(([k, v]) => `<div>${k}<b>${v}</b></div>`).join('')}</div>${it.ref ? `<p class="note ref"><b>Referência de preço</b>${it.ref}</p>` : ''}
+      <div class="box"><svg width="64" height="56" viewBox="0 0 76 64" aria-hidden="true"><rect width="76" height="64" rx="10" fill="#EEF1F6"/><circle cx="38" cy="32" r="26" fill="none" stroke="#9FB0C8" stroke-dasharray="3 3"/><circle cx="38" cy="32" r="13" fill="none" stroke="#9FB0C8"/><circle cx="38" cy="32" r="4" fill="#081C35"/><path d="M56 10c-5 0-8 4-8 8 0 6 8 12 8 12s8-6 8-12c0-4-3-8-8-8z" fill="#B37D23"/></svg><div><b style="font-size:14px">${it.cidade}, ${it.uf}</b><br><span class="small">${it.km ? 'Aprox. ' + it.km.toLocaleString('pt-BR') + ' km de você' : 'Na sua cidade'} · endereço após o contato</span></div></div>
+      <div class="box"><div style="width:44px;height:44px;border-radius:99px;background:var(--navy);color:var(--goldl);display:flex;align-items:center;justify-content:center;font:800 15px Montserrat;flex:none">${it.vend.split(' ').map(w => w[0]).slice(0,2).join('')}</div><div><b style="font-size:14px">${it.vend}</b><br><span style="font-size:12px;color:var(--ok);font-weight:600">Cadastro validado · CPF/CNPJ</span></div></div>
+      ${it.pec ? `<div style="font-size:13px;display:flex;flex-direction:column;gap:4px"><b style="font-size:14px">Documentação informada</b><span>✓ GTA para transporte, emitida na venda</span><span>✓ Atestados sanitários exigidos no estado</span><span>• Registro genealógico: ${it.reg}</span></div>
+      <p class="note">Idade, peso e genética são informados pelo anunciante. Recomendamos avaliação veterinária e conferência dos documentos antes do fechamento. Anúncio demonstrativo.</p>`
+      : `<p class="note">Informações de responsabilidade do anunciante. Confira o produto, a quantidade e a nota fiscal antes de pagar. Anúncio demonstrativo.</p>`}</div>
+      <div class="bar">${canBuy(it) ? `${stepper(it, S.dq[it.id] || minQ(it), 'dq')}<button class="btn gold" data-act="add" style="flex:1;width:auto;padding:0 10px;font-size:15px">Adicionar · ${brl(it.preco * (S.dq[it.id] || minQ(it)))}</button><button class="btn wa" data-act="wa" aria-label="Conversar no WhatsApp" style="width:52px;flex:none;padding:0">${ic('chat','#fff')}</button>` : `<button class="btn wa" data-act="wa">${ic('chat','#fff')} Pedir orçamento no WhatsApp</button>`}</div>`;
+  },
+  carrinho() {
+    const { gs, sub, fr, tot } = totals();
+    if (!gs.length) return `<div class="pad" style="padding-top:44px;align-items:center;text-align:center"><div style="width:72px;height:72px;border-radius:99px;background:var(--ivory);display:flex;align-items:center;justify-content:center">${ic('cart','#081C35',34)}</div><h1 class="ttl">Seu carrinho está vazio</h1><p class="small" style="font-size:15px">Adicione animais, silagem, feno, insumos ou máquinas para calcular o frete e fechar o pedido.</p><a class="btn navy" href="#inicio">Ver anúncios</a></div>`;
+    return `<div class="pad"><h1 class="ttl">Carrinho</h1>
+      <div class="seg light">${[['entrega','Receber na fazenda'],['retira','Retirar no vendedor']].map(([k, l]) => `<button class="${S.ship === k ? 'on' : ''}" data-set="ship" data-v="${k}">${l}</button>`).join('')}</div>
+      ${gs.map(g => `<div class="grp"><div class="gh"><b>${g.vend}</b><span class="small">${g.items[0].it.cidade}, ${g.items[0].it.uf}</span></div>
+        ${g.items.map(({ it, q }) => `<div class="ci">${art(it, 64, 60)}<div class="tx"><b>${it.t}</b><span class="small">${brl(it.preco)} por ${it.un}</span><div class="step">${stepper(it, q, 'cq')}<button class="lnk" data-rm="${it.id}">Remover</button></div></div><b class="ct">${brl(it.preco * q)}</b></div>`).join('')}
+        <div class="fl">${ic('truck','#081C35',20)}<span>${g.frete.tipo}${g.frete.km ? ' · ' + g.frete.km.toLocaleString('pt-BR') + ' km até Quixadá' : S.ship === 'entrega' ? ' · entrega local' : ''}</span><b>${g.frete.v ? brl(g.frete.v) : 'Grátis'}</b></div></div>`).join('')}
+      ${sumBox(sub, fr, tot)}
+      <a class="btn navy" href="#checkout">Continuar para entrega e pagamento</a>
+      <p class="note">Frete estimado pela distância entre o vendedor e a sua região. A Central confirma o valor final e a disponibilidade antes de qualquer pagamento.</p></div>`;
+  },
+  checkout() {
+    const { gs, sub, fr, tot } = totals();
+    if (!gs.length) { location.hash = 'carrinho'; return ''; }
+    const a = S.addr, pec = gs.some(g => g.items.some(x => x.it.pec));
+    return `<div class="pad"><a class="lnk" href="#carrinho" style="align-self:flex-start;display:flex;align-items:center;text-decoration:none">← Voltar ao carrinho</a><h1 class="ttl">Entrega e pagamento</h1>
+      <form id="fchk" style="display:flex;flex-direction:column;gap:14px" novalidate>
+      <span class="lbl">${S.ship === 'entrega' ? 'Onde entregar' : 'Seus dados para a retirada'}</span>
+      <label class="field">Nome<input id="o-nome" autocomplete="name" value="${esc(a.nome)}"></label>
+      <label class="field">WhatsApp com DDD<input id="o-whats" type="tel" inputmode="tel" autocomplete="tel" value="${esc(a.whats)}"></label>
+      ${S.ship === 'entrega' ? `<label class="field">Fazenda ou endereço<input id="o-local" value="${esc(a.local)}" placeholder="Ex.: Fazenda Boa Esperança, estrada do Juá, km 8"></label><label class="field">Cidade<input id="o-cidade" autocomplete="address-level2" value="${esc(a.cidade)}"></label>` : ''}
+      <span class="lbl">Forma de pagamento</span>
+      <div class="opts">${PAYS.map(([k, l, d]) => `<button type="button" class="opt ${S.pay === k ? 'on' : ''}" data-set="pay" data-v="${k}" aria-pressed="${S.pay === k}"><b>${l}</b><span>${d}</span></button>`).join('')}</div>
+      ${pec ? '<p class="note">Animais viajam com GTA emitida para o comprador. A Central orienta a emissão e o transporte.</p>' : ''}
+      ${sumBox(sub, fr, tot)}
+      ${S.oerr ? `<p class="err" role="alert">${esc(S.oerr)}</p>` : ''}
+      <button class="btn gold" type="submit">Finalizar pedido · ${brl(tot)}</button>
+      <p class="small" style="text-align:center">Protótipo: nenhum valor é cobrado no app. O pedido vai para a Central confirmar.</p></form></div>`;
+  },
+  pedido() {
+    const o = S.order;
+    if (!o) { location.hash = 'carrinho'; return ''; }
+    const wa = `https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent(orderText(o))}`;
+    const steps = [['Pedido criado no app', 1], ['Central confirma estoque e frete', 0], ['Pagamento: ' + o.payL, 0], [o.ship === 'entrega' ? 'Entrega na sua fazenda' : 'Retirada no vendedor', 0]];
+    return `<div class="pad" style="padding-top:30px"><div style="width:64px;height:64px;border-radius:99px;background:var(--okbg);display:flex;align-items:center;justify-content:center">${ic('check','#1E5C38',32)}</div>
+      <h1 class="ttl">Pedido ${o.num} criado</h1>
+      <p style="color:#46505F">Envie o pedido para a Central pelo WhatsApp. A equipe confirma a disponibilidade, o frete e a forma de pagamento.</p>
+      <a class="btn wa" href="${wa}" target="_blank" rel="noopener">${ic('chat','#fff')} Enviar pedido para a Central</a>
+      <div class="tl">${steps.map(([t, d], i) => `<div class="${d ? 'd' : ''}"><i>${d ? '✓' : i + 1}</i><span>${esc(t)}</span></div>`).join('')}</div>
+      <div class="sum">${o.lines.map(l => `<div><span>${l.q.toLocaleString('pt-BR')} × ${esc(l.t)}</span><b>${brl(l.v)}</b></div>`).join('')}<div><span>Frete</span><b>${o.fr ? brl(o.fr) : 'Grátis'}</b></div><div class="t"><span>Total</span><b>${brl(o.tot)}</b></div></div>
+      <a class="btn ghost" href="#inicio">Continuar comprando</a></div>`;
+  },
+  cadastro() {
+    const f = S.form;
+    const perf = [['comprador','Quero comprar'],['vendedor','Quero vender'],['ambos','Os dois']];
+    return `<div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div></div><h1 style="font-size:24px">Pré-cadastro</h1><p style="font-size:14px;color:#C4CEDB">Leva 1 minuto. A equipe da Central entra em contato pelo WhatsApp.</p></div>
+      <form class="pad" id="fcad" novalidate>
+      <label class="field">Nome completo<input id="c-nome" autocomplete="name" value="${esc(f.nome)}" required></label>
+      <label class="field">WhatsApp com DDD<input id="c-whats" type="tel" inputmode="tel" autocomplete="tel" placeholder="(85) 9 9999-9999" value="${esc(f.whats)}" required></label>
+      <div class="row2"><label class="field">Cidade<input id="c-cidade" autocomplete="address-level2" value="${esc(f.cidade)}"></label>
+      <label class="field">UF<select id="c-uf">${['', ...UFS].map(u => `<option ${f.uf === u ? 'selected' : ''} value="${u}">${u || '—'}</option>`).join('')}</select></label></div>
+      <label class="field">Fazenda ou empresa (opcional)<input id="c-faz" value="${esc(f.faz)}"></label>
+      <div class="field">Você quer…<div class="wrap">${perf.map(([k,l]) => `<button type="button" class="chip ${f.perfil===k?'on':''}" data-perfil="${k}">${l}</button>`).join('')}</div></div>
+      <div class="field">Interesses<div class="wrap">${INTER.map(x => `<button type="button" class="chip ${f.interesses.includes(x)?'on':''}" data-int="${esc(x)}">${x}</button>`).join('')}</div></div>
+      <label class="field">Tamanho do rebanho<select id="c-reb">${['','Não tenho rebanho','Até 50 cabeças','51 a 200 cabeças','201 a 1.000 cabeças','Mais de 1.000 cabeças'].map(o => `<option ${f.reb === o ? 'selected' : ''} value="${o}">${o || 'Selecione'}</option>`).join('')}</select></label>
+      <label class="field">Mensagem (opcional)<textarea id="c-obs" rows="3" placeholder="Ex.: procuro 20 t de silagem ou reprodutor Boran">${esc(f.obs)}</textarea></label>
+      <label class="check"><input type="checkbox" id="c-ok" ${f.ok ? 'checked' : ''}>Autorizo a Nortgen a usar esses dados para contato sobre o marketplace, conforme a LGPD.</label>
+      ${S.err ? `<p class="err" role="alert">${esc(S.err)}</p>` : ''}
+      <button class="btn navy" type="submit">Enviar pré-cadastro</button></form>`;
+  },
+  enviado() {
+    const r = S.sent;
+    if (!r) { location.hash = 'cadastro'; return ''; }
+    const wa = CENTRAL_WA ? `https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent(waText(r))}` : '';
+    return `<div class="pad" style="padding-top:36px"><div style="width:64px;height:64px;border-radius:99px;background:var(--okbg);display:flex;align-items:center;justify-content:center">${ic('check','#1E5C38',32)}</div>
+      <h1 class="ttl">${r.saved ? 'Pré-cadastro recebido!' : 'Falta um passo'}</h1>
+      <p style="color:#46505F">${r.saved ? 'Obrigado, ' + esc(r.nome.split(' ')[0]) + '. A equipe da Central vai falar com você pelo WhatsApp.' : 'Envie seus dados pelo WhatsApp da Central para concluir o pré-cadastro.'}</p>
+      ${wa ? `<a class="btn wa" href="${wa}" target="_blank" rel="noopener">${ic('chat','#fff')} ${r.saved ? 'Avisar também pelo WhatsApp' : 'Enviar pelo WhatsApp'}</a>` : (r.saved ? '' : `<p class="note">O número da Central ainda não foi configurado. Copie seus dados e envie para a equipe.</p><button class="btn gold" data-act="copysent">Copiar meus dados</button>`)}
+      <a class="btn ghost" href="#inicio">Ver anúncios</a></div>`;
+  },
+  entrar() {
+    if (S.adm) { location.hash = 'admin'; return ''; }
+    return `<div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div></div></div>
+      <div class="pad"><div style="display:flex;justify-content:center;padding:8px 0"><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen, Central Genética de Doadoras" style="width:100%;max-width:320px;height:auto"></div>
+      <h1 class="ttl">Área administrativa</h1><p class="small" style="font-size:14px">Acesso da equipe da Central.</p>
+      <form id="flog" class="pad" style="padding:0" novalidate><label class="field">Usuário<input id="l-user" autocomplete="username" autocapitalize="none"></label>
+      <label class="field">Senha<input id="l-pass" type="password" autocomplete="current-password"></label>
+      ${S.lerr ? `<p class="err" role="alert">${esc(S.lerr)}</p>` : ''}
+      <button class="btn navy" type="submit">Entrar</button></form>
+      <div class="cta" style="margin:8px 0 0"><h3>Ainda não tem cadastro?</h3><p>Compradores e vendedores fazem o pré-cadastro em 1 minuto.</p><a class="btn gold" href="#cadastro">Fazer pré-cadastro</a></div></div>`;
+  },
+  admin() {
+    if (!S.adm) { location.hash = 'entrar'; return ''; }
+    const R = S.recs;
+    const cnt = (p) => R.filter(r => r.perfil === p).length;
+    const week = R.filter(r => Date.now() - (r.criado || 0) < 7 * 864e5).length;
+    const byUf = {}; R.forEach(r => { const u = r.uf || '—'; byUf[u] = (byUf[u] || 0) + 1; });
+    const ufs = Object.entries(byUf).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const byInt = {}; R.forEach(r => (r.interesses || []).forEach(x => byInt[x] = (byInt[x] || 0) + 1));
+    const ints = Object.entries(byInt).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const mx = (a) => Math.max(1, ...a.map(x => x[1]));
+    const aq = S.aq.trim().toLowerCase();
+    const list = R.filter(r => (S.af === 'todos' || r.perfil === S.af) && (!aq || ((r.nome || '') + ' ' + (r.cidade || '') + ' ' + (r.uf || '')).toLowerCase().includes(aq)));
+    const status = S.dbState === 'ok' ? '' : S.dbState === 'loading' ? '<p class="note">Carregando pré-cadastros…</p>' :
+      '<p class="note">Os pré-cadastros salvos no app aparecem aqui quando você abre este link logado na conta Claude dona do app. Quem se cadastra sem conta envia pelo WhatsApp da Central.</p>';
+    return `<div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div><div class="reg">Administrador<br><b>Edmilson</b></div></div><h1 style="font-size:24px">Painel de pré-cadastros</h1></div>
+      <div class="pad">${status}
+      <div class="kpis"><div class="kpi n"><b>${R.length}</b><span>Pré-cadastros</span></div><div class="kpi g"><b>${week}</b><span>Nos últimos 7 dias</span></div>
+      <div class="kpi"><b>${cnt('comprador') + cnt('ambos')}</b><span>Querem comprar</span></div><div class="kpi"><b>${cnt('vendedor') + cnt('ambos')}</b><span>Querem vender</span></div></div>
+      ${R.length ? `<b style="font-size:15px">Por estado</b>${ufs.map(([k, v]) => `<div class="hb"><span>${esc(k)}</span><div><i style="width:${v / mx(ufs) * 100}%"></i></div><span>${v}</span></div>`).join('')}
+      <b style="font-size:15px">Interesses</b>${ints.map(([k, v]) => `<div class="hb"><span>${esc(k)}</span><div><i style="width:${v / mx(ints) * 100}%;background:var(--gold)"></i></div><span>${v}</span></div>`).join('')}` : ''}
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px"><b style="font-size:17px;font-family:Montserrat">Cadastros</b><button class="chip" data-act="csv">Copiar planilha</button></div>
+      <label class="search" style="background:var(--ivory)">${ic('search','#081C35',20)}<input id="aq" aria-label="Buscar cadastro" value="${esc(S.aq)}" placeholder="Nome ou cidade" style="border:0;background:none;flex:1;font-size:16px;outline:none;color:var(--ink)"></label>
+      ${chipRow('af', [['todos','Todos'],['comprador','Compradores'],['vendedor','Vendedores'],['ambos','Os dois']])}
+      ${list.map(r => { const d = String(r.whats || '').replace(/\D/g, ''); return `<div class="rec"><div class="h"><b>${esc(r.nome)}</b><span class="tag">${esc(r.perfil)}</span></div>
+        <span class="small">${esc(r.cidade)}${r.uf ? ', ' + esc(r.uf) : ''}${r.faz ? ' · ' + esc(r.faz) : ''} · ${r.criado ? new Date(r.criado).toLocaleDateString('pt-BR') : ''}</span>
+        ${(r.interesses || []).length ? `<span class="small">${esc(r.interesses.join(', '))}</span>` : ''}${r.reb ? `<span class="small">Rebanho: ${esc(r.reb)}</span>` : ''}${r.obs ? `<span style="font-size:13px">“${esc(r.obs)}”</span>` : ''}
+        <div class="acts">${d ? `<a href="https://wa.me/55${d}" target="_blank" rel="noopener" style="background:var(--wa);color:#fff">WhatsApp ${esc(r.whats)}</a>` : ''}</div></div>`; }).join('') || '<p class="small" style="text-align:center;padding:16px">Nenhum pré-cadastro ainda.</p>'}
+      <button class="btn ghost" data-act="logout">Sair</button></div>`;
+  }
+};
+const waText = (r) => `Pré-cadastro Nortgen\nNome: ${r.nome}\nWhatsApp: ${r.whats}\nCidade: ${r.cidade || '-'}${r.uf ? '/' + r.uf : ''}\nFazenda/empresa: ${r.faz || '-'}\nPerfil: ${r.perfil}\nInteresses: ${(r.interesses || []).join(', ') || '-'}\nRebanho: ${r.reb || '-'}\nMensagem: ${r.obs || '-'}`;
+
+function route() {
+  const raw = location.hash.slice(1), isSite = !raw || raw === 'site' || raw.startsWith('s-');
+  $('#site').hidden = !isSite; $('#app').hidden = isSite;
+  if (isSite) { $('#site').innerHTML = siteHTML(); document.title = 'Nortgen Marketplace'; if (raw.startsWith('s-')) setTimeout(() => document.getElementById(raw)?.scrollIntoView(), 0); return; }
+  const h = raw;
+  const [name, arg] = h.startsWith('anuncio-') ? ['anuncio', h.slice(8)] : [h, null];
+  const fn = V[name] || V.inicio;
+  const html = fn(arg);
+  if (html === '') return;
+  $('#view').innerHTML = html;
+  const active = { inicio:'inicio', anuncio:'inicio', buscar:'buscar', carrinho:'carrinho', checkout:'carrinho', pedido:'carrinho', cadastro:'cadastro', enviado:'cadastro', entrar:'entrar', admin:'entrar' }[name] || 'inicio';
+  $('#tabs').style.display = name === 'anuncio' ? 'none' : 'flex';
+  $('#tabs').innerHTML = [['inicio','Início','home'],['buscar','Buscar','search'],['carrinho','Carrinho','cart'],['cadastro','Cadastro','plus'],['entrar', S.adm ? 'Admin' : 'Entrar','user']]
+    .map(([k, l, i]) => `<a href="#${k}" class="${active === k ? 'on' : ''} ${k === 'cadastro' ? 'mid' : ''}" ${active === k ? 'aria-current="page"' : ''}><span>${ic(i)}${k === 'carrinho' && S.cart.length ? `<em class="bd">${S.cart.length}</em>` : ''}</span>${l}</a>`).join('');
+}
+function rerender(keepFocus) {
+  const id = document.activeElement && document.activeElement.id, pos = id && document.activeElement.selectionStart;
+  route();
+  if (keepFocus && id) { const e = document.getElementById(id); if (e) { e.focus(); try { e.setSelectionRange(pos, pos); } catch (x) {} } }
+}
+function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2600); }
+function readForm() {
+  const g = (i) => (document.getElementById(i) || {}).value;
+  if (!$('#fcad')) return;
+  Object.assign(S.form, { nome: g('c-nome'), whats: g('c-whats'), cidade: g('c-cidade'), uf: g('c-uf'), faz: g('c-faz'), reb: g('c-reb'), obs: g('c-obs'), ok: $('#c-ok').checked });
+}
+async function copy(text) { try { await navigator.clipboard.writeText(text); toast('Copiado'); } catch (e) { toast('Não foi possível copiar'); } }
+
+document.addEventListener('click', async (e) => {
+  const sc = e.target.closest('[data-scroll]');
+  if (sc) { e.preventDefault(); if ($('#site').hidden) { location.hash = sc.dataset.scroll; return; } document.getElementById(sc.dataset.scroll)?.scrollIntoView({ behavior: 'smooth' }); return; }
+  const b = e.target.closest('button,[data-set]'); if (!b) return;
+  if (b.dataset.gocat) { S.cat = b.dataset.gocat; S.tab = 'todos'; location.hash = 'inicio'; return; }
+  if (b.dataset.sf) { S.sf = b.dataset.sf; S.sfAll = false; rerender(); return; }
+  if (b.dataset.sfall) { S.sfAll = true; rerender(); return; }
+  if (b.dataset.q) { const id = +b.dataset.q, it = L.find(x => x.id === id), d = +b.dataset.d, mn = minQ(it), mx = maxQ(it);
+    if (b.dataset.k === 'dq') S.dq[id] = Math.min(mx, Math.max(mn, (S.dq[id] || mn) + d));
+    else { const c = S.cart.find(x => x.id === id); if (c) { c.q = Math.min(mx, Math.max(mn, c.q + d)); saveCart(); } }
+    rerender(); return; }
+  if (b.dataset.rm) { S.cart = S.cart.filter(x => x.id !== +b.dataset.rm); saveCart(); rerender(); return; }
+  if (b.dataset.set) { readAddr(); readForm(); const k = b.dataset.set; S[k] = k === 'pmax' ? +b.dataset.v : b.dataset.v; if (k === 'tab' && b.classList.contains('banner')) S.cat = 'Todos'; rerender(); return; }
+  if (b.dataset.perfil) { readForm(); S.form.perfil = b.dataset.perfil; rerender(); return; }
+  if (b.dataset.int) { readForm(); const x = b.dataset.int, a = S.form.interesses; S.form.interesses = a.includes(x) ? a.filter(y => y !== x) : [...a, x]; rerender(); return; }
+  if (b.dataset.del) { if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar exclusão'; return; } try { await db.doc('precadastros/' + b.dataset.del).delete(); toast('Excluído'); } catch (x) { toast('Não foi possível excluir'); } return; }
+  const a = b.dataset.act;
+  if (a === 'back') { history.length > 1 ? history.back() : (location.hash = 'inicio'); }
+  if (a === 'fav') { S.favs[S.sel.id] = !S.favs[S.sel.id]; rerender(); }
+  if (a === 'clear') { Object.assign(S, { raca:'Todas', reg:'brasil', pmax:0, q:'', cat:'Todos' }); rerender(); }
+  if (a === 'wa') openWa();
+  if (a === 'add') { const it = S.sel, q = S.dq[it.id] || minQ(it), c = S.cart.find(x => x.id === it.id);
+    if (c) c.q = Math.min(maxQ(it), c.q + q); else S.cart.push({ id: it.id, q });
+    saveCart(); rerender(); toast('Adicionado ao carrinho'); }
+  if (a === 'close') $('.sheet')?.remove();
+  if (a === 'copysent') copy(waText(S.sent));
+  if (a === 'logout') { S.adm = false; try { sessionStorage.removeItem('ng-adm'); } catch (x) {} location.hash = 'entrar'; }
+  if (a === 'csv') {
+    const cols = ['nome','whats','cidade','uf','faz','perfil','interesses','reb','obs','criado'];
+    const q = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+    copy([cols.join(';'), ...S.recs.map(r => cols.map(c => q(c === 'interesses' ? (r[c] || []).join(', ') : c === 'criado' ? new Date(r[c] || 0).toLocaleString('pt-BR') : r[c])).join(';'))].join('\n'));
+  }
+});
+function openWa() {
+  const it = S.sel;
+  const msg = `Olá! Vi no app da Nortgen o anúncio "${it.t}" de ${it.vend} (${it.preco ? brl(it.preco) + " por " + it.un : "preço sob consulta"}, ${it.cidade}-${it.uf}). Ainda está disponível?`;
+  const d = document.createElement('div'); d.className = 'sheet';
+  d.innerHTML = `<div role="dialog" aria-label="Contato pelo WhatsApp"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-family:Montserrat;font-size:18px">Falar com ${it.vend}</b><button data-act="close" aria-label="Fechar" style="border:0;background:none;width:44px;height:44px;font-size:24px">×</button></div>
+    <div class="bubble"></div>
+    ${CENTRAL_WA ? `<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent(msg)}">Abrir conversa no WhatsApp</a>` : `<p class="note">Anúncio demonstrativo: no lançamento, este botão abre o WhatsApp do vendedor com a mensagem pronta.</p><a class="btn gold" href="#cadastro">Fazer pré-cadastro</a>`}
+    <span class="small" style="text-align:center">Nesta fase, a equipe da Central atende os contatos de todos os anúncios. Negocie com segurança: confira produto e documentos antes de pagar.</span></div>`;
+  d.querySelector('.bubble').textContent = msg;
+  d.addEventListener('click', (e) => { if (e.target === d) d.remove(); });
+  document.body.appendChild(d);
+}
+document.addEventListener('input', (e) => {
+  if (e.target.id === 'q') { S.q = e.target.value; rerender(true); }
+  if (e.target.id === 'aq') { S.aq = e.target.value; rerender(true); }
+});
+document.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if (e.target.id === 'flog') {
+    const u = $('#l-user').value.trim().toLowerCase(), p = $('#l-pass').value.trim();
+    if (u === ADM_USER && p.replace(/\s+/g, ' ').toUpperCase() === ADM_PASS) { S.adm = true; S.lerr = ''; try { sessionStorage.setItem('ng-adm', '1'); } catch (x) {} location.hash = 'admin'; }
+    else { S.lerr = 'Usuário ou senha incorretos.'; rerender(); }
+    return;
+  }
+  if (e.target.id === 'fchk') {
+    readAddr();
+    const a = S.addr, dg = String(a.whats || '').replace(/\D/g, '');
+    S.oerr = !(a.nome || '').trim() ? 'Informe seu nome.' : dg.length < 10 ? 'Informe o WhatsApp com DDD.' : S.ship === 'entrega' && !(a.local || '').trim() ? 'Informe a fazenda ou o endereço de entrega.' : '';
+    if (S.oerr) { rerender(); return; }
+    const { gs, fr, tot } = totals();
+    S.order = { num: 'NG-' + String(Date.now() % 100000).padStart(5, '0'), lines: gs.flatMap(g => g.items.map(({ it, q }) => ({ q, t: it.t, vend: it.vend, v: it.preco * q }))), fr, tot,
+      ship: S.ship, payL: (PAYS.find(p => p[0] === S.pay) || PAYS[0])[1], nome: a.nome.trim(), whats: a.whats.trim(), local: (a.local || '').trim(), cidade: (a.cidade || '').trim() };
+    S.cart = []; saveCart();
+    location.hash = 'pedido';
+    return;
+  }
+  if (e.target.id !== 'fcad') return;
+  readForm();
+  const f = S.form, digits = String(f.whats || '').replace(/\D/g, '');
+  S.err = !(f.nome || '').trim() ? 'Informe seu nome.' : digits.length < 10 ? 'Informe o WhatsApp com DDD.' : !f.perfil ? 'Escolha se quer comprar, vender ou os dois.' : !f.ok ? 'Marque a autorização de contato para enviar.' : '';
+  if (S.err) { rerender(); return; }
+  const rec = { nome: f.nome.trim(), whats: f.whats.trim(), cidade: (f.cidade || '').trim(), uf: f.uf || '', faz: (f.faz || '').trim(), perfil: f.perfil, interesses: f.interesses, reb: f.reb || '', obs: (f.obs || '').trim(), criado: Date.now(), origem: 'app' };
+  const btn = e.target.querySelector('[type=submit]'); btn.disabled = true; btn.textContent = 'Enviando…';
+  let saved = false;
+  if (db) { try { const u = await window.claude.use('user'); const uid = u && await u.id(); if (uid) { await db.doc('precadastros/' + uid).set(rec); saved = true; } } catch (x) {} }
+  S.sent = { ...rec, saved };
+  S.form = { perfil: '', interesses: [] };
+  location.hash = 'enviado';
+});
+addEventListener('hashchange', () => { route(); scrollTo(0, 0); });
+route();
+const hot = window.claude?.hot;
+if (hot) { hot.snapshot(() => { readForm(); return { form: S.form }; }); hot.ready?.((d) => { if (d && d.form) { S.form = d.form; rerender(); } }); }
+
+(async () => {
+  const t = setTimeout(() => { if (S.dbState === 'loading') { S.dbState = 'off'; if (location.hash === '#admin') rerender(); } }, 10000);
+  try { db = await (window.claude?.use?.('db') ?? null); } catch (x) { db = null; }
+  if (!db) { clearTimeout(t); S.dbState = 'off'; if (location.hash === '#admin') rerender(); return; }
+  try {
+    unsub = db.collection('precadastros').onSnapshot((snap) => {
+      clearTimeout(t);
+      S.recs = snap.docs.map(d => ({ ...d.data(), _id: d.id })).sort((a, b) => (b.criado || 0) - (a.criado || 0));
+      S.dbState = 'ok'; if (location.hash === '#admin') rerender(true);
+    }, () => { clearTimeout(t); S.dbState = 'off'; if (location.hash === '#admin') rerender(); });
+  } catch (x) { clearTimeout(t); S.dbState = 'off'; }
+})();
+}
+</script>
+</body>
+</html>
