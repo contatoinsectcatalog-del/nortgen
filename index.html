@@ -245,6 +245,7 @@ nav.tabs a span{position:relative}
 .s-contact div{border:1.5px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:4px}.s-contact b{font:700 16px Montserrat;color:var(--navy);margin-top:6px}.s-contact span{color:var(--mute);font-size:14px}.s-contact a{color:var(--goldt);font-weight:700}
 @media (max-width:980px){.s-mini{grid-template-columns:repeat(2,minmax(0,1fr))}.s-qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.s-tabs .s-wrap{height:50px}.s-tabs a{padding:0 12px;font-size:14px}.s-tabs a svg{display:none}.s-contact{grid-template-columns:1fr}.s-qgrid{grid-template-columns:1fr 1fr}.s-qc b{font-size:19px}}
+.gtit{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--navy);margin:10px 0 -2px;padding-top:6px}.gtit:first-child{margin-top:0}.gtit span{font:600 12px Inter;color:var(--mute);background:var(--ivory);border-radius:99px;padding:2px 8px}
 </style>
 </head>
 <body>
@@ -391,13 +392,17 @@ const UFS = ['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','P
 const INTER = ['Boran','Reprodutores','Matrizes','Bezerros','Lotes de animais','Outras raças','Silagem','Ração e palma','Feno e volumosos','Insumos','Sêmen e genética','Sementes e mudas','Máquinas e implementos','Frete e serviços'];
 
 const inCat = (it) => S.cat === 'Todos' || (S.cat === 'Boran' ? it.raca.startsWith('Boran') : S.cat === 'Outras raças' ? it.pec && !['Boran','Nelore'].includes(it.raca) : it.cat === S.cat);
+const grpOf = (it) => it.raca === 'Boran' ? 'Boran' : it.cat;
+const gIdx = (it) => TILES.findIndex(t => t[0] === grpOf(it));
+const ordem = (a, b) => gIdx(a) - gIdx(b) || a.raca.localeCompare(b.raca, 'pt') || (b.central - a.central) || a.km - b.km || a.id - b.id;
+const grouped = (arr) => { let out = '', last = ''; arr.forEach(it => { const g = grpOf(it); if (g !== last) { const n = arr.filter(x => grpOf(x) === g).length; out += `<h3 class="gtit">${(TILES.find(t => t[0] === g) || [g, g])[1]}<span>${n}</span></h3>`; last = g; } out += cardHTML(it); }); return out; };
 function filtered(useFilters) {
   const ql = S.q.trim().toLowerCase();
   return L.filter(it => inCat(it) &&
     (useFilters ? ((S.reg === 'brasil' || (S.reg === 'raio' ? it.km <= 150 : S.reg === 'ce' ? it.uf === 'CE' : NE.includes(it.uf))) &&
       (S.raca === 'Todas' || it.raca.startsWith(S.raca)) && (!S.pmax || it.preco <= S.pmax) &&
       (!ql || (it.t + ' ' + it.raca + ' ' + it.cidade + ' ' + it.cat + ' ' + it.vend).toLowerCase().includes(ql)))
-    : (S.tab === 'todos' || (S.tab === 'central') === it.central))).sort((a, b) => a.km - b.km || a.id - b.id);
+    : (S.tab === 'todos' || (S.tab === 'central') === it.central))).sort(ordem);
 }
 const chipRow = (key, opts, cls = 'wrap') => `<div class="${cls}">${opts.map(([v, l]) => `<button class="chip ${S[key] === v ? 'on' : ''}" data-set="${key}" data-v="${esc(v)}">${l}</button>`).join('')}</div>`;
 const header = () => `<div class="top"><div class="brand"><a class="lg" href="#site" style="text-decoration:none;color:#fff" aria-label="Nortgen: ir para o site"><span><img src="marca-ng.png" alt=""></span><b>NORTGEN</b></a><div class="reg">Sua região<br><b>Quixadá, CE</b></div></div>`;
@@ -416,7 +421,7 @@ const STABS = [['inicio','Início','home'],['vitrine','Vitrine','search'],['cate
 const QSRC = ['Canal Rural / CEPEA','Agrolink','CEPEA / Compre Rural','Compre Rural','Canal Rural / CEPEA','Agrolink','Compre Rural / Scot'];
 function siteHTML() {
   const tab = STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio';
-  const sf = S.sf || 'todos', all = L.filter(it => sfMatch(it, sf)), shown = S.sfAll ? all : all.slice(0, 9);
+  const sf = S.sf || 'todos', all = L.filter(it => sfMatch(it, sf)).sort(ordem), shown = S.sfAll ? all : all.slice(0, 9);
   const nCat = (k) => L.filter(it => { const c = S.cat; S.cat = k; const r = inCat(it); S.cat = c; return r; }).length;
   const waBtn = (msg, label) => `<a class="s-btn wa" href="${waLink(msg)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} ${label}</a>`;
   const title = (h, p, extra = '') => `<div class="s-title"><div><h2>${h}</h2>${p ? `<p>${p}</p>` : ''}</div>${extra}</div>`;
@@ -475,8 +480,8 @@ const V = {
       <div class="tiles">${TILES.map(([k, l, a], i) => `<button class="tile ${S.cat === k ? 'on' : ''}" data-set="cat" data-v="${esc(k)}">${art({ foto: a }, 64, 54)}<span>${l}</span></button>`).join('')}</div>
       ${S.tab !== 'market' && S.cat === 'Todos' ? `<button class="banner" data-set="tab" data-v="central"><div><small>PRODUTOS DA CENTRAL</small><strong>Reprodutor e sêmen Boran, matrizes Nelore</strong><u>Ver ofertas</u></div>${art({ foto: 'boran-touro' }, 130, 128)}</button>
       <button class="banner" style="background:var(--navy);color:#fff" data-set="cat" data-v="Silagem e alimentação animal"><div><small style="color:var(--goldl)">PARA A SECA</small><strong>Silagem, palma e feno perto de você</strong><u>Ver estoques</u></div>${art({ foto: 'silagem-bolsa' }, 130, 128)}</button>` : ''}
-      <div class="sec"><h2>${S.cat !== 'Todos' ? esc(catLabel) : S.tab === 'central' ? 'Ofertas da Central' : 'Perto de você'}</h2><span>${arr.length} anúncios</span></div>
-      <div class="list">${arr.map(cardHTML).join('') || '<p class="small" style="text-align:center;padding:20px">Nenhum anúncio nesta categoria ainda.</p>'}</div>
+      <div class="sec"><h2>${S.cat !== 'Todos' ? esc(catLabel) : S.tab === 'central' ? 'Ofertas da Central' : 'Todos os anúncios'}</h2><span>${arr.length} anúncios</span></div>
+      <div class="list">${grouped(arr) || '<p class="small" style="text-align:center;padding:20px">Nenhum anúncio nesta categoria ainda.</p>'}</div>
       <div class="cta"><h3>Faça seu pré-cadastro</h3><p>Compradores e vendedores de animais, silagem, feno, insumos, máquinas e serviços: cadastre-se para receber ofertas e anunciar primeiro.</p><a class="btn gold" href="#cadastro">Quero me cadastrar</a></div>
       <p class="small" style="padding:10px 16px 20px">Anúncios, preços e vendedores exibidos são demonstrativos.</p>`;
   },
@@ -490,7 +495,7 @@ const V = {
       <span class="lbl">Localização (a partir de Quixadá, CE)</span>${chipRow('reg', [['raio','Até 150 km'],['ce','Ceará'],['nordeste','Nordeste'],['brasil','Todo o Brasil']])}
       <span class="lbl">Preço por unidade</span>${chipRow('pmax', [[0,'Qualquer'],[500,'Até R$ 500'],[10000,'Até R$ 10 mil'],[50000,'Até R$ 50 mil']])}</div>
       <div class="sec"><h2 style="font-size:16px">${arr.length} ${arr.length === 1 ? 'anúncio' : 'anúncios'}</h2><button data-act="clear" style="border:0;background:none;color:var(--goldt);font-weight:700;font-size:14px;min-height:44px">Limpar filtros</button></div>
-      <div class="list">${arr.map(cardHTML).join('') || '<p class="small" style="text-align:center;padding:24px">Nenhum anúncio com esses filtros. Amplie a região ou o preço.</p>'}</div>`;
+      <div class="list">${grouped(arr) || '<p class="small" style="text-align:center;padding:24px">Nenhum anúncio com esses filtros. Amplie a região ou o preço.</p>'}</div>`;
   },
   anuncio(id) {
     const it = L.find(x => x.id === +id) || L[0];
