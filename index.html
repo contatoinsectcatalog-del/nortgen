@@ -232,7 +232,7 @@ nav.tabs a span{position:relative}
 .s-tabs a.on svg{color:var(--gold)}
 .s-panel{min-height:calc(100vh - 124px)}
 @media (prefers-reduced-motion:no-preference){.s-panel{animation:sfade .25s ease-out}@keyframes sfade{from{opacity:0;transform:translateY(6px)}}}
-.s-mini{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:22px}
+.s-mini{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:22px}
 .s-mini a{border:1.5px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:6px;background:#fff}
 .s-mini a:hover{border-color:var(--gold);box-shadow:0 6px 18px rgba(8,28,53,.08)}
 .s-mini b{font:700 16px Montserrat;color:var(--navy)}.s-mini span{font-size:13px;color:var(--mute)}
@@ -246,6 +246,11 @@ nav.tabs a span{position:relative}
 @media (max-width:980px){.s-mini{grid-template-columns:repeat(2,minmax(0,1fr))}.s-qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.s-tabs .s-wrap{height:50px}.s-tabs a{padding:0 12px;font-size:14px}.s-tabs a svg{display:none}.s-contact{grid-template-columns:1fr}.s-qgrid{grid-template-columns:1fr 1fr}.s-qc b{font-size:19px}}
 .gtit{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--navy);margin:10px 0 -2px;padding-top:6px}.gtit:first-child{margin-top:0}.gtit span{font:600 12px Inter;color:var(--mute);background:var(--ivory);border-radius:99px;padding:2px 8px}
+.s-form{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.s-ben{list-style:none;padding:0;margin:22px 0;display:flex;flex-direction:column;gap:12px}.s-ben li{background:var(--ivory);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--mute)}.s-ben b{display:block;color:var(--navy);font:700 15px Montserrat;margin-bottom:2px}
+.s-fimg{width:100%;height:220px;object-fit:cover;border-radius:18px;display:block}
+.s-fcard{border:1.5px solid var(--line);border-radius:22px;background:#fff;box-shadow:0 14px 40px rgba(8,28,53,.08);overflow:hidden}.s-fcard .pad{padding:26px}
+@media (max-width:980px){.s-form{grid-template-columns:1fr;gap:28px}.s-fimg{display:none}}
 </style>
 </head>
 <body>
@@ -417,7 +422,7 @@ const sCard = (it) => `<article class="s-card"><a class="im" href="#anuncio-${it
   <div class="pr">${it.preco ? 'Preço por ' + it.un : 'Preço'}<b>${it.preco ? brl(it.preco) : 'Sob consulta'}</b></div>
   <div class="ac"><a class="s-btn navy" href="#anuncio-${it.id}">Ver anúncio</a><a class="s-btn wa" href="${waLink(`Olá! Vi no site da Nortgen o anúncio "${it.t}" (${it.cidade}-${it.uf}). Pode me passar mais informações?`)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} WhatsApp</a></div>
   <span class="cr">${credTxt(it.foto)}</span></div></article>`;
-const STABS = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['como','Como funciona','check'],['contato','Contato','chat']];
+const STABS = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['como','Como funciona','check'],['cadastro','Pré-cadastro','plus'],['contato','Contato','chat']];
 const QSRC = ['Canal Rural / CEPEA','Agrolink','CEPEA / Compre Rural','Compre Rural','Canal Rural / CEPEA','Agrolink','Compre Rural / Scot'];
 function siteHTML() {
   const tab = STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio';
@@ -438,7 +443,7 @@ function siteHTML() {
       <button class="s-pc" data-gocat="Silagem e alimentação animal" style="border:0;padding:0;text-align:left"><img src="fotos/silagem-bolsa.jpg" alt=""><div><small>Para a seca</small><strong>Silagem, palma e feno perto de você</strong><u>Ver estoques</u></div></button>
       <button class="s-pc" data-gocat="Máquinas e implementos" style="border:0;padding:0;text-align:left"><img src="fotos/trator.jpg" alt=""><div><small>Máquinas e serviços</small><strong>Tratores, ensilagem e frete boiadeiro</strong><u>Ver anúncios</u></div></button>
       </div>
-      <div class="s-mini">${STABS.slice(1).map(([k, l, i]) => `<a href="#s-${k}">${ic(i, '#8A5F14', 22)}<b>${l}</b><span>${{ vitrine: L.length + ' anúncios com foto e preço', categorias: TILES.length + ' categorias do agro', cotacoes: 'Arroba, bezerro, boi magro e milho', como: 'Do pré-cadastro à entrega', contato: 'WhatsApp e pré-cadastro' }[k]}</span></a>`).join('')}</div></div></section>`,
+      <div class="s-mini">${STABS.slice(1).map(([k, l, i]) => `<a href="#s-${k}">${ic(i, '#8A5F14', 22)}<b>${l}</b><span>${{ vitrine: L.length + ' anúncios com foto e preço', categorias: TILES.length + ' categorias do agro', cotacoes: 'Arroba, bezerro, boi magro e milho', como: 'Do pré-cadastro à entrega', cadastro: 'Comprar ou vender: 1 minuto', contato: 'WhatsApp e pré-cadastro' }[k]}</span></a>`).join('')}</div></div></section>`,
     vitrine: () => `<section class="s-sec"><div class="s-wrap">${title('Vitrine', 'Preços de referência baseados na arroba e em cotações de mercado de 2026. Anúncios, vendedores e fotos são demonstrativos.', '<a class="s-btn navy" href="#buscar">Buscar com filtros</a>')}
       <div class="s-chips" role="group" aria-label="Filtrar vitrine">${SF.map(([k, l]) => `<button class="${sf === k ? 'on' : ''}" data-sf="${esc(k)}">${l}<i>${L.filter(it => sfMatch(it, k)).length}</i></button>`).join('')}</div>
       <div class="s-grid">${shown.map(sCard).join('')}</div>
@@ -452,11 +457,15 @@ function siteHTML() {
       <div class="s-steps"><div class="s-step"><h3>Pré-cadastro</h3><p>Comprador ou vendedor informa nome, WhatsApp, cidade e interesses.</p></div><div class="s-step"><h3>Validação</h3><p>A Central confere os dados do vendedor e aprova cada anúncio antes de publicar.</p></div><div class="s-step"><h3>Carrinho e pedido</h3><p>Escolha produtos de vários vendedores, veja o frete estimado e envie o pedido.</p></div><div class="s-step"><h3>Entrega com segurança</h3><p>A Central confirma estoque, frete e pagamento. Animais viajam com GTA.</p></div></div>
       <div class="s-app" style="margin-top:56px"><div><span class="s-kick" style="color:var(--goldt)">App Nortgen</span><h2 style="font-size:clamp(26px,3vw,36px);margin-top:8px">O marketplace inteiro no seu celular</h2>
       <ul><li>Busca por raça, categoria, região e preço</li><li>Carrinho com frete estimado por vendedor</li><li>Pedido enviado direto para a Central pelo WhatsApp</li><li>Pré-cadastro de compradores e vendedores em 1 minuto</li></ul>
-      <div class="s-ctas"><a class="s-btn gold" href="#inicio">Abrir o app</a><a class="s-btn navy" href="#cadastro">Fazer pré-cadastro</a></div>
+      <div class="s-ctas"><a class="s-btn gold" href="#inicio">Abrir o app</a><a class="s-btn navy" href="#s-cadastro">Fazer pré-cadastro</a></div>
       <p class="small" style="margin-top:14px">No Android: abra o app no Chrome, toque nos três pontinhos e escolha "Adicionar à tela inicial".</p></div>
       <div class="s-phone" aria-hidden="true" inert><div>${header()}</div><div class="list">${L.filter(it => it.central).slice(0, 4).map(cardHTML).join('')}</div></div></div></div></section>`,
+    cadastro: () => { const form = V.cadastro(), body = S.sentSite && S.sent ? V.enviado().replace('href="#inicio">Ver anúncios', 'href="#s-vitrine">Ver anúncios') : form.slice(form.indexOf('<form'));
+      return `<section class="s-sec"><div class="s-wrap s-form"><div><span class="s-kick" style="color:var(--goldt)">Pré-cadastro</span><h2 style="font-size:clamp(26px,3vw,36px);margin:8px 0 12px">Compre e anuncie no marketplace da Nortgen</h2><p style="color:var(--mute)">Leva 1 minuto. A equipe da Central valida seus dados e fala com você pelo WhatsApp.</p>
+      <ul class="s-ben"><li><b>Quem compra</b>recebe ofertas de animais, silagem, feno e insumos da sua região.</li><li><b>Quem vende</b>anuncia sem custo na fase de lançamento, depois da validação.</li><li><b>Seus dados</b>são usados só para contato sobre o marketplace, conforme a LGPD.</li></ul>
+      <img src="fotos/nelore-matrizes.jpg" alt="" class="s-fimg"></div><div class="s-fcard">${body}</div></div></section>`; },
     contato: () => `<section class="s-sec"><div class="s-wrap">${title('Contato', 'Fale com a Central ou faça seu pré-cadastro para comprar e anunciar.')}
-      <div class="s-cta"><div><h2>Quer comprar ou anunciar?</h2><p>Faça seu pré-cadastro e receba as ofertas primeiro. Vendedores validados anunciam sem custo na fase de lançamento.</p></div><div class="s-ctas" style="margin:0"><a class="s-btn gold" href="#cadastro">Quero me cadastrar</a>${waBtn('Olá! Vim pelo site da Nortgen e quero saber mais sobre o marketplace.', 'Falar no WhatsApp')}</div></div>
+      <div class="s-cta"><div><h2>Quer comprar ou anunciar?</h2><p>Faça seu pré-cadastro e receba as ofertas primeiro. Vendedores validados anunciam sem custo na fase de lançamento.</p></div><div class="s-ctas" style="margin:0"><a class="s-btn gold" href="#s-cadastro">Quero me cadastrar</a>${waBtn('Olá! Vim pelo site da Nortgen e quero saber mais sobre o marketplace.', 'Falar no WhatsApp')}</div></div>
       <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div><div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#entrar">Entrar no painel</a></span></div></div></div></section>`
   };
   return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#s-inicio"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
@@ -655,7 +664,7 @@ function readForm() {
 // Troca de aba suave: sobe até as abas, depois mostra o conteúdo com fade
 let tabBusy = false;
 async function goTab(h) {
-  if (tabBusy) return; tabBusy = true;
+  if (tabBusy) return; tabBusy = true; if (h !== '#s-cadastro') S.sentSite = false;
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (scrollY > 2) { scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); const t0 = Date.now(); while (scrollY > 2 && Date.now() - t0 < 700) await new Promise(r => setTimeout(r, 16)); if (scrollY > 2) scrollTo(0, 0); }
   if (location.hash !== h) history.pushState(null, '', h);
@@ -746,6 +755,7 @@ document.addEventListener('submit', async (e) => {
   if (db) { try { const u = await window.claude.use('user'); const uid = u && await u.id(); if (uid) { await db.doc('precadastros/' + uid).set(rec); saved = true; } } catch (x) {} }
   S.sent = { ...rec, saved };
   S.form = { perfil: '', interesses: [] };
+  if (!$('#site').hidden) { S.sentSite = true; rerender(); scrollTo({ top: 0, behavior: 'smooth' }); return; }
   location.hash = 'enviado';
 });
 addEventListener('hashchange', () => { route(); scrollTo(0, 0); });
