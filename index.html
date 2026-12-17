@@ -230,7 +230,7 @@ nav.tabs a span{position:relative}
 .s-tabs a:hover{color:var(--navy);background:var(--ivory)}
 .s-tabs a.on{color:var(--navy);border-bottom-color:var(--gold)}
 .s-tabs a.on svg{color:var(--gold)}
-.s-panel{min-height:60vh}
+.s-panel{min-height:calc(100vh - 124px)}
 @media (prefers-reduced-motion:no-preference){.s-panel{animation:sfade .25s ease-out}@keyframes sfade{from{opacity:0;transform:translateY(6px)}}}
 .s-mini{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:22px}
 .s-mini a{border:1.5px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:6px;background:#fff}
@@ -652,9 +652,21 @@ function readForm() {
   if (!$('#fcad')) return;
   Object.assign(S.form, { nome: g('c-nome'), whats: g('c-whats'), cidade: g('c-cidade'), uf: g('c-uf'), faz: g('c-faz'), reb: g('c-reb'), obs: g('c-obs'), ok: $('#c-ok').checked });
 }
+// Troca de aba suave: sobe até as abas, depois mostra o conteúdo com fade
+let tabBusy = false;
+async function goTab(h) {
+  if (tabBusy) return; tabBusy = true;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (scrollY > 2) { scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); const t0 = Date.now(); while (scrollY > 2 && Date.now() - t0 < 700) await new Promise(r => setTimeout(r, 16)); if (scrollY > 2) scrollTo(0, 0); }
+  if (location.hash !== h) history.pushState(null, '', h);
+  route(); tabBusy = false;
+  document.querySelector('.s-tabs a.on')?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: calm ? 'auto' : 'smooth' });
+}
 async function copy(text) { try { await navigator.clipboard.writeText(text); toast('Copiado'); } catch (e) { toast('Não foi possível copiar'); } }
 
 document.addEventListener('click', async (e) => {
+  const st = e.target.closest('a[href^="#s-"]');
+  if (st && !$('#site').hidden) { e.preventDefault(); goTab(st.getAttribute('href')); return; }
   const sc = e.target.closest('[data-scroll]');
   if (sc) { e.preventDefault(); if ($('#site').hidden) { location.hash = sc.dataset.scroll; return; } document.getElementById(sc.dataset.scroll)?.scrollIntoView({ behavior: 'smooth' }); return; }
   const b = e.target.closest('button,[data-set]'); if (!b) return;
@@ -737,6 +749,7 @@ document.addEventListener('submit', async (e) => {
   location.hash = 'enviado';
 });
 addEventListener('hashchange', () => { route(); scrollTo(0, 0); });
+addEventListener('popstate', () => { if (!location.hash || location.hash.startsWith('#s-')) route(); });
 route();
 const hot = window.claude?.hot;
 if (hot) { hot.snapshot(() => { readForm(); return { form: S.form }; }); hot.ready?.((d) => { if (d && d.form) { S.form = d.form; rerender(); } }); }
