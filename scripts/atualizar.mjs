@@ -10,7 +10,7 @@ const TEMAS = [
   ['Boi gordo', '"arroba do boi" OR "boi gordo" preço', /arroba|boi gordo|@/i],
   ['Reposição', 'bezerro OR "boi magro" OR reposição preço gado', /bezerr|boi magro|reposi[çc]|garrote|novilh/i],
   ['Leite', '"preço do leite" produtor', /leite/i],
-  ['Grãos', '"preço do milho" OR "preço da soja" OR "saca de milho"', /milho|soja|sorgo|trigo|saca/i],
+  ['Grãos', '"preço do milho" OR "preço da soja" OR "saca de milho"', /milho|soja|sorgo|trigo|saca|arroz|feij[ãa]o|caf[ée]|algod[ãa]o/i],
   ['Insumos', 'preço fertilizantes OR ração OR silagem OR "sal mineral"', /fertiliz|ra[çc][ãa]o|silagem|sal mineral|insumo|adubo|diesel/i],
   ['Nordeste', 'pecuária preço Ceará OR Nordeste OR Bahia OR Pernambuco', /ceará|nordeste|bahia|pernambuco|piauí|paraíba|semiárido/i]
 ];
@@ -45,14 +45,14 @@ const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, '').
 
 async function noticias() {
   const limite = Date.now() - DIAS * 864e5, todas = [], erros = [];
-  for (const [nome, q] of TEMAS) {
+  for (const [nome, q, re] of TEMAS) {
     try {
       const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:3d')}&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
       for (const i of itens(await get(url)).slice(0, 25)) {
         let t = i.t, fonte = i.fonte;
         const m = t.match(/^(.*) - ([^-]+)$/); if (m) { t = m[1].trim(); fonte = fonte || m[2].trim(); }
         if (!PRECO.test(t)) continue;
-        todas.push({ t, fonte: fonte || 'Google Notícias', link: i.link, data: i.data, tema: nome });
+        todas.push({ t, fonte: fonte || 'Google Notícias', link: i.link, data: i.data, tema: temaDe(t, re.test(t) ? nome : 'Mercado') });
       }
     } catch (e) { erros.push(nome + ': ' + e.message); }
   }
