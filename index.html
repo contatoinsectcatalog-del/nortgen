@@ -167,6 +167,7 @@ nav.tabs a span{position:relative}
 .s-title{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:28px;flex-wrap:wrap}
 .s-title h2{font-size:clamp(26px,3vw,36px);color:var(--navy)}
 .s-title p{color:var(--mute);max-width:560px;margin-top:8px}
+.s-pdf{gap:10px}.s-pdf svg{flex:none;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))}
 .s-promo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .s-pc{position:relative;border-radius:20px;overflow:hidden;min-height:300px;display:flex;align-items:flex-end;color:#fff;text-decoration:none}
 .s-pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
@@ -658,7 +659,7 @@ function siteHTML() {
       <div class="s-qnote"><div><h3>Como lemos a arroba</h3><p>1 arroba (@) = 15 kg de carcaça. Um boi de ~540 kg vivo rende cerca de 18 @. Com a arroba a R$ 390, o animal vale perto de R$ 7.020, que é o preço do lote de bois gordos na vitrine.</p></div><a class="s-btn navy" href="#s-anuncio-7">Ver lote de bois gordos</a></div></div></section>`,
     noticias: () => { loadFeed(); return `<section class="s-sec"><div class="s-wrap s-news">${title('Notícias de preços do agro', 'Arroba, reposição, leite, grãos e insumos: o que está mexendo com os preços, atualizado todos os dias.')}${newsHTML(true)}</div></section>`; },
     aovivo: () => { loadFeed(); return `<section class="s-sec"><div class="s-wrap s-live">${title('Ao vivo', 'Canais do agro e leilões de gado transmitidos agora. Em breve, as transmissões da Central Nortgen.')}${liveHTML()}</div></section>`; },
-    como: () => `<section class="s-sec"><div class="s-wrap">${title('Como funciona', 'Simples para quem compra e para quem vende.')}
+    como: () => `<section class="s-sec"><div class="s-wrap">${title('Como funciona', 'Simples para quem compra e para quem vende.', '<a class="s-btn navy s-pdf" href="Manual-Nortgen.pdf" download="Manual-Nortgen.pdf" title="Baixar o manual de uso em PDF"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="#fff"/><path d="M14 2v5h5" fill="#E8D3A8"/><rect x="3" y="12" width="13" height="7" rx="1.5" fill="#C0392B"/><text x="9.5" y="17.6" text-anchor="middle" font-family="Arial" font-weight="700" font-size="5.2" fill="#fff">PDF</text></svg> Baixar manual em PDF</a>')}
       <div class="s-steps"><div class="s-step"><h3>Pré-cadastro</h3><p>Comprador ou vendedor informa nome, WhatsApp, cidade e interesses.</p></div><div class="s-step"><h3>Validação</h3><p>A Central confere os dados do vendedor e aprova cada anúncio antes de publicar.</p></div><div class="s-step"><h3>Carrinho e pedido</h3><p>Escolha produtos de vários vendedores, veja o frete estimado e envie o pedido.</p></div><div class="s-step"><h3>Entrega com segurança</h3><p>A Central confirma estoque, frete e pagamento. Animais viajam com GTA.</p></div></div>
       <div class="s-app" style="margin-top:56px"><div><span class="s-kick" style="color:var(--goldt)">App Nortgen</span><h2 style="font-size:clamp(26px,3vw,36px);margin-top:8px">O marketplace inteiro no seu celular</h2>
       <ul><li>Busca por raça, categoria, região e preço</li><li>Carrinho com frete estimado por vendedor</li><li>Pedido enviado direto para a Central pelo WhatsApp</li><li>Pré-cadastro de compradores e vendedores em 1 minuto</li></ul>
@@ -671,7 +672,7 @@ function siteHTML() {
       <img src="fotos/nelore-matrizes.jpg" alt="" class="s-fimg"></div><div class="s-fcard">${body}</div></div></section>`; },
     contato: () => `<section class="s-sec"><div class="s-wrap">${title('Contato', 'Fale com a Central ou faça seu pré-cadastro para comprar e anunciar.')}
       <div class="s-cta"><div><h2>Quer comprar ou anunciar?</h2><p>Faça seu pré-cadastro e receba as ofertas primeiro. Vendedores validados anunciam sem custo na fase de lançamento.</p></div><div class="s-ctas" style="margin:0"><a class="s-btn gold" href="#s-cadastro">Quero me cadastrar</a>${waBtn('Olá! Vim pelo site da Nortgen e quero saber mais sobre o marketplace.', 'Falar no WhatsApp')}</div></div>
-      <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div><div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#entrar">Entrar no painel</a></span></div></div></div></section>`
+      <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div><div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#admin">Abrir o painel</a></span></div></div></div></section>`
   };
   return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#s-inicio"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
     <a class="s-btn gold" href="#s-cadastro" style="margin-left:auto">Pré-cadastro</a></div>
