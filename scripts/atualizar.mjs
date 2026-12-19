@@ -1,0 +1,98 @@
+// Atualiza noticias.json (preços do agro) e aovivo.json (canais ao vivo).
+// Roda no GitHub Actions (.github/workflows/atualizar.yml). Node 20+, sem dependências.
+import { writeFileSync, readFileSync, existsSync } from 'node:fs';
+
+const UA = 'Mozilla/5.0 (compatible; NortgenNoticias/1.0)';
+const DIAS = 7, MAX = 60;
+
+// Temas: nome, busca no Google Notícias, palavras que identificam o tema
+const TEMAS = [
+  ['Boi gordo', '"arroba do boi" OR "boi gordo" preço', /arroba|boi gordo|@/i],
+  ['Reposição', 'bezerro OR "boi magro" OR reposição preço gado', /bezerr|boi magro|reposi[çc]|garrote|novilh/i],
+  ['Leite', '"preço do leite" produtor', /leite/i],
+  ['Grãos', '"preço do milho" OR "preço da soja" OR "saca de milho"', /milho|soja|sorgo|trigo|saca/i],
+  ['Insumos', 'preço fertilizantes OR ração OR silagem OR "sal mineral"', /fertiliz|ra[çc][ãa]o|silagem|sal mineral|insumo|adubo|diesel/i],
+  ['Nordeste', 'pecuária preço Ceará OR Nordeste OR Bahia OR Pernambuco', /ceará|nordeste|bahia|pernambuco|piauí|paraíba|semiárido/i]
+];
+const FEEDS = [['Canal Rural', 'https://www.canalrural.com.br/feed/'], ['Compre Rural', 'https://www.comprerural.com/feed/']];
+const PRECO = /pre[çc]o|cota[çc]|arroba|indicador|mercado|valoriz|desvaloriz|queda|alta|recua|sobe|cai |saca|R\$/i;
+
+// Canais ao vivo no YouTube. Para pôr o canal da Central, acrescente uma linha com central: true.
+const CANAIS = [
+  { id: 'UCPumJ2ayrr-JDsA9JDCUDDQ', nome: 'Canal Rural', desc: 'Notícias, mercado e cotações do agro, 24 horas.' },
+  { id: 'UCg7OGZm5onXJ-RDeGW6c7YQ', nome: 'Canal Terraviva', desc: 'Programação do agro da Band, com mercado e pecuária.' },
+  { id: 'UCTQ3gFTy-6jTITsWXsYuMnA', nome: 'TV Leilão Oficial', desc: 'Leilões de gado de corte e elite transmitidos ao vivo.' }
+];
+
+const ent = (s) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, ' ')
+  .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+  .replace(/&quot;/g, '"').replace(/&apos;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
+  .replace(/\s+/g, ' ').trim();
+const tag = (x, t) => { const m = x.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`, 'i')); return m ? ent(m[1]) : ''; };
+
+async function get(url) {
+  const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'pt-BR,pt;q=0.9' }, signal: AbortSignal.timeout(25000) });
+  if (!r.ok) throw new Error(r.status + ' ' + url);
+  return r.text();
+}
+function itens(xml) {
+  return (xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || []).map(x => ({
+    t: tag(x, 'title'), link: tag(x, 'link'), data: new Date(tag(x, 'pubDate')), fonte: tag(x, 'source'), resumo: tag(x, 'description')
+  })).filter(i => i.t && i.link && !isNaN(i.data));
+}
+const temaDe = (txt, padrao) => (TEMAS.find(([, , re]) => re.test(txt)) || [padrao || 'Mercado'])[0];
+const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').slice(0, 70);
+
+async function noticias() {
+  const limite = Date.now() - DIAS * 864e5, todas = [], erros = [];
+  for (const [nome, q] of TEMAS) {
+    try {
+      const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:3d')}&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
+      for (const i of itens(await get(url)).slice(0, 25)) {
+        let t = i.t, fonte = i.fonte;
+        const m = t.match(/^(.*) - ([^-]+)$/); if (m) { t = m[1].trim(); fonte = fonte || m[2].trim(); }
+        if (!PRECO.test(t)) continue;
+        todas.push({ t, fonte: fonte || 'Google Notícias', link: i.link, data: i.data, tema: nome });
+      }
+    } catch (e) { erros.push(nome + ': ' + e.message); }
+  }
+  for (const [fonte, url] of FEEDS) {
+    try {
+      for (const i of itens(await get(url))) {
+        if (!PRECO.test(i.t + ' ' + i.resumo)) continue;
+        todas.push({ t: i.t, fonte, link: i.link, data: i.data, tema: temaDe(i.t + ' ' + i.resumo), resumo: i.resumo.slice(0, 220) });
+      }
+    } catch (e) { erros.push(fonte + ': ' + e.message); }
+  }
+  const vistos = new Set();
+  const lista = todas.filter(n => n.data.getTime() >= limite && n.data.getTime() <= Date.now() + 36e5)
+    .sort((a, b) => b.data - a.data)
+    .filter(n => { const k = norm(n.t); if (vistos.has(k)) return false; vistos.add(k); return true; })
+    .slice(0, MAX).map(n => ({ ...n, data: n.data.toISOString() }));
+  return { lista, erros };
+}
+
+async function aoVivo() {
+  const out = [];
+  for (const c of CANAIS) {
+    const item = { ...c, live: false, video: '', titulo: '' };
+    try {
+      const html = await get(`https://www.youtube.com/channel/${c.id}/live`);
+      const can = (html.match(/<link rel="canonical" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})"/) || [])[1];
+      if (can && /"isLiveNow":true/.test(html)) {
+        item.live = true; item.video = can;
+        item.titulo = ent((html.match(/<meta name="title" content="([^"]*)"/) || [, ''])[1]);
+      }
+    } catch (e) { item.erro = e.message; }
+    out.push(item);
+  }
+  return out;
+}
+
+const agora = new Date().toISOString();
+const { lista, erros } = await noticias();
+const antigo = existsSync('noticias.json') ? JSON.parse(readFileSync('noticias.json', 'utf8')) : null;
+// Se todas as fontes falharem, mantém as notícias anteriores em vez de apagar a aba
+if (lista.length || !antigo) writeFileSync('noticias.json', JSON.stringify({ atualizado: agora, itens: lista, erros }, null, 1));
+writeFileSync('aovivo.json', JSON.stringify({ atualizado: agora, canais: await aoVivo() }, null, 1));
+console.log(`Notícias: ${lista.length} · erros: ${erros.join(' | ') || 'nenhum'}`);
