@@ -55,6 +55,7 @@ a{color:inherit}
 .small{font-size:12px;color:var(--mute)}
 .price{margin-top:auto;font-family:Montserrat;font-weight:800;font-size:17px}
 .price i{font:500 12px Inter;color:var(--mute);font-style:normal}
+.price.sc{color:var(--goldt);font-size:15px}.price.sc i{color:var(--goldt);font-weight:600}
 .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:0 16px 4px}
 .tile{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:6px 4px 8px;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;font-weight:600;line-height:1.15;text-align:center;min-height:92px}
 .tile .ph{border-radius:10px;width:100%!important;max-width:72px;height:54px!important;object-fit:cover}
@@ -195,6 +196,7 @@ nav.tabs a span{position:relative}
 .s-card .meta{font-size:13px;color:var(--mute)}
 .s-card .pr{margin-top:8px;font-size:12px;color:var(--mute)}
 .s-card .pr b{display:block;font:800 22px Montserrat;color:var(--goldt)}
+.s-card .pr{display:block}.s-card .pr u{display:block;margin-top:2px;font:600 12px Inter;color:var(--goldt);text-decoration:none}
 .s-card .ac{display:flex;gap:8px;margin-top:12px}
 .s-card .ac a{flex:1;min-height:44px;font-size:14px;padding:0 12px}
 .s-card .cr{font-size:10.5px;color:#8A93A3}
@@ -425,7 +427,7 @@ const px = (v) => typeof v === 'number' ? v + 'px' : v;
 const art = (it, w, h, alt = '') => `<img class="ph" src="fotos/${it.foto}.jpg" alt="${esc(alt)}" loading="lazy" decoding="async" style="width:${px(w)};height:${px(h)}">`;
 const precoTxt = (it) => it.preco ? `${brl(it.preco)} <i>por ${it.un}</i>` : 'Sob consulta';
 const credTxt = (f) => { const c = CRED[f]; return c ? `Foto ilustrativa: ${c[0]}, ${c[1]}` : 'Foto ilustrativa'; };
-const cardHTML = (it) => `<a class="card" href="#anuncio-${it.id}" style="text-decoration:none">${art(it,104,96)}<div class="tx"><span class="badge ${it.central?'c':''}">${it.central?'Central':'Vendedor validado'}</span><b>${it.t}</b><span class="small">${it.pec ? it.raca : it.cat}</span><span class="small">${it.local}</span><span class="price">${precoTxt(it)}</span></div></a>`;
+const cardHTML = (it) => `<a class="card" href="#anuncio-${it.id}" style="text-decoration:none">${art(it,104,96)}<div class="tx"><span class="badge ${it.central?'c':''}">${it.central?'Central':'Vendedor validado'}</span><b>${it.t}</b><span class="small">${it.pec ? it.raca : it.cat}</span><span class="small">${it.local}</span><span class="price sc">Sob consulta <i>· ver preço ›</i></span></div></a>`;
 
 const S = { tab:'todos', cat:'Todos', raca:'Todas', reg:'brasil', pmax:0, q:'', favs:{}, form:{ perfil:'', interesses:[] }, err:'', sent:null, recs:[], dbState:'loading', adm:false, af:'todos', aq:'' };
 try { S.adm = sessionStorage.getItem('ng-adm') === '1'; } catch (e) {}
@@ -550,7 +552,7 @@ const sfMatch = (it, k) => k === 'todos' || (k === 'volumoso' ? ['Silagem e alim
 const waLink = (msg) => `https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent(msg)}`;
 const sCard = (it) => `<article class="s-card"><a class="im" href="#anuncio-${it.id}" aria-label="${esc(it.t)}">${art(it,'100%',220)}<span class="badge ${it.central?'c':''}">${it.central?'Central Nortgen':'Vendedor validado'}</span></a>
   <div class="bd2"><h3><a href="#anuncio-${it.id}">${it.t}</a></h3><span class="meta">${it.pec ? it.raca + ' · ' + it.cat : it.cat} · ${it.cidade}, ${it.uf}</span>
-  <div class="pr">${it.preco ? 'Preço por ' + it.un : 'Preço'}<b>${it.preco ? brl(it.preco) : 'Sob consulta'}</b></div>
+  <a class="pr" href="#anuncio-${it.id}" style="text-decoration:none">Preço<b>Sob consulta</b><u>Ver preço e detalhes ›</u></a>
   <div class="ac"><a class="s-btn navy" href="#anuncio-${it.id}">Ver anúncio</a><a class="s-btn wa" href="${waLink(`Olá! Vi no site da Nortgen o anúncio "${it.t}" (${it.cidade}-${it.uf}). Pode me passar mais informações?`)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} WhatsApp</a></div>
   <span class="cr">${credTxt(it.foto)}</span></div></article>`;
 const STABS = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['noticias','Notícias','news'],['aovivo','Ao vivo','live'],['como','Como funciona','check'],['cadastro','Pré-cadastro','plus'],['contato','Contato','chat']];
