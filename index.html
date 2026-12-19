@@ -218,6 +218,13 @@ nav.tabs a span{position:relative}
 .s-ad>*,.s-adat>*,.s-adbox>*{min-width:0}.s-adref,.s-adnote{overflow-wrap:anywhere}
 #gate{min-height:100vh;background:linear-gradient(160deg,#081C35 0%,#0E2A4D 100%);display:flex;align-items:center;justify-content:center;padding:24px}
 #gate[hidden],#joao[hidden]{display:none}
+.s-treino .t-score{background:var(--navy);color:#fff;border-radius:18px;padding:22px 26px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:20px}.t-score b{font:800 34px Montserrat;color:#E2BE72}.t-score span{color:#C4CEDB}.t-score i{flex-basis:100%;height:8px;border-radius:9px;background:linear-gradient(90deg,#B37D23 var(--p),rgba(255,255,255,.15) var(--p))}
+.t-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.t-card{border:1.5px solid var(--line);border-radius:18px;padding:20px 22px;background:#fff;margin-bottom:20px}.t-card h3{font-size:18px;margin-bottom:10px}
+#ftreino{display:flex;gap:8px}#ftreino input{flex:1;min-width:0;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 12px;font:15px Inter}
+.t-prev{background:#F7F5F0;border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.5}.t-prev a{color:#8A5F14;font-weight:600}.t-prev .j-ad{display:block;margin-top:8px;padding:8px 10px;border:1.5px solid #E6E2D8;border-radius:12px;text-decoration:none;background:#fff}.t-prev .j-ad b{display:block;color:#081C35}.t-prev .j-ad span{font-size:12px;color:#5A6577}
+.t-fal{margin:8px 0 0;padding-left:18px;font-size:14px;max-height:220px;overflow:auto}.t-fal i{color:#8A93A3;font-size:12px}.t-rot{padding-left:20px;font-size:14px;display:flex;flex-direction:column;gap:6px}
+.t-tab{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}.t-tab th{text-align:left;background:var(--navy);color:#fff;padding:8px}.t-tab td{padding:7px 8px;border-bottom:1px solid var(--line)}.t-tab tr.bad td{background:#FDECEA;color:#B42318}
+@media(max-width:800px){.t-grid{grid-template-columns:1fr}}
 .j-fab{position:fixed;right:22px;bottom:94px;width:60px;height:60px;border-radius:99px;border:3px solid #B37D23;padding:0;background:#081C35;box-shadow:0 8px 22px rgba(0,0,0,.28);z-index:41;cursor:pointer}
 .j-fab>svg{width:100%;height:100%;display:block;border-radius:99px}
 .j-tip{position:absolute;right:70px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#fff;color:#081C35;font:700 13px Inter;padding:8px 12px;border-radius:12px;box-shadow:0 6px 18px rgba(8,28,53,.18)}
@@ -382,6 +389,8 @@ nav.tabs a span{position:relative}
 <main id="view"><div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div></div></div><p class="pad">Carregando…</p></main>
 <nav class="tabs" id="tabs" aria-label="Navegação principal"></nav>
 </div>
+<script src="joao-base.js"></script>
+<script src="joao-testes.js"></script>
 <script>
 {
 const CENTRAL_WA = '34997974485'; // número da Central com DDD, só dígitos, ex.: 85999998888
@@ -611,7 +620,7 @@ const sCard = (it) => `<article class="s-card"><a class="im" href="#s-anuncio-${
 const STABS = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['noticias','Notícias','news'],['aovivo','Ao vivo','live'],['como','Como funciona','check'],['cadastro','Pré-cadastro','plus'],['contato','Contato','chat']];
 const QSRC = ['Canal Rural / CEPEA','Agrolink','CEPEA / Compre Rural','Compre Rural','Canal Rural / CEPEA','Agrolink','Compre Rural / Scot'];
 function siteHTML() {
-  const pg = S.stab === 'anuncio' ? 'anuncio' : STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio', tab = pg === 'anuncio' ? 'vitrine' : pg;
+  const pg = ['anuncio', 'treino'].includes(S.stab) ? S.stab : STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio', tab = pg === 'anuncio' ? 'vitrine' : pg === 'treino' ? 'contato' : pg;
   const inK = (it, k) => { const c = S.cat; S.cat = k; const r = inCat(it); S.cat = c; return r; };
   const nCat = (k) => L.filter(it => inK(it, k)).length;
   const sf = S.sf || 'todos', scat = S.scat || '', all = L.filter(it => sfMatch(it, sf) && (!scat || inK(it, scat))).sort(ordem), shown = S.sfAll ? all : all.slice(0, 9);
@@ -619,6 +628,18 @@ function siteHTML() {
   const waBtn = (msg, label) => `<a class="s-btn wa" href="${waLink(msg)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} ${label}</a>`;
   const title = (h, p, extra = '') => `<div class="s-title"><div><h2>${h}</h2>${p ? `<p>${p}</p>` : ''}</div>${extra}</div>`;
   const P = {
+    treino: () => { if (!S.adm) return `<section class="s-sec"><div class="s-wrap">${title('Treino do João', 'Área da equipe da Central.')}</div></section>`;
+      const { res, ok, total } = joaoTreinoRun(), pct = total ? Math.round(ok / total * 100) : 0, fal = joaoFalhas(), tr = S.jtry ? joaoEntender(S.jtry) : null;
+      const row = (x) => `<tr class="${x.ok ? '' : 'bad'}"><td>${x.ok ? '✓' : '✗'}</td><td>${esc(x.p)}</td><td>${x.anuncio ? 'anúncio ' + x.anuncio : esc(x.tema)}</td><td>${esc(x.r.tema || '—')}${x.r.ads.length ? ' · anúncios ' + x.r.ads.map(a => a.id).join(', ') : ''}</td></tr>`;
+      return `<section class="s-sec"><div class="s-wrap s-treino">${title('Treino do João', `Base ${esc(JB.versao || '')} · ${JB.temas.length} temas · ${total} perguntas de treino`)}
+      <div class="t-score"><b>${ok} de ${total}</b><span>perguntas de treino respondidas certo (${pct}%)</span><i style="--p:${pct}%"></i></div>
+      <div class="t-grid"><div class="t-card"><h3>Testar uma pergunta</h3><form id="ftreino"><input id="t-q" placeholder="Ex.: vcs entregam em sobral?" value="${esc(S.jtry || '')}"><button class="s-btn navy">Testar</button></form>
+      ${tr ? `<p class="small" style="margin:10px 0">Tema entendido: <b>${esc(tr.tema || 'nenhum (manda para o WhatsApp)')}</b> · pontuação ${tr.score}${tr.ads.length ? ' · anúncios: ' + tr.ads.map(a => a.t).join(', ') : ''}</p><div class="t-prev">${joaoResp(S.jtry)}</div>` : ''}</div>
+      <div class="t-card"><h3>Perguntas que o João não soube</h3><p class="small">Neste aparelho. As de clientes chegam no WhatsApp da Central começando com "Pergunta que o João não soube responder".</p>
+      ${fal.length ? `<ul class="t-fal">${fal.slice(0, 30).map(f => `<li>${esc(f.q)} <i>${new Date(f.t).toLocaleDateString('pt-BR')}</i></li>`).join('')}</ul><div style="display:flex;gap:8px;margin-top:10px"><button class="s-btn navy" data-act="jcopy">Copiar lista</button><button class="s-btn line" data-act="jclear" style="color:var(--navy);border-color:var(--line)">Limpar</button></div>` : '<p class="small" style="margin-top:8px">Nenhuma por enquanto.</p>'}</div></div>
+      <div class="t-card"><h3>Rotina de treino (toda semana)</h3><ol class="t-rot"><li>Junte as perguntas que o João não soube: as do WhatsApp ("Pergunta que o João não soube responder") e a lista acima.</li><li>Para cada uma, decida a resposta certa com a Central. Só ensine o que é verdade.</li><li>No arquivo <b>joao-base.js</b>, acrescente a pergunta nos <b>exemplos</b> do tema certo (ou crie um tema novo) e as palavras novas em <b>palavras</b>.</li><li>No arquivo <b>joao-testes.js</b>, acrescente a pergunta com o tema esperado.</li><li>Abra esta página: a nota precisa continuar em 100%. Se algum teste quebrar, ajuste as palavras e teste de novo.</li><li>Publique e limpe a lista. Uma vez por mês, revise respostas que mudaram (frete, pagamento, cotações).</li></ol></div>
+      <details class="t-card" ${ok < total ? 'open' : ''}><summary><b>Ver as ${total} perguntas de treino</b>${ok < total ? ` · <span style="color:#B42318">${total - ok} com erro</span>` : ''}</summary><table class="t-tab"><thead><tr><th></th><th>Pergunta</th><th>Esperado</th><th>João entendeu</th></tr></thead><tbody>${[...res.filter(x => !x.ok), ...res.filter(x => x.ok)].map(row).join('')}</tbody></table></details>
+      </div></section>`; },
     anuncio: () => { const it = L.find(x => x.id === +S.said) || L[0];
       const msg = `Olá! Vi no site da Nortgen o anúncio "${it.t}" de ${it.vend} (${it.preco ? brl(it.preco) + ' por ' + it.un : 'preço sob consulta'}, ${it.cidade}-${it.uf}). Ainda está disponível?`;
       return `<section class="s-sec"><div class="s-wrap"><a class="s-back" href="#s-vitrine">‹ Voltar à vitrine</a>
@@ -672,7 +693,7 @@ function siteHTML() {
       <img src="fotos/nelore-matrizes.jpg" alt="" class="s-fimg"></div><div class="s-fcard">${body}</div></div></section>`; },
     contato: () => `<section class="s-sec"><div class="s-wrap">${title('Contato', 'Fale com a Central ou faça seu pré-cadastro para comprar e anunciar.')}
       <div class="s-cta"><div><h2>Quer comprar ou anunciar?</h2><p>Faça seu pré-cadastro e receba as ofertas primeiro. Vendedores validados anunciam sem custo na fase de lançamento.</p></div><div class="s-ctas" style="margin:0"><a class="s-btn gold" href="#s-cadastro">Quero me cadastrar</a>${waBtn('Olá! Vim pelo site da Nortgen e quero saber mais sobre o marketplace.', 'Falar no WhatsApp')}</div></div>
-      <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div><div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#admin">Abrir o painel</a></span></div></div></div></section>`
+      <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div><div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#admin">Abrir o painel</a> · <a href="#s-treino">Treino do João</a></span></div></div></div></section>`
   };
   return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#s-inicio"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
     <a class="s-btn gold" href="#s-cadastro" style="margin-left:auto">Pré-cadastro</a></div>
@@ -853,39 +874,58 @@ const waText = (r) => `Pré-cadastro Nortgen\nNome: ${r.nome}\nWhatsApp: ${r.wha
 const JOAO_AV = `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#081C35"/><circle cx="32" cy="38" r="13" fill="#F2D3A8"/><path d="M8 30c6-3 14-4 24-4s18 1 24 4c-4 2-12 3-24 3S12 32 8 30z" fill="#B37D23"/><path d="M19 28c1-9 6-15 13-15s12 6 13 15c-8 1-18 1-26 0z" fill="#C9963E"/><rect x="19" y="24" width="26" height="4" fill="#081C35" opacity=".55"/><circle cx="27" cy="38" r="1.8" fill="#081C35"/><circle cx="37" cy="38" r="1.8" fill="#081C35"/><path d="M27 44c3 2.5 7 2.5 10 0" stroke="#081C35" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
 const jn = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const jLink = (h, t) => `<a href="${h}" data-jgo="1">${t}</a>`;
-const JKB = [
-  [['oi','ola','bom dia','boa tarde','boa noite','e ai','opa'], () => 'Opa, tudo bem? Sou o João, da Nortgen. Posso ajudar com anúncios, preços, frete, pagamento, cadastro, cotações e notícias. O que você procura?'],
-  [['obrigad','valeu','brigad'], () => 'Por nada! Se precisar, é só chamar. 🤠'],
-  [['nortgen','quem sao','o que e','marketplace','central'], () => 'A Nortgen é a Central Genética de Doadoras, em Quixadá (CE). O marketplace reúne a genética Boran da Central e anúncios de vendedores validados: animais, silagem, palma, feno, insumos, máquinas e serviços.'],
-  [['comprar','compro','pedido','carrinho','fechar'], () => `Para comprar: abra o anúncio na ${jLink('#s-vitrine', 'Vitrine')}, veja preço e detalhes e toque em <b>Negociar pelo WhatsApp</b>. A Central confirma estoque, frete e pagamento antes de qualquer cobrança.`],
-  [['frete','entrega','transporte','carreta','caminhao','prancha','km'], () => 'O frete é estimado pela distância, um por vendedor:<br>• Carreta boiadeira (animais): R$ 10/km, mínimo R$ 450 (local R$ 250)<br>• Caminhão de carga (silagem, feno, insumos): R$ 5/km, mínimo R$ 180 (local R$ 120)<br>• Prancha (máquinas): R$ 12/km, mínimo R$ 600 (local R$ 300)<br>• Retirada no vendedor: grátis<br>O valor final é confirmado pela Central com a transportadora.'],
-  [['pagamento','pagar','pix','boleto','parcel','cartao','credito'], () => 'Formas de pagamento: Pix, boleto (3 dias úteis), parcelado com a Central (sujeito a análise de crédito) ou na entrega/retirada. Nada é cobrado antes de a Central confirmar o pedido.'],
-  [['cadastr','anunciar','anuncio meu','vender','vendo','quero vender'], () => `Faça o ${jLink('#s-cadastro', 'pré-cadastro')} marcando "Quero vender" (leva 1 minuto). A Central valida seus dados e libera a publicação. Na fase de lançamento, anunciar não tem custo.`],
-  [['boran'], () => 'O Boran é um zebuíno africano (Quênia), rústico e adaptado ao calor e à seca, com boa fertilidade e temperamento manso. A Central Nortgen trabalha com reprodutores PO e sêmen Boran para o semiárido.'],
-  [['gta','document','sanitar','atestado','registro','vacina'], () => 'Animais viajam com GTA emitida para o comprador, com os atestados sanitários exigidos no estado. O registro genealógico é informado no anúncio. Recomendamos avaliação veterinária antes de fechar.'],
-  [['cotacao','cotacoes','arroba','boi gordo','bezerro','boi magro','milho','cepea'], () => 'Cotações de referência:<br>' + QUOTES.map(([l, v, d]) => `• ${l}: <b>${v}</b> (${d})`).join('<br>') + `<br>Mais em ${jLink('#s-cotacoes', 'Cotações')}.`],
-  [['noticia','noticias','mercado','novidade'], () => { const it = FEED.noticias && FEED.noticias.itens; return it && it.length ? 'Últimas notícias de preços:<br>' + it.slice(0, 3).map(n => `• ${esc(n.t)} <i>(${esc(n.fonte)})</i>`).join('<br>') + `<br>Veja todas em ${jLink('#s-noticias', 'Notícias')}.` : `As notícias de preços estão em ${jLink('#s-noticias', 'Notícias')}, atualizadas várias vezes ao dia.`; }],
-  [['ao vivo','live','leilao','leiloes','transmiss','canal rural','terraviva'], () => `Na aba ${jLink('#s-aovivo', 'Ao vivo')} você assiste ao Canal Rural, Terraviva e TV Leilão. As transmissões da Central Nortgen estão chegando: dá para pedir aviso pelo WhatsApp.`],
-  [['whatsapp','telefone','contato','falar com','atendente','humano','pessoa','ligar'], () => `Fale com a Central pelo WhatsApp (34) 9 9797-4485. ${jWa('Olá! Vim pelo João, assistente do site da Nortgen.')}`],
-  [['app','aplicativo','play store','baixar','celular'], () => 'O app Nortgen vai chegar à Play Store. Quem faz o pré-cadastro recebe o aviso pelo WhatsApp no lançamento. Por enquanto, use este site pelo celular.'],
-  [['lgpd','dados','privacidade'], () => 'Seus dados do pré-cadastro e dos pedidos são usados só para contato sobre o marketplace, conforme a LGPD.'],
-  [['regiao','distancia','perto','quixada','onde fica','localiza'], () => 'A Central fica em Quixadá (CE) e atende todo o Brasil. Nesta versão, as distâncias dos anúncios são calculadas a partir de Quixadá.'],
-  [['senha','login','acesso','entrar'], () => 'Para acesso ou troca de senha, fale com a Central pelo WhatsApp (34) 9 9797-4485.'],
-  [['sob consulta','quanto custa','valor','preco','precos'], () => `Na vitrine aparece "Sob consulta"; o preço fica dentro do anúncio. Me diga o produto (ex.: "silagem", "Boran", "feno") que eu mostro os valores, ou veja a ${jLink('#s-vitrine', 'Vitrine')}.`],
-  [['seca','silagem','palma','feno','volumoso','racao'], null]
-];
 const jWa = (q) => `<a class="j-wa" href="${waLink(q)}" target="_blank" rel="noopener">${ic('chat', '#fff', 16)} Falar com a Central</a>`;
-const JSTOP = new Set(['para','com','tem','voce','voces','quero','queria','preciso','qual','quais','como','onde','quanto','sobre','uma','uns','umas','dos','das','que','por','mais','esta','isso','algum','alguma','venda','vende','vendem','tudo','sim','nao']);
-function joaoResp(q) {
-  const n = jn(q), w = n.split(/[^a-z0-9]+/).filter(x => x.length >= 3 && !JSTOP.has(x));
-  const its = L.map(it => { const hay = jn(it.t + ' ' + it.cat + ' ' + it.raca + ' ' + it.cidade); return [it, w.filter(x => hay.includes(x.replace(/s$/, ''))).length]; }).filter(([, s]) => s).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([it]) => it);
-  let best = null, bs = 0; const jHas = (k) => new RegExp('(^|[^a-z])' + k.replace(/ /g, '[^a-z]+') + (k.length <= 4 ? '([^a-z]|$)' : ''), '').test(n);
-  JKB.forEach(([ks, f]) => { const s = ks.filter(jHas).length; if (f && s > bs) { best = f; bs = s; } });
-  const ads = its.length ? (best ? '<br><br>' : '') + 'Achei estes anúncios:' + its.map(it => `<a class="j-ad" href="#s-anuncio-${it.id}" data-jgo="1"><b>${it.t}</b><span>${it.preco ? brl(it.preco) + ' por ' + it.un : 'Sob consulta'} · ${it.cidade}, ${it.uf}</span></a>`).join('') : '';
-  if (best || ads) return (best ? best() : '') + ads;
-  return `Ainda não sei responder isso. A equipe da Central responde rapidinho no WhatsApp: ${jWa('Olá! Tenho uma dúvida: ' + q)}`;
+// --- Motor de entendimento (a base fica em joao-base.js, os testes em joao-testes.js) ---
+const JB = window.JOAO_BASE || { temas: [], saudacao: 'Olá! Sou o João.', naoSei: 'Fale com a Central:', sugestoes: [] };
+const JSYN = [[/\b(voces|voce|vcs|vc) (vendem|vende)\b/g, 'tem'], [/\bvcs\b/g, 'voces'], [/\bvc\b/g, 'voce'], [/\b(qnt|qto|qnto)\b/g, 'quanto'], [/\bpq\b/g, 'por que'], [/\b(wpp|whats|zapzap)\b/g, 'whatsapp'], [/\bpra\b/g, 'para'], [/\bpro\b/g, 'para o'], [/\btb\b/g, 'tambem'], [/\b(voces|voce) compram\b/g, 'quero vender'], [/\btem (.{1,40}) para vender\b/g, 'tem $1'], [/\bta\b/g, 'esta'], [/\bq\b/g, 'que']];
+const jprep = (s) => { let t = jn(s).replace(/[^a-z0-9@ ]+/g, ' '); JSYN.forEach(([r, v]) => { t = t.replace(r, v); }); return t.replace(/\s+/g, ' ').trim(); };
+const jstem = (w) => { if (w.length <= 3) return w; w = w.replace(/(oes|aes)$/, 'ao').replace(/(es|s)$/, ''); return w.length > 4 ? w.replace(/[aeo]$/, '') : w; };
+const jtok = (s) => jprep(s).split(' ').filter(Boolean).map(jstem);
+const jlev = (a, b) => { if (Math.abs(a.length - b.length) > 2) return 9; let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[b.length]; };
+const jeq = (k, w) => k === w || (k.length >= 6 && w.length >= 5 && k[0] === w[0] && jlev(k, w) <= (k.length >= 8 ? 2 : 1));
+const JSTOP = new Set(['para','com','tem','voce','voces','quero','queria','preciso','qual','quais','como','onde','quanto','sobre','uma','uns','umas','dos','das','que','por','mais','esta','isso','algum','alguma','tudo','sim','nao','ele','ela','meu','minha','seu','sua','aqui','ai','la','ser','sao','vai','faz','fazer','pode','posso','tambem','muito','gostaria','procuro','procurando','alguem'].map(jstem));
+const JPSTOP = new Set([...JSTOP, ...['preco','valor','custa','custo','venda','vende','vendem','comprar','compra','barato','caro','quantos','hoje','agora','lote','gado','animal','animais'].map(jstem)]);
+const jcont = (toks) => toks.filter(w => w.length >= 3 && !JSTOP.has(w));
+const JIDX = JB.temas.map(t => ({ t, kws: t.palavras.map(jtok), exs: t.exemplos.map(e => new Set(jcont(jtok(e)))) }));
+const JHAY = L.map(it => ({ it, toks: jtok(`${it.t} ${it.raca} ${it.cat} ${it.cidade} ${it.cat === 'Reprodutores' ? 'touro' : ''} ${it.cat === 'Matrizes' ? 'vaca' : ''}`) }));
+function joaoEntender(q) {
+  const qt = jtok(q), qc = jcont(qt), qs = new Set(qc);
+  const scored = JIDX.map(({ t, kws, exs }) => {
+    let s = 0;
+    kws.forEach(k => { if (k.length === 1) { if (qt.some(w => jeq(k[0], w))) s += 1; } else { for (let i = 0; i + k.length <= qt.length; i++) if (k.every((w, j) => w === qt[i + j])) { s += 1 + 0.5 * (k.length - 1); break; } } });
+    let jac = 0; exs.forEach(e => { if (!e.size || !qs.size) return; const inter = [...qs].filter(w => e.has(w)).length; jac = Math.max(jac, inter / new Set([...qs, ...e]).size); });
+    return { t, s: s + 3 * jac, kw: s, jac };
+  }).filter(x => x.s >= 1 && (x.kw >= 1 || x.jac >= 0.5)).sort((a, b) => b.s - a.s);
+  const forte = scored.find(x => !x.t.fraco), fraco = scored.find(x => x.t.fraco);
+  const best = forte || fraco || null;
+  const pq = qc.filter(w => !JPSTOP.has(w));
+  const ps = JHAY.map(({ it, toks }) => [it, pq.filter(w => toks.some(k => jeq(k, w))).length]).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1] || (b[0].central - a[0].central));
+  const mx = ps.length ? ps[0][1] : 0;
+  const showAds = mx && ((best && best.t.anuncios) || mx >= 2 || !best);
+  const ads = showAds ? ps.filter(([, s]) => s >= Math.max(1, mx - 1)).slice(0, 3).map(([it]) => it) : [];
+  return { tema: best ? best.t.id : null, score: best ? +best.s.toFixed(2) : 0, temaObj: best ? best.t : null, ads };
 }
-const JSUG = ['Como comprar?', 'Quanto custa o frete?', 'Tem silagem?', 'Cotação da arroba', 'Quero vender'];
+function joaoTexto(r) {
+  return r.resposta.replace(/\{WA\}/g, jWa('Olá! Vim pelo João, assistente do site da Nortgen.'))
+    .replace(/\{LINK:([^|}]+)\|([^}]+)\}/g, (_, h, t) => jLink(h, t))
+    .replace(/\{COTACOES\}/g, QUOTES.map(([l, v, d]) => `• ${l}: <b>${v}</b> (${d})`).join('<br>'))
+    .replace(/\{NOTICIAS\}/g, () => { const it = FEED.noticias && FEED.noticias.itens; return it && it.length ? 'Últimas notícias de preços:<br>' + it.slice(0, 3).map(n => `• ${esc(n.t)} <i>(${esc(n.fonte)})</i>`).join('<br>') + `<br>Veja todas em ${jLink('#s-noticias', 'Notícias')}.` : `As notícias de preços do agro estão em ${jLink('#s-noticias', 'Notícias')}, atualizadas várias vezes ao dia.`; });
+}
+const JFALHAS = 'ng-joao-falhas';
+const joaoFalhas = () => { try { return JSON.parse(localStorage.getItem(JFALHAS) || '[]'); } catch (x) { return []; } };
+function joaoResp(q) {
+  const r = joaoEntender(q);
+  const ads = r.ads.length ? (r.temaObj ? '<br><br>' : '') + 'Achei estes anúncios:' + r.ads.map(it => `<a class="j-ad" href="#s-anuncio-${it.id}" data-jgo="1"><b>${it.t}</b><span>${it.preco ? brl(it.preco) + ' por ' + it.un : 'Sob consulta'} · ${it.cidade}, ${it.uf}</span></a>`).join('') : '';
+  if (r.temaObj || ads) return (r.temaObj ? joaoTexto(r.temaObj) : '') + ads;
+  try { const f = joaoFalhas(); f.unshift({ q, t: Date.now() }); localStorage.setItem(JFALHAS, JSON.stringify(f.slice(0, 200))); } catch (x) {}
+  return `${JB.naoSei} ${jWa('Olá! Pergunta que o João não soube responder: ' + q)}`;
+}
+function joaoTreinoRun() {
+  const T = window.JOAO_TESTES || [];
+  const res = T.map(c => { const r = joaoEntender(c.p); const ok = c.anuncio ? r.ads.some(it => it.id === c.anuncio) : c.tema === 'naosei' ? !r.tema && !r.ads.length : r.tema === c.tema; return { ...c, r, ok }; });
+  return { res, ok: res.filter(x => x.ok).length, total: res.length };
+}
+const JSUG = JB.sugestoes.length ? JB.sugestoes : ['Como comprar?', 'Quanto custa o frete?', 'Tem silagem?'];
 const J = { open: false, msgs: [] };
 function joaoMsg(who, html) { J.msgs.push([who, html]); const b = $('#j-body'); if (!b) return; b.insertAdjacentHTML('beforeend', `<div class="j-m ${who}">${who === 'bot' ? `<span class="j-av">${JOAO_AV}</span>` : ''}<div>${html}</div></div>`); b.scrollTop = b.scrollHeight; }
 function joaoRender() {
@@ -895,7 +935,7 @@ function joaoRender() {
     <form id="fjoao"><input id="j-in" placeholder="Escreva sua dúvida…" autocomplete="off" aria-label="Sua dúvida"><button aria-label="Enviar">${ic('back', '#081C35', 18).replace('<svg', '<svg style="transform:rotate(180deg)"')}</button></form>
     <p class="j-foot">Assistente automático. Para negociar, fale com a Central no WhatsApp.</p></section>` : ''}
     <button class="j-fab" data-jact="toggle" aria-label="${J.open ? 'Fechar o João' : 'Tirar dúvidas com o João'}" aria-expanded="${J.open}">${JOAO_AV}${J.open ? '' : '<span class="j-tip">Dúvidas? Fale com o João</span>'}</button>`;
-  if (J.open) { const m = J.msgs; J.msgs = []; if (!m.length) joaoMsg('bot', 'Olá! Sou o João 🤠 Tiro dúvidas sobre anúncios, preços, frete, pagamento, cadastro e cotações. Como posso ajudar?'); else m.forEach(([w, h]) => joaoMsg(w, h)); $('#j-in').focus(); }
+  if (J.open) { const m = J.msgs; J.msgs = []; if (!m.length) joaoMsg('bot', JB.saudacao); else m.forEach(([w, h]) => joaoMsg(w, h)); $('#j-in').focus(); }
 }
 function joaoAsk(q) { q = q.trim(); if (!q) return; joaoMsg('me', esc(q)); setTimeout(() => joaoMsg('bot', joaoResp(q)), 350); }
 document.addEventListener('click', (e) => {
@@ -904,7 +944,7 @@ document.addEventListener('click', (e) => {
   else if (t.dataset.jsug) joaoAsk(t.dataset.jsug);
   else if (t.dataset.jgo && matchMedia('(max-width:600px)').matches) { J.open = false; setTimeout(joaoRender); }
 });
-document.addEventListener('submit', (e) => { if (e.target.id !== 'fjoao') return; e.preventDefault(); const i = $('#j-in'); joaoAsk(i.value); i.value = ''; });
+document.addEventListener('submit', (e) => { if (e.target.id === 'ftreino') { e.preventDefault(); S.jtry = $('#t-q').value.trim(); rerender(); return; } if (e.target.id !== 'fjoao') return; e.preventDefault(); const i = $('#j-in'); joaoAsk(i.value); i.value = ''; });
 
 // ===== Login de entrada (protótipo: trava só a tela; não protege dados no servidor) =====
 const GATE_HASH = '3a6263725caa0476889bd88d4dbec1f7273c854f1abeef933cabcfd71434f730';
@@ -931,7 +971,8 @@ function route() {
   if (isSite) { S.stab = raw.startsWith('s-') ? raw.slice(2) : 'inicio';
     if (S.stab.startsWith('anuncio-')) { S.said = S.stab.slice(8); S.stab = 'anuncio'; }
     $('#site').innerHTML = siteHTML(); const ad = S.stab === 'anuncio' && L.find(x => x.id === +S.said);
-    document.title = ad ? ad.t + ' · Nortgen Marketplace' : 'Nortgen Marketplace'; return; }
+    document.title = ad ? ad.t + ' · Nortgen Marketplace' : 'Nortgen Marketplace';
+    if (S.stab === 'treino' && S.adm) { const r = joaoTreinoRun(); document.title = `Treino João: ${r.ok}/${r.total}`; } return; }
   const h = raw;
   const [name, arg] = h.startsWith('anuncio-') ? ['anuncio', h.slice(8)] : [h, null];
   const fn = V[name] || V.inicio;
@@ -997,6 +1038,8 @@ document.addEventListener('click', async (e) => {
   if (a === 'close') $('.sheet')?.remove();
   if (a === 'copysent') copy(waText(S.sent));
   if (a === 'logout' || a === 'sair') { sair(); return; }
+  if (a === 'jcopy') { copy(joaoFalhas().map(f => f.q).join('\n')); return; }
+  if (a === 'jclear') { try { localStorage.removeItem(JFALHAS); } catch (x) {} rerender(); return; }
   if (a === 'csv') {
     const cols = ['nome','whats','cidade','uf','faz','perfil','interesses','reb','obs','criado'];
     const q = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
