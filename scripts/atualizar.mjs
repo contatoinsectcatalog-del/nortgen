@@ -14,7 +14,9 @@ const TEMAS = [
   ['Insumos', 'preço fertilizantes OR ração OR silagem OR "sal mineral"', /fertiliz|ra[çc][ãa]o|silagem|sal mineral|insumo|adubo|diesel/i],
   ['Nordeste', 'pecuária preço Ceará OR Nordeste OR Bahia OR Pernambuco', /ceará|nordeste|bahia|pernambuco|piauí|paraíba|semiárido/i]
 ];
-const FEEDS = [['Canal Rural', 'https://www.canalrural.com.br/feed/'], ['Compre Rural', 'https://www.comprerural.com/feed/']];
+const FEEDS = [['Canal Rural', 'https://www.canalrural.com.br/feed/'], ['Compre Rural', 'https://www.comprerural.com/feed/'],
+  ['Farmnews', 'https://www.farmnews.com.br/feed/'], ['Forbes Agro', 'https://forbes.com.br/forbesagro/feed/']];
+const BROWSER = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
 const PRECO = /pre[çc]o|cota[çc]|arroba|indicador|mercado|valoriz|desvaloriz|queda|alta|recua|sobe|cai |saca|R\$/i;
 
 // Canais ao vivo no YouTube. Para pôr o canal da Central, acrescente uma linha com central: true.
@@ -35,11 +37,42 @@ async function get(url, ua = UA) {
   if (!r.ok) throw new Error(r.status + ' ' + url);
   return r.text();
 }
+const unq = (s) => (s || '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?38;/g, '&');
+function imgDe(x) {
+  const m = x.match(/<media:content[^>]*url="([^"]+)"/i) || x.match(/<media:thumbnail[^>]*url="([^"]+)"/i) ||
+    x.match(/<enclosure[^>]*url="([^"]+\.(?:jpe?g|png|webp)[^"]*)"/i) || unq(x).match(/<img[^>]*src="([^"]+)"/i);
+  return m ? unq(m[1]) : '';
+}
 function itens(xml) {
   return (xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || []).map(x => ({
-    t: tag(x, 'title'), link: tag(x, 'link'), data: new Date(tag(x, 'pubDate')), fonte: tag(x, 'source'), resumo: tag(x, 'description')
+    t: tag(x, 'title'), link: tag(x, 'link'), data: new Date(tag(x, 'pubDate')), fonte: tag(x, 'source'), resumo: tag(x, 'description'), img: imgDe(x)
   })).filter(i => i.t && i.link && !isNaN(i.data));
 }
+
+// Link do Google Notícias -> link original da matéria
+async function linkOriginal(gl) {
+  const id = (gl.match(/\/articles\/([^?]+)/) || [])[1];
+  if (!id) return gl;
+  const html = await get(`https://news.google.com/rss/articles/${id}`, BROWSER);
+  const sg = (html.match(/data-n-a-sg="([^"]+)"/) || [])[1], ts = (html.match(/data-n-a-ts="([^"]+)"/) || [])[1];
+  if (!sg || !ts) return gl;
+  const req = [[['Fbv4je', JSON.stringify(['garturlreq', [['X', 'X', ['X', 'X'], null, null, 1, 1, 'US:en', null, 1, null, null, null, null, null, 0, 1], 'X', 'X', 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0], id, +ts, sg]), null, 'generic']]];
+  const r = await fetch('https://news.google.com/_/DotsSplashUi/data/batchexecute', { method: 'POST', signal: AbortSignal.timeout(20000),
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8', 'User-Agent': BROWSER }, body: 'f.req=' + encodeURIComponent(JSON.stringify(req)) });
+  const m = (await r.text()).match(/garturlres\\",\\"(https?:[^\\"]+)/);
+  return m ? m[1] : gl;
+}
+// Foto de capa e resumo da página da matéria (og:image / og:description)
+const meta = (html, p) => unq((html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${p}["'][^>]*content=["']([^"']*)`, 'i')) ||
+  html.match(new RegExp(`<meta[^>]+content=["']([^"']*)["'][^>]*(?:property|name)=["']${p}["']`, 'i')) || [])[1]);
+async function previa(n) {
+  if (/news\.google\.com/.test(n.link)) n.link = await linkOriginal(n.link);
+  if (n.img && n.resumo) return;
+  const html = (await get(n.link, BROWSER)).slice(0, 300000);
+  n.img = n.img || meta(html, 'og:image') || meta(html, 'twitter:image');
+  n.resumo = n.resumo || ent(meta(html, 'og:description') || meta(html, 'description'));
+}
+async function emLotes(arr, fn, n = 6) { for (let i = 0; i < arr.length; i += n) await Promise.all(arr.slice(i, i + n).map(x => fn(x).catch(() => {}))); }
 const temaDe = (txt, padrao) => (TEMAS.find(([, , re]) => re.test(txt)) || [padrao || 'Mercado'])[0];
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').slice(0, 70);
 
@@ -60,7 +93,7 @@ async function noticias() {
     try {
       for (const i of itens(await get(url))) {
         if (!PRECO.test(i.t)) continue;
-        todas.push({ t: i.t, fonte, link: i.link, data: i.data, tema: temaDe(i.t + ' ' + i.resumo), resumo: i.resumo.slice(0, 220) });
+        todas.push({ t: i.t, fonte, link: i.link, data: i.data, tema: temaDe(i.t + ' ' + i.resumo), resumo: i.resumo, img: i.img });
       }
     } catch (e) { erros.push(fonte + ': ' + e.message); }
   }
@@ -94,6 +127,17 @@ async function aoVivo() {
 const agora = new Date().toISOString();
 const { lista, erros } = await noticias();
 const antigo = existsSync('noticias.json') ? JSON.parse(readFileSync('noticias.json', 'utf8')) : null;
+// Prévia (link original, foto e resumo): reaproveita o que já foi buscado nas rodadas anteriores
+const cache = new Map((antigo?.itens || []).filter(n => n.prev).map(n => [norm(n.t), n]));
+for (const n of lista) { const c = cache.get(norm(n.t)); if (c) Object.assign(n, { link: c.link, img: c.img || n.img, resumo: c.resumo || n.resumo, prev: 1 }); }
+await emLotes(lista.filter(n => !n.prev), async (n) => { await previa(n); n.prev = 1; });
+for (const n of lista) {
+  n.img = /^https:\/\//.test(n.img || '') ? n.img : '';
+  n.resumo = (n.resumo || '').replace(/\s*(The post|O post) .*$/i, '').replace(/\s*\[(…|\.\.\.)\]\s*$/, '…');
+  if (n.resumo.length > 300) n.resumo = n.resumo.slice(0, 297).replace(/\s+\S*$/, '') + '…';
+  if (norm(n.resumo).startsWith(norm(n.t).slice(0, 40))) n.resumo = ''; // resumo que só repete o título
+}
+console.log(`Prévias: ${lista.filter(n => n.img).length} com foto, ${lista.filter(n => n.resumo).length} com resumo, ${lista.filter(n => !/news\.google/.test(n.link)).length} com link original`);
 // Se todas as fontes falharem, mantém as notícias anteriores em vez de apagar a aba
 if (lista.length || !antigo) writeFileSync('noticias.json', JSON.stringify({ atualizado: agora, itens: lista, erros }, null, 1));
 writeFileSync('aovivo.json', JSON.stringify({ atualizado: agora, canais: await aoVivo() }, null, 1));
