@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-19T19:57:24.339Z",
+ "atualizado": "2026-12-19T23:47:58.699Z",
  "itens": [
+  {
+   "t": "Reta final do ano! Como estão os preços da soja no Brasil e o que esperar do mercado?",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/reta-final-do-ano-como-estao-os-precos-da-soja-no-brasil-e-o-que-esperar-do-mercado/",
+   "data": "2026-12-19T22:01:00.000Z",
+   "tema": "Grãos",
+   "resumo": "Cotações recuaram nas principais praças brasileiras, enquanto negócios perderam ritmo com a proximidade das festas de fim de ano",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/09/Gemini_Generated_Image_pd4638pd4638pd46.jpg",
+   "prev": 2
+  },
   {
    "t": "Produção agropecuária do Brasil atinge R$ 1,49 trilhão em novembro de 2026",
    "fonte": "bra1.com.br",
@@ -12,10 +22,20 @@
    "prev": 2
   },
   {
+   "t": "Curva futura da soja para 2027: preço abaixo da sazonalidade de 5 anos",
+   "fonte": "Farmnews",
+   "link": "https://www.farmnews.com.br/mercado/curva-futura-da-soja-para-2027-preco-abaixo-da-sazonalidade-de-5-anos/",
+   "data": "2026-12-19T10:04:18.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": "A cuva futura da soja para 2027 abaixo do índice de preço sazonais dos últimos 5 anos reforça sinal de cautela. Na leitura do fechamento de dezembro (17), a curva futura da soja está abaixo do padrão sazonal médio dos últimos cinco anos. O índice de sazonalidade de preço do Farmnews apresentado…",
+   "prev": 2
+  },
+  {
    "t": "Preço da arroba do bezerro interrompe sequência de 4 meses de alta consecutiva",
    "fonte": "Farmnews",
    "link": "https://farmnews.com.br/mercado/preco-da-arroba-do-bezerro-interrompe-sequencia-de-4-meses-de-alta-consecutiva/",
-   "data": "2026-12-19T10:08:34.000Z",
+   "data": "2026-12-19T10:03:15.000Z",
    "tema": "Reposição",
    "img": "https://farmnews.com.br/wp-content/uploads/2026/12/boi-22072026-2.jpg",
    "resumo": "O preço da arroba do bezerro interrompeu sequência de alta na parcial de dezembro de 2026, influenciado pelo aumento do peso de venda dos animais. O preço da arroba do bezerro (Cepea, Mato Grosso do Sul) caiu na parcial de dezembro (primeira Figura), devido ao aumento do peso médio de venda que,…",
@@ -72,6 +92,16 @@
    "prev": 2
   },
   {
+   "t": "Preços das ervilhas sobem na Polônia: EUR 0.38/kg FCA",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-das-ervilhas-sobem-na-polonia-com-importacoes-da-ue-fortes",
+   "data": "2026-12-19T02:00:00.000Z",
+   "tema": "Mercado",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/98a381ca-0056-45ad-193a-a22a3a0e3100/og",
+   "resumo": "Os preços das ervilhas polonesas sobem para EUR 0.38/kg FCA com demanda estável e fortes importações da UE, enquanto a oferta ucraniana barata limita os ganhos; perspectiva de curto prazo limitada a uma faixa.",
+   "prev": 2
+  },
+  {
    "t": "Preço da soja sobe a R$ 165,59 em Paranaguá e trigo avança no Paraná",
    "fonte": "Brasil 61",
    "link": "https://brasil61.com/n/preco-da-soja-sobe-a-r-165-59-em-paranagua-e-trigo-avanca-no-parana-pagr266725",
@@ -110,6 +140,16 @@
    "resumo": ""
   },
   {
+   "t": "Importações de fertilizantes recuam 12,9% no Brasil",
+   "fonte": "O Presente Rural",
+   "link": "https://opresenterural.com.br/importacoes-de-fertilizantes-recuam-129-no-brasil/",
+   "data": "2026-12-18T22:26:28.000Z",
+   "tema": "Insumos",
+   "img": "https://opresenterural.com.br/wp-content/uploads/2025/07/6fertilizantes-foto-Portos-do-Parana.jpg",
+   "resumo": "País recebeu 37,1 milhões de toneladas no acumulado do ano, enquanto relação de troca desfavorável com o milho adia compras. MAP exige 69 sacas por hectare e ureia, 37 sacas para aquisição de uma t…",
+   "prev": 2
+  },
+  {
    "t": "Boi gordo fecha semana com queda da novilha em São Paulo",
    "fonte": "Agrolink",
    "link": "https://www.agrolink.com.br/noticias/boi-gordo-fecha-semana-com-queda-da-novilha-em-sao-paulo_522627.html",
@@ -127,6 +167,16 @@
    "tema": "Boi gordo",
    "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1797626534_261218_Gustavo_Duprat_Felipe_Fabbri_Site.png.jpg",
    "resumo": "Escalas de abate mais alongadas e compras de fim de ano já concluídas pressionam as cotações, mas a oferta restrita, a exportação aquecida e o câmbio limitam a queda.",
+   "prev": 2
+  },
+  {
+   "t": "Soja recua até R$ 5 por saca no Brasil, dólar cai e Conab projeta safra de 181,6 milhões de toneladas",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://www.portaldoagronegocio.com.br/agricultura/soja/noticias/soja-recua-ate-r-5-por-saca-no-brasil-dolar-cai-e-conab-projeta-safra-de-181-6-milhoes-de-toneladas",
+   "data": "2026-12-18T20:30:00.000Z",
+   "tema": "Grãos",
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b257736e5a9c.jpg",
+   "resumo": "Mercado brasileiro de soja encerra a semana com preços pressionados e baixo volume de negócios, enquanto recuperação em Chicago limita perdas e produtores concentram atenções na safra 2026/27",
    "prev": 2
   },
   {
@@ -157,16 +207,6 @@
    "tema": "Mercado",
    "img": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/valor-bruto-da-producao-agropecuaria-esta-estimado-em-r-1-49-trilhao-em-novembro/capa-site-1150-x-700-2.png/@@images/695bedd5-7d05-479e-9b94-f558afc3f58b.png",
    "resumo": "Soja, milho e bovinos têm maior participação no indicador, que registra recuo de 2,4% em relação a 2025",
-   "prev": 2
-  },
-  {
-   "t": "Curva futura da soja para 2027: preço abaixo da sazonalidade de 5 anos",
-   "fonte": "Farmnews",
-   "link": "https://www.farmnews.com.br/mercado/curva-futura-da-soja-para-2027-preco-abaixo-da-sazonalidade-de-5-anos/",
-   "data": "2026-12-18T18:42:52.000Z",
-   "tema": "Grãos",
-   "resumo": "A cuva futura da soja para 2027 abaixo do índice de preço sazonais dos últimos 5 anos reforça sinal de cautela. Na leitura do fechamento de dezembro (17), a curva futura da soja está abaixo do padrão sazonal médio dos últimos cinco anos. O índice de sazonalidade de preço do Farmnews apresentado…",
-   "img": "",
    "prev": 2
   },
   {
@@ -218,15 +258,6 @@
    "resumo": ""
   },
   {
-   "t": "Preço da ureia sobe no exterior e ameaça elevar custos da safrinha de milho em 2027",
-   "fonte": "RADAR DIGITAL BRASÍLIA",
-   "link": "https://radardigitalbrasilia.com.br/agronegocio/preco-da-ureia-sobe-no-exterior-e-ameaca-elevar-custos-da-safrinha-de-milho-em-2027/",
-   "data": "2026-12-18T14:39:45.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Agro entre crédito mais apertado e novas oportunidades de mercado",
    "fonte": "Farmnews",
    "link": "https://www.farmnews.com.br/politica/agro-entre-credito-mais-apertado-e-novas-oportunidades-de-mercado/",
@@ -264,6 +295,16 @@
    "tema": "Boi gordo",
    "img": "https://folhacg.com.br/wp-content/uploads/2025/12/boi110-e1766147571335.jpg",
    "resumo": "A arroba do boi gordo teve queda em Campo Grande, já em Dourados e Três Lagoas manteve os valores. A vaca gorda se manteve na Capital, em Três Lagoas e em Dourados. Nos estados de MT, MS, GO e PR o preço da arroba do Boi China se manteve estável, com base nos dados divulgados [&hellip;]",
+   "prev": 2
+  },
+  {
+   "t": "Preço da ureia sobe no exterior e ameaça elevar custos da safrinha de milho em 2027",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://www.portaldoagronegocio.com.br/agroindustria/adubos-e-fertilizantes/noticias/preco-da-ureia-sobe-no-exterior-e-ameaca-elevar-custos-da-safrinha-de-milho-em-2027",
+   "data": "2026-12-18T13:20:00.000Z",
+   "tema": "Grãos",
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2419be758b6.jpg",
+   "resumo": "Importações brasileiras de ureia recuam 17,6% até novembro de 2026, atingindo o menor volume desde 2019, enquanto a recuperação das cotações internacionais amplia os riscos de encarecimento dos fertilizantes nitrogenados.",
    "prev": 2
   },
   {
@@ -345,6 +386,15 @@
    "prev": 2
   },
   {
+   "t": "Levantamento do Imea: Custo de produção da soja sobe 0,44% na estimativa para a safra 27/28 em MT",
+   "fonte": "A Tribuna MT",
+   "link": "https://www.atribunamt.com.br/sem-categoria/estado/2026/12/levantamento-do-imea-custo-de-producao-da-soja-sobe-044-na-estimativa-para-a-safra-27-28-em-mt/",
+   "data": "2026-12-18T04:20:15.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Preços do suíno vivo ficam estáveis na maioria das praças; boi gordo recua e frango apresenta alta",
    "fonte": "Brasil 61",
    "link": "https://brasil61.com/n/precos-do-suino-vivo-ficam-estaveis-na-maioria-das-pracas-boi-gordo-recua-e-frango-apresenta-alta-pagr266721",
@@ -412,13 +462,13 @@
    "prev": 2
   },
   {
-   "t": "Mauro Mendes alerta: fim do Fethab 2 pode causar perda de R$ 1 bilhão para Mato Grosso",
-   "fonte": "MT HOJE",
-   "link": "https://www.mthoje.com.br/politica/id-751187/mauro_mendes_alerta_fim_do_fethab_2_pode_causar_perda_de_r_1_bilhao_para_mato_grosso",
-   "data": "2026-12-17T17:30:46.000Z",
-   "tema": "Mercado",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1119/conteudo/posts/751187.webp",
-   "resumo": "O senador eleito Mauro Mendes (União) criticou o encerramento da cobrança do Fethab 2 e alertou que o Estado perderá R 1 bilhão em...",
+   "t": "Preço do boi gordo devem se manter sustentado em Mato Grosso, em 2027",
+   "fonte": "GC Notícias",
+   "link": "https://www.gcnoticias.com.br/rural/preco-do-boi-gordo-devem-se-manter-sustentado-em-mato-grosso-em-2027/273296080",
+   "data": "2026-12-17T17:23:30.000Z",
+   "tema": "Boi gordo",
+   "img": "https://www.gcnoticias.com.br/files/fotos/mega_noticias/full/58926.png",
+   "resumo": "O preço do boi gordo deve se manter sustentado em Mato Grosso no ano de 2027. A avaliação é do Instituto de Economia Agropecuária do Estado (Imea). A retenção de fêmeas limita a",
    "prev": 2
   },
   {
@@ -451,6 +501,25 @@
    "prev": 2
   },
   {
+   "t": "Escala 5x2 já começa a mexer no preço do boi gordo no Brasil, revela Cepea",
+   "fonte": "bra1.com.br",
+   "link": "https://www.bra1.com.br/agronegocio/id-750947/escala_5x2_ja_comeca_a_mexer_no_preco_do_boi_gordo_no_brasil_revela_cepea",
+   "data": "2026-12-17T14:10:34.000Z",
+   "tema": "Boi gordo",
+   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/750947.webp",
+   "resumo": "A nova jornada de trabalho 5x2 nas indústrias frigoríficas está mudando a dinâmica de abate e impactando diretamente os preços do boi gordo...",
+   "prev": 2
+  },
+  {
+   "t": "Boi gordo: negócios a R$ 400/@ ficam cada vez mais raros em SP",
+   "fonte": "Portal DBO",
+   "link": "https://portaldbo.com.br/boi-gordo-negocios-a-r-400-ficam-cada-vez-mais-raros-em-sp/",
+   "data": "2026-12-17T13:26:03.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Valor da produção agropecuária de Goiás cai 6,5% em 2026 Agro e Prosa",
    "fonte": "Portal do Agronegócio",
    "link": "https://www.portaldoagronegocio.com.br/gestao-rural/analise-de-mercado/videos/valor-da-producao-agropecuaria-de-goias-cai-6-5-em-2026-agro-e-prosa",
@@ -480,83 +549,13 @@
    "prev": 2
   },
   {
-   "t": "Preço futuro do boi gordo inicia 2ª quinzena de 2026 em alta",
-   "fonte": "Farmnews",
-   "link": "https://farmnews.com.br/mercado/preco-futuro-do-boi-gordo-inicia-2a-quinzena-de-2026-em-alta/",
-   "data": "2026-12-17T11:19:32.000Z",
+   "t": "Preço do boi gordo deve seguir sustentado em Mato Grosso em 2027, avalia o Imea",
+   "fonte": "WebTV Paracatu",
+   "link": "https://www.webtvparacatu.com.br/noticias/preco-do-boi-gordo-deve-seguir-sustentado-em-mato-grosso-em-2027-avalia-o-imea",
+   "data": "2026-12-17T12:02:43.000Z",
    "tema": "Boi gordo",
-   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/template-209.jpg",
-   "resumo": "O preço futuro do boi gordo iniciou a última quinzena de 2026 em alta, com destaque para o vencimento de janeiro de 2027.",
-   "prev": 2
-  },
-  {
-   "t": "Preço da ureia sobe no exterior e preocupa produtores de milho",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/agronegocio/id-750561/preco_da_ureia_sobe_no_exterior_e_preocupa_produtores_de_milho",
-   "data": "2026-12-17T10:30:52.000Z",
-   "tema": "Grãos",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/750561.webp",
-   "resumo": "Os preços internacionais da ureia estão em alta e isso acende um alerta para o abastecimento de fertilizantes da próxima safrinha de milho...",
-   "prev": 2
-  },
-  {
-   "t": "Preço da soja cai e cooperativas voltam a reduzir valores em vários estados",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/agronegocio/id-750559/preco_da_soja_cai_e_cooperativas_voltam_a_reduzir_valores_em_varios_estados",
-   "data": "2026-12-17T10:30:35.000Z",
-   "tema": "Grãos",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/750559.webp",
-   "resumo": "Os preços da soja voltaram a cair em importantes regiões produtoras do Brasil nesta quarta-feira (16)....",
-   "prev": 2
-  },
-  {
-   "t": "Preço do milho cai e demanda fracassa nas principais regiões do Brasil",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/agronegocio/id-750557/preco_do_milho_cai_e_demanda_fracassa_nas_principais_regioes_do_brasil",
-   "data": "2026-12-17T10:30:26.000Z",
-   "tema": "Grãos",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/750557.webp",
-   "resumo": "O mercado brasileiro de milho vive momento de baixa liquidez, com estoques abastecidos e expectativa de novas quedas nos preços....",
-   "prev": 2
-  },
-  {
-   "t": "Queda no preço do boi gordo: quando o valor da carne vai baixar no açougue",
-   "fonte": "Blog do Bruno Muniz",
-   "link": "https://www.blogdobrunomuniz.com.br/2026/12/queda-no-preco-do-boi-gordo-quando-o.html",
-   "data": "2026-12-17T10:16:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://lh3.googleusercontent.com/d/1RHt35tsWEKe20CX3VN4iZdZNo60dt4wj=w1200-h630-p-k-no-nu",
-   "resumo": "As principais notícias de Santa Cruz do Capibaribe, de Pernambuco e do Brasil!",
-   "prev": 2
-  },
-  {
-   "t": "Preços do boi gordo ficam estáveis após queda, mas negociações estão mais lentas",
-   "fonte": "Globo Rural",
-   "link": "https://globorural.globo.com/pecuaria/boi/noticia/2026/12/precos-do-boi-gordo-ficam-estaveis-apos-queda-mas-negociacoes-estao-mais-lentas.ghtml",
-   "data": "2026-12-17T09:50:01.000Z",
-   "tema": "Boi gordo",
-   "img": "https://s2-globorural.glbimg.com/33hAIb6TPCvyTeglZld2Dpm5a84=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2024/j/i/YpmGtgSYyFBBx5RZLwrw/img-5469.jpg",
-   "resumo": "Fraco escoamento de carne e as escalas de abate fechadas até o final do ano pesaram nas cotações",
-   "prev": 2
-  },
-  {
-   "t": "Preço da soja cai na maioria das regiões brasileiras",
-   "fonte": "Globo Rural",
-   "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/preco-da-soja-cai-na-maioria-das-regioes-brasileiras.ghtml",
-   "data": "2026-12-17T09:05:01.000Z",
-   "tema": "Grãos",
-   "img": "https://s2-globorural.glbimg.com/TU9NvOnKvgDxdYtIC49KXr_XxKI=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2024/v/W/8lzhApTKmoW9rU06BiHQ/shutterstock-1802740765.jpg",
-   "resumo": "Proximidade do início da colheita pressiona as cotações",
-   "prev": 2
-  },
-  {
-   "t": "Preços do milheto estáveis na Ucrânia, 17 dez 2026: EUR 0.35/kg FCA",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milheto-estaveis-na-ucrania-com-demanda-alimentar-substituindo-a-racao-para-aves",
-   "data": "2026-12-17T08:39:44.000Z",
-   "tema": "Mercado",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/a3f42f35-12b3-4b33-e7b1-6c4694cf0100/og",
-   "resumo": "O milheto na Ucrânia é negociado a cerca de EUR 0.35/kg FCA, acima dos níveis anteriores para ração de aves devido à oferta restrita pela demanda alimentar; os preços devem permanecer estáveis no curto prazo, com queda limitada.",
+   "img": "https://www.webtvparacatu.com.br/uploads/2026/12/preco-do-boi-gordo-deve-seguir-sustentado-em-mato-grosso-em-1c83bb1038.webp",
+   "resumo": "Imea avalia que o preço do boi gordo seguirá sustentado em Mato Grosso em 2027, com retenção de fêmeas e demanda firme; leite deve ter incertezas.",
    "prev": 2
   }
  ],
