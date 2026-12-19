@@ -201,6 +201,55 @@ nav.tabs a span{position:relative}
 .s-card .ac a{flex:1;min-height:44px;font-size:14px;padding:0 12px}
 .s-card .cr{font-size:10.5px;color:#8A93A3}
 .s-more{display:flex;justify-content:center;margin-top:30px}
+.s-catf{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:-6px 0 16px;font-size:15px;color:var(--mute)}.s-catf b{color:var(--navy)}
+.s-catf button{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:6px 14px;font:600 13px Inter;color:var(--navy);cursor:pointer}
+.s-back{display:inline-block;margin-bottom:22px;font-weight:600;color:var(--goldt);text-decoration:none}
+.s-ad{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:start}
+.s-adimg{position:relative;border-radius:22px;overflow:hidden}.s-adimg img,.s-adimg svg{width:100%;height:440px;object-fit:cover;display:block}
+.s-adimg .badge{position:absolute;top:14px;left:14px}.s-adimg .cr{position:absolute;right:10px;bottom:8px;font-size:10.5px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.s-adtx{display:flex;flex-direction:column;gap:14px}.s-adtx .meta{font-size:14px;color:var(--mute)}.s-adtx h1{font-size:clamp(28px,3vw,40px);line-height:1.1}
+.s-adpr{font:800 34px Montserrat;color:var(--goldt)}.s-adpr span{font:500 15px Inter;color:var(--mute);margin-left:8px}
+.s-adat{display:grid;grid-template-columns:1fr 1fr;gap:10px}.s-adat div{background:var(--cream,#F4F1EA);border-radius:12px;padding:10px 14px;font-size:12px;color:var(--mute)}.s-adat b{display:block;font-size:15px;color:var(--navy)}
+.s-adref{font-size:13px;color:var(--mute);border-left:3px solid var(--gold);padding-left:12px}.s-adref b{display:block;color:var(--navy);margin-bottom:2px}
+.s-adbox{display:grid;grid-template-columns:1fr 1fr;gap:10px}.s-adbox>div{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13px;color:var(--mute)}.s-adbox b{display:block;font-size:15px;color:var(--navy)}
+.s-adnote{font-size:13px;color:var(--mute)}
+.s-soon{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;border:1.5px dashed var(--gold);color:var(--goldt);font-weight:700}
+.s-ad>*,.s-adat>*,.s-adbox>*{min-width:0}.s-adref,.s-adnote{overflow-wrap:anywhere}
+#gate{min-height:100vh;background:linear-gradient(160deg,#081C35 0%,#0E2A4D 100%);display:flex;align-items:center;justify-content:center;padding:24px}
+#gate[hidden],#joao[hidden]{display:none}
+.j-fab{position:fixed;right:22px;bottom:94px;width:60px;height:60px;border-radius:99px;border:3px solid #B37D23;padding:0;background:#081C35;box-shadow:0 8px 22px rgba(0,0,0,.28);z-index:41;cursor:pointer}
+.j-fab>svg{width:100%;height:100%;display:block;border-radius:99px}
+.j-tip{position:absolute;right:70px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#fff;color:#081C35;font:700 13px Inter;padding:8px 12px;border-radius:12px;box-shadow:0 6px 18px rgba(8,28,53,.18)}
+.j-panel{position:fixed;right:22px;bottom:166px;width:370px;max-height:min(560px,calc(100vh - 190px));background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(8,28,53,.35);z-index:42;display:flex;flex-direction:column;overflow:hidden;font-family:Inter}
+.j-panel header{background:#081C35;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 12px 12px 16px;border-bottom:4px solid #B37D23}
+.j-panel header b{font:800 17px Montserrat;display:block}.j-panel header small{color:#C4CEDB;font-size:12px}
+.j-panel header button{margin-left:auto;background:none;border:0;color:#fff;font-size:28px;width:44px;height:44px;cursor:pointer}
+.j-av{flex:none;width:36px;height:36px;display:block}.j-av svg{width:100%;height:100%}
+#j-body{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#F7F5F0;min-height:200px}
+.j-m{display:flex;gap:8px;align-items:flex-end;max-width:92%}.j-m>div{padding:10px 12px;border-radius:16px;font-size:14px;line-height:1.45;color:#081C35}
+.j-m.bot>div{background:#fff;border:1px solid #E6E2D8;border-bottom-left-radius:4px}.j-m.bot .j-av{width:28px;height:28px}
+.j-m.me{align-self:flex-end}.j-m.me>div{background:#081C35;color:#fff;border-bottom-right-radius:4px}
+.j-m a{color:#8A5F14;font-weight:600}
+.j-ad{display:block;margin-top:8px;padding:8px 10px;border:1.5px solid #E6E2D8;border-radius:12px;text-decoration:none;background:#FBFAF7}.j-ad b{display:block;color:#081C35}.j-ad span{font-size:12px;color:#5A6577;font-weight:500}
+.j-wa{display:inline-flex;align-items:center;gap:6px;margin-top:8px;background:#1FA855;color:#fff!important;padding:8px 12px;border-radius:10px;text-decoration:none}
+.j-panel header,.j-sug,#fjoao,.j-foot{flex:none}
+.j-sug{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;border-top:1px solid #EEE;scrollbar-width:none}
+.j-sug button{flex:none;border:1.5px solid #E6E2D8;background:#fff;border-radius:99px;padding:6px 12px;font:600 12px Inter;color:#081C35;cursor:pointer}
+#fjoao{display:flex;gap:8px;padding:8px 12px 4px}#fjoao input{flex:1;height:44px;border:1.5px solid #DDE2EA;border-radius:12px;padding:0 12px;font:15px Inter}
+#fjoao button{width:44px;height:44px;border:0;border-radius:12px;background:#B37D23;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.j-foot{font-size:11px;color:#8A93A3;text-align:center;padding:2px 12px 10px}
+@media(max-width:600px){.j-panel{right:0;left:0;bottom:0;top:0;width:auto;max-height:none;border-radius:0}.j-tip{display:none}}
+.g-card{background:#fff;border-radius:24px;padding:32px 28px;width:100%;max-width:400px;box-shadow:0 30px 60px rgba(0,0,0,.35);border-top:6px solid #B37D23}
+.g-logo{width:200px;display:block;margin:0 auto 18px}
+.g-card h1{font:800 24px Montserrat;color:#081C35;text-align:center}.g-card>p{text-align:center;color:#5A6577;margin:4px 0 20px;font-size:15px}
+#fgate{display:flex;flex-direction:column;gap:6px}#fgate label{font:600 13px Inter;color:#081C35;margin-top:8px}
+#fgate input[id^=g-u],#fgate input[type=password]{height:50px;border:1.5px solid #DDE2EA;border-radius:12px;padding:0 14px;font:16px Inter;color:#081C35}
+#fgate input:focus{outline:2px solid #B37D23;outline-offset:1px}
+#fgate .g-keep{display:flex;align-items:center;gap:8px;font-weight:500;color:#5A6577;margin-top:12px}#fgate .g-keep input{width:18px;height:18px;accent-color:#B37D23}
+#fgate button{margin-top:16px;height:52px;border:0;border-radius:14px;background:#B37D23;color:#081C35;font:800 16px Montserrat;cursor:pointer}
+.g-err{color:#B42318;font-size:14px;font-weight:600;margin-top:6px}
+.g-help{text-align:center;font-size:13px;color:#5A6577;margin-top:18px}.g-help a{color:#8A5F14;font-weight:600}
+@media(max-width:800px){.s-ad{grid-template-columns:minmax(0,1fr);gap:24px}.s-adimg img,.s-adimg svg{height:280px}.s-adbox{grid-template-columns:1fr}}
 .s-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:st}
 .s-step{background:#fff;border-radius:18px;padding:24px;border:1.5px solid var(--line);counter-increment:st}
 .s-step:before{content:counter(st);display:flex;width:40px;height:40px;border-radius:12px;background:var(--navy);color:var(--goldl);font:800 18px Montserrat;align-items:center;justify-content:center;margin-bottom:14px}
@@ -322,8 +371,11 @@ nav.tabs a span{position:relative}
 @media (max-width:980px){.s-live .lgrid{grid-template-columns:1fr}}
 @media (max-width:370px){.tabs a{font-size:10.5px}}
 </style>
+<link rel="icon" type="image/png" href="icone.png"><link rel="apple-touch-icon" href="icone.png">
 </head>
 <body>
+<div id="gate" hidden></div>
+<div id="joao" hidden></div>
 <div id="site" hidden></div>
 <div id="app">
 <main id="view"><div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div></div></div><p class="pad">Carregando…</p></main>
@@ -430,7 +482,7 @@ const credTxt = (f) => { const c = CRED[f]; return c ? `Foto ilustrativa: ${c[0]
 const cardHTML = (it) => `<a class="card" href="#anuncio-${it.id}" style="text-decoration:none">${art(it,104,96)}<div class="tx"><span class="badge ${it.central?'c':''}">${it.central?'Central':'Vendedor validado'}</span><b>${it.t}</b><span class="small">${it.pec ? it.raca : it.cat}</span><span class="small">${it.local}</span><span class="price sc">Sob consulta <i>· ver preço ›</i></span></div></a>`;
 
 const S = { tab:'todos', cat:'Todos', raca:'Todas', reg:'brasil', pmax:0, q:'', favs:{}, form:{ perfil:'', interesses:[] }, err:'', sent:null, recs:[], dbState:'loading', adm:false, af:'todos', aq:'' };
-try { S.adm = sessionStorage.getItem('ng-adm') === '1'; } catch (e) {}
+try { S.adm = localStorage.getItem('ng-adm') === '1' || sessionStorage.getItem('ng-adm') === '1'; } catch (e) {}
 let db = null, unsub = null;
 Object.assign(S, { cart: [], dq: {}, ship: 'entrega', pay: 'pix', addr: { nome: '', whats: '', local: '', cidade: 'Quixadá, CE' }, order: null, oerr: '' });
 try { S.cart = JSON.parse(localStorage.getItem('ng-cart') || '[]').filter(c => L.some(x => x.id === c.id)); } catch (e) {}
@@ -550,50 +602,68 @@ const QUOTES = [['Arroba do boi · CEPEA/SP','R$ 395/@','11/12/2026'],['Arroba d
 const SF = [['todos','Todos'],['Boran','Boran'],['Nelore','Nelore'],['Sindi','Sindi'],['Guzerá','Guzerá'],['Gir','Gir'],['volumoso','Silagem, palma e feno'],['insumos','Insumos e sementes'],['maq','Máquinas e serviços']];
 const sfMatch = (it, k) => k === 'todos' || (k === 'volumoso' ? ['Silagem e alimentação animal','Feno e volumosos'].includes(it.cat) : k === 'insumos' ? ['Insumos agropecuários','Sementes e mudas'].includes(it.cat) : k === 'maq' ? ['Máquinas e implementos','Serviços rurais'].includes(it.cat) : it.raca === k);
 const waLink = (msg) => `https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent(msg)}`;
-const sCard = (it) => `<article class="s-card"><a class="im" href="#anuncio-${it.id}" aria-label="${esc(it.t)}">${art(it,'100%',220)}<span class="badge ${it.central?'c':''}">${it.central?'Central Nortgen':'Vendedor validado'}</span></a>
-  <div class="bd2"><h3><a href="#anuncio-${it.id}">${it.t}</a></h3><span class="meta">${it.pec ? it.raca + ' · ' + it.cat : it.cat} · ${it.cidade}, ${it.uf}</span>
-  <a class="pr" href="#anuncio-${it.id}" style="text-decoration:none">Preço<b>Sob consulta</b><u>Ver preço e detalhes ›</u></a>
-  <div class="ac"><a class="s-btn navy" href="#anuncio-${it.id}">Ver anúncio</a><a class="s-btn wa" href="${waLink(`Olá! Vi no site da Nortgen o anúncio "${it.t}" (${it.cidade}-${it.uf}). Pode me passar mais informações?`)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} WhatsApp</a></div>
+const sCard = (it) => `<article class="s-card"><a class="im" href="#s-anuncio-${it.id}" aria-label="${esc(it.t)}">${art(it,'100%',220)}<span class="badge ${it.central?'c':''}">${it.central?'Central Nortgen':'Vendedor validado'}</span></a>
+  <div class="bd2"><h3><a href="#s-anuncio-${it.id}">${it.t}</a></h3><span class="meta">${it.pec ? it.raca + ' · ' + it.cat : it.cat} · ${it.cidade}, ${it.uf}</span>
+  <a class="pr" href="#s-anuncio-${it.id}" style="text-decoration:none">Preço<b>Sob consulta</b><u>Ver preço e detalhes ›</u></a>
+  <div class="ac"><a class="s-btn navy" href="#s-anuncio-${it.id}">Ver anúncio</a><a class="s-btn wa" href="${waLink(`Olá! Vi no site da Nortgen o anúncio "${it.t}" (${it.cidade}-${it.uf}). Pode me passar mais informações?`)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} WhatsApp</a></div>
   <span class="cr">${credTxt(it.foto)}</span></div></article>`;
 const STABS = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['noticias','Notícias','news'],['aovivo','Ao vivo','live'],['como','Como funciona','check'],['cadastro','Pré-cadastro','plus'],['contato','Contato','chat']];
 const QSRC = ['Canal Rural / CEPEA','Agrolink','CEPEA / Compre Rural','Compre Rural','Canal Rural / CEPEA','Agrolink','Compre Rural / Scot'];
 function siteHTML() {
-  const tab = STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio';
-  const sf = S.sf || 'todos', all = L.filter(it => sfMatch(it, sf)).sort(ordem), shown = S.sfAll ? all : all.slice(0, 9);
-  const nCat = (k) => L.filter(it => { const c = S.cat; S.cat = k; const r = inCat(it); S.cat = c; return r; }).length;
+  const pg = S.stab === 'anuncio' ? 'anuncio' : STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio', tab = pg === 'anuncio' ? 'vitrine' : pg;
+  const inK = (it, k) => { const c = S.cat; S.cat = k; const r = inCat(it); S.cat = c; return r; };
+  const nCat = (k) => L.filter(it => inK(it, k)).length;
+  const sf = S.sf || 'todos', scat = S.scat || '', all = L.filter(it => sfMatch(it, sf) && (!scat || inK(it, scat))).sort(ordem), shown = S.sfAll ? all : all.slice(0, 9);
+  const catNome = (TILES.find(t => t[0] === scat) || [scat, scat])[1];
   const waBtn = (msg, label) => `<a class="s-btn wa" href="${waLink(msg)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} ${label}</a>`;
   const title = (h, p, extra = '') => `<div class="s-title"><div><h2>${h}</h2>${p ? `<p>${p}</p>` : ''}</div>${extra}</div>`;
   const P = {
+    anuncio: () => { const it = L.find(x => x.id === +S.said) || L[0];
+      const msg = `Olá! Vi no site da Nortgen o anúncio "${it.t}" de ${it.vend} (${it.preco ? brl(it.preco) + ' por ' + it.un : 'preço sob consulta'}, ${it.cidade}-${it.uf}). Ainda está disponível?`;
+      return `<section class="s-sec"><div class="s-wrap"><a class="s-back" href="#s-vitrine">‹ Voltar à vitrine</a>
+      <div class="s-ad"><div class="s-adimg">${art(it, '100%', 440, it.t)}<span class="badge ${it.central ? 'c' : ''}">${it.central ? 'Central Nortgen' : 'Vendedor validado'}</span><span class="cr">${credTxt(it.foto)}</span></div>
+      <div class="s-adtx"><span class="meta">${esc(it.cat)}${it.pec ? ' · ' + it.raca : ''}</span><h1>${it.t}</h1>
+      <div class="s-adpr">${it.preco ? brl(it.preco) : 'Sob consulta'}<span>${it.preco ? 'por ' + it.un : ''}${it.qtd > 1 ? ' · ' + it.qtd.toLocaleString('pt-BR') + ' disponíveis' : ''}</span></div>
+      <div class="s-adat">${it.attrs.map(([k, v]) => `<div>${k}<b>${v}</b></div>`).join('')}</div>
+      ${it.ref ? `<p class="s-adref"><b>Referência de preço</b>${it.ref}</p>` : ''}
+      <div class="s-adbox"><div>${ic('home', '#8A5F14', 22)}<span><b>${it.cidade}, ${it.uf}</b>${it.km ? it.km.toLocaleString('pt-BR') + ' km de Quixadá (CE)' : 'Quixadá (CE)'}</span></div><div>${ic('user', '#8A5F14', 22)}<span><b>${it.vend}</b>Cadastro validado pela Central</span></div></div>
+      ${it.pec ? `<p class="s-adnote"><b>Documentação:</b> GTA emitida na venda, atestados sanitários exigidos no estado, registro genealógico: ${it.reg}. Idade, peso e genética são informados pelo anunciante; recomendamos avaliação veterinária antes do fechamento.</p>` : `<p class="s-adnote">Informações de responsabilidade do anunciante. Confira o produto, a quantidade e a nota fiscal antes de pagar.</p>`}
+      <div class="s-ctas" style="margin:4px 0 0">${waBtn(msg, it.cat === 'Serviços rurais' ? 'Pedir orçamento no WhatsApp' : 'Negociar pelo WhatsApp')}</div>
+      <p class="small" style="margin-top:10px">A Central confirma estoque, frete e pagamento pelo WhatsApp. Anúncio demonstrativo.</p></div></div>
+      ${(() => { const rel = L.filter(x => x.id !== it.id && x.cat === it.cat).slice(0, 3); return rel.length ? `<h2 style="font-size:24px;margin:56px 0 20px">Mais em ${esc(it.cat)}</h2><div class="s-grid">${rel.map(sCard).join('')}</div>` : ''; })()}
+      </div></section>`; },
     inicio: () => `<section class="s-hero"><img src="fotos/hero-boiada.jpg" alt="Boiada Nelore sendo conduzida por vaqueiro a cavalo"><div class="s-wrap">
       <span class="s-kick">Central Genética de Doadoras · Marketplace do agro</span>
       <h1>Genética Boran e o agro do semiárido na palma da mão</h1>
       <p>Animais, silagem, palma, feno, insumos, máquinas e serviços rurais. Compre da Central Nortgen ou de vendedores validados, com frete estimado e contato direto pelo WhatsApp.</p>
-      <div class="s-ctas"><a class="s-btn gold" href="#s-vitrine">Explorar vitrine</a><a class="s-btn line" href="#inicio">Abrir o app</a></div>
+      <div class="s-ctas"><a class="s-btn gold" href="#s-vitrine">Explorar vitrine</a><a class="s-btn line" href="#s-cadastro">Fazer pré-cadastro</a></div>
       <div class="s-stats"><div><b>${L.length}</b><span>anúncios demonstrativos</span></div><div><b>${TILES.length}</b><span>categorias</span></div><div><b>R$ 395/@</b><span>arroba CEPEA · 11/12/2026</span></div><div><b>Brasil</b><span>busca por região</span></div></div>
       </div></section>
       <section class="s-sec"><div class="s-wrap">${title('Destaques', 'O que está saindo agora na Central e no marketplace.')}<div class="s-promo">
-      <a class="s-pc" href="#anuncio-1"><img src="fotos/boran-touro.jpg" alt=""><div><small>Produtos da Central</small><strong>Genética Boran: reprodutor PO e sêmen</strong><u>Ver oferta</u></div></a>
+      <a class="s-pc" href="#s-anuncio-1"><img src="fotos/boran-touro.jpg" alt=""><div><small>Produtos da Central</small><strong>Genética Boran: reprodutor PO e sêmen</strong><u>Ver oferta</u></div></a>
       <button class="s-pc" data-gocat="Silagem e alimentação animal" style="border:0;padding:0;text-align:left"><img src="fotos/silagem-bolsa.jpg" alt=""><div><small>Para a seca</small><strong>Silagem, palma e feno perto de você</strong><u>Ver estoques</u></div></button>
       <button class="s-pc" data-gocat="Máquinas e implementos" style="border:0;padding:0;text-align:left"><img src="fotos/trator.jpg" alt=""><div><small>Máquinas e serviços</small><strong>Tratores, ensilagem e frete boiadeiro</strong><u>Ver anúncios</u></div></button>
       </div>
-      <div class="s-mini">${STABS.slice(1).map(([k, l, i]) => `<a href="#s-${k}">${ic(i, '#8A5F14', 22)}<b>${l}</b><span>${{ vitrine: L.length + ' anúncios com foto e preço', categorias: TILES.length + ' categorias do agro', cotacoes: 'Arroba, bezerro, boi magro e milho', noticias: 'Preços do agro, atualizados todo dia', aovivo: 'Canal Rural, Terraviva e leilões', como: 'Do pré-cadastro à entrega', cadastro: 'Comprar ou vender: 1 minuto', contato: 'WhatsApp e pré-cadastro' }[k]}</span></a>`).join('')}</div></div></section>`,
-    vitrine: () => `<section class="s-sec"><div class="s-wrap">${title('Vitrine', 'Preços de referência baseados na arroba e em cotações de mercado de 2026. Anúncios, vendedores e fotos são demonstrativos.', '<a class="s-btn navy" href="#buscar">Buscar com filtros</a>')}
-      <div class="s-chips" role="group" aria-label="Filtrar vitrine">${SF.map(([k, l]) => `<button class="${sf === k ? 'on' : ''}" data-sf="${esc(k)}">${l}<i>${L.filter(it => sfMatch(it, k)).length}</i></button>`).join('')}</div>
+      <div class="s-mini">${STABS.slice(1).map(([k, l, i]) => `<a href="#s-${k}">${ic(i, '#8A5F14', 22)}<b>${l}</b><span>${{ vitrine: L.length + ' anúncios com foto', categorias: TILES.length + ' categorias do agro', cotacoes: 'Arroba, bezerro, boi magro e milho', noticias: 'Preços do agro, atualizados todo dia', aovivo: 'Canal Rural, Terraviva e leilões', como: 'Do pré-cadastro à entrega', cadastro: 'Comprar ou vender: 1 minuto', contato: 'WhatsApp e pré-cadastro' }[k]}</span></a>`).join('')}</div></div></section>`,
+    vitrine: () => `<section class="s-sec"><div class="s-wrap">${title('Vitrine', 'Toque em um anúncio para ver preço, detalhes e vendedor. Anúncios, vendedores e fotos são demonstrativos.')}
+      ${scat ? `<div class="s-catf">Categoria: <b>${esc(catNome)}</b> · ${all.length} ${all.length === 1 ? 'anúncio' : 'anúncios'}<button data-scatclr="1" aria-label="Tirar filtro de categoria">Ver todas ✕</button></div>` : ''}
+      <div class="s-chips" role="group" aria-label="Filtrar vitrine">${SF.map(([k, l]) => `<button class="${sf === k && !scat ? 'on' : ''}" data-sf="${esc(k)}">${l}<i>${L.filter(it => sfMatch(it, k)).length}</i></button>`).join('')}</div>
+      ${all.length ? '' : '<p class="small" style="margin:20px 0">Nenhum anúncio nesta categoria por enquanto.</p>'}
       <div class="s-grid">${shown.map(sCard).join('')}</div>
       ${all.length > shown.length ? `<div class="s-more"><button class="s-btn navy" data-sfall="1">Ver todos os ${all.length} anúncios</button></div>` : ''}</div></section>`,
-    categorias: () => `<section class="s-sec"><div class="s-wrap">${title('Categorias', 'Da pecuária à alimentação do rebanho: tudo o que a fazenda do semiárido precisa. Toque para ver no app.')}
+    categorias: () => `<section class="s-sec"><div class="s-wrap">${title('Categorias', 'Da pecuária à alimentação do rebanho: tudo o que a fazenda do semiárido precisa. Toque para ver os anúncios.')}
       <div class="s-cats">${TILES.map(([k, l, f]) => `<button class="s-cat" data-gocat="${esc(k)}"><img src="fotos/${f}.jpg" alt=""><span>${l}<em>${nCat(k)} ${nCat(k) === 1 ? 'anúncio' : 'anúncios'}</em></span></button>`).join('')}</div></div></section>`,
     cotacoes: () => `<section class="s-sec"><div class="s-wrap">${title('Cotações de referência', 'Valores públicos usados para formar os preços dos anúncios. Servem como referência e não substituem a negociação.')}
       <div class="s-qgrid">${QUOTES.map(([l, v, d], i) => `<div class="s-qc"><span>${l}</span><b>${v}</b><em>${d} · ${QSRC[i]}</em></div>`).join('')}</div>
-      <div class="s-qnote"><div><h3>Como lemos a arroba</h3><p>1 arroba (@) = 15 kg de carcaça. Um boi de ~540 kg vivo rende cerca de 18 @. Com a arroba a R$ 390, o animal vale perto de R$ 7.020, que é o preço do lote de bois gordos na vitrine.</p></div><a class="s-btn navy" href="#anuncio-7">Ver lote de bois gordos</a></div></div></section>`,
-    noticias: () => { loadFeed(); return `<section class="s-sec"><div class="s-wrap s-news">${title('Notícias de preços do agro', 'Arroba, reposição, leite, grãos e insumos: o que está mexendo com os preços, atualizado todos os dias.', '<a class="s-btn navy" href="#noticias">Ver no app</a>')}${newsHTML(true)}</div></section>`; },
+      <div class="s-qnote"><div><h3>Como lemos a arroba</h3><p>1 arroba (@) = 15 kg de carcaça. Um boi de ~540 kg vivo rende cerca de 18 @. Com a arroba a R$ 390, o animal vale perto de R$ 7.020, que é o preço do lote de bois gordos na vitrine.</p></div><a class="s-btn navy" href="#s-anuncio-7">Ver lote de bois gordos</a></div></div></section>`,
+    noticias: () => { loadFeed(); return `<section class="s-sec"><div class="s-wrap s-news">${title('Notícias de preços do agro', 'Arroba, reposição, leite, grãos e insumos: o que está mexendo com os preços, atualizado todos os dias.')}${newsHTML(true)}</div></section>`; },
     aovivo: () => { loadFeed(); return `<section class="s-sec"><div class="s-wrap s-live">${title('Ao vivo', 'Canais do agro e leilões de gado transmitidos agora. Em breve, as transmissões da Central Nortgen.')}${liveHTML()}</div></section>`; },
     como: () => `<section class="s-sec"><div class="s-wrap">${title('Como funciona', 'Simples para quem compra e para quem vende.')}
       <div class="s-steps"><div class="s-step"><h3>Pré-cadastro</h3><p>Comprador ou vendedor informa nome, WhatsApp, cidade e interesses.</p></div><div class="s-step"><h3>Validação</h3><p>A Central confere os dados do vendedor e aprova cada anúncio antes de publicar.</p></div><div class="s-step"><h3>Carrinho e pedido</h3><p>Escolha produtos de vários vendedores, veja o frete estimado e envie o pedido.</p></div><div class="s-step"><h3>Entrega com segurança</h3><p>A Central confirma estoque, frete e pagamento. Animais viajam com GTA.</p></div></div>
       <div class="s-app" style="margin-top:56px"><div><span class="s-kick" style="color:var(--goldt)">App Nortgen</span><h2 style="font-size:clamp(26px,3vw,36px);margin-top:8px">O marketplace inteiro no seu celular</h2>
       <ul><li>Busca por raça, categoria, região e preço</li><li>Carrinho com frete estimado por vendedor</li><li>Pedido enviado direto para a Central pelo WhatsApp</li><li>Pré-cadastro de compradores e vendedores em 1 minuto</li></ul>
-      <div class="s-ctas"><a class="s-btn gold" href="#inicio">Abrir o app</a><a class="s-btn navy" href="#s-cadastro">Fazer pré-cadastro</a></div>
-      <p class="small" style="margin-top:14px">No Android: abra o app no Chrome, toque nos três pontinhos e escolha "Adicionar à tela inicial".</p></div>
+      <div class="s-ctas"><span class="s-soon">Em breve na Play Store</span><a class="s-btn navy" href="#s-cadastro">Fazer pré-cadastro</a></div>
+      <p class="small" style="margin-top:14px">Quem fizer o pré-cadastro recebe o aviso pelo WhatsApp quando o app for lançado.</p></div>
       <div class="s-phone" aria-hidden="true" inert><div>${header()}</div><div class="list">${L.filter(it => it.central).slice(0, 4).map(cardHTML).join('')}</div></div></div></div></section>`,
     cadastro: () => { const form = V.cadastro(), body = S.sentSite && S.sent ? V.enviado().replace('href="#inicio">Ver anúncios', 'href="#s-vitrine">Ver anúncios') : form.slice(form.indexOf('<form'));
       return `<section class="s-sec"><div class="s-wrap s-form"><div><span class="s-kick" style="color:var(--goldt)">Pré-cadastro</span><h2 style="font-size:clamp(26px,3vw,36px);margin:8px 0 12px">Compre e anuncie no marketplace da Nortgen</h2><p style="color:var(--mute)">Leva 1 minuto. A equipe da Central valida seus dados e fala com você pelo WhatsApp.</p>
@@ -604,11 +674,11 @@ function siteHTML() {
       <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div><div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#entrar">Entrar no painel</a></span></div></div></div></section>`
   };
   return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#s-inicio"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
-    <a class="s-btn gold" href="#inicio" style="margin-left:auto">Abrir o app</a></div>
+    <a class="s-btn gold" href="#s-cadastro" style="margin-left:auto">Pré-cadastro</a></div>
     <nav class="s-tabs" role="tablist" aria-label="Seções do site"><div class="s-wrap">${STABS.map(([k, l, i]) => `<a role="tab" href="#s-${k}" aria-selected="${tab === k}" class="${tab === k ? 'on' : ''}">${ic(i, 'currentColor', 18)}${l}</a>`).join('')}</div></nav></header>
-  <main class="s-panel" role="tabpanel" aria-label="${(STABS.find(t => t[0] === tab) || [])[1]}">${P[tab]()}</main>
+  <main class="s-panel" role="tabpanel" aria-label="${(STABS.find(t => t[0] === tab) || [])[1]}">${P[pg]()}</main>
   <footer class="s-foot"><div class="s-wrap"><div class="cols"><div><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" style="width:200px;background:#fff;border-radius:12px;padding:8px"><p style="margin-top:14px;max-width:340px">Marketplace do agro da Central Genética de Doadoras Nortgen. Foco na raça Boran e na pecuária do semiárido.</p></div>
-    <div><h4>Navegação</h4>${STABS.map(([k, l]) => `<a href="#s-${k}">${l}</a>`).join('')}<a href="#inicio">Abrir o app</a></div>
+    <div><h4>Navegação</h4>${STABS.map(([k, l]) => `<a href="#s-${k}">${l}</a>`).join('')}<button data-act="sair" style="background:none;border:0;padding:0;color:#E0B867;font:600 14px Inter;cursor:pointer;margin-top:6px">Sair da conta</button></div>
     <div><h4>Contato</h4><a href="${waLink('Olá! Vim pelo site da Nortgen.')}" target="_blank" rel="noopener">WhatsApp (34) 9 9797-4485</a><p style="margin-top:10px;font-size:12px">Protótipo. Anúncios, preços, vendedores e fotos são demonstrativos. Preços de referência com base em cotações públicas de 2026.</p></div></div>
     <details><summary>Créditos das fotos (licenças livres)</summary><div class="credits">${Object.entries(CRED).filter(([k]) => !['boran-touro2','hero-boiada'].includes(k)).map(([k, [a, l, u]]) => `<div><a href="${u}" target="_blank" rel="noopener">${esc(a)}</a>, ${l}</div>`).join('')}</div><p style="font-size:12px;margin-top:10px">Fotos de Wikimedia Commons e Flickr, recortadas e redimensionadas. As fotos ilustram a raça ou o produto e não mostram os itens anunciados.</p></details>
     <p style="margin-top:24px;font-size:12px">© 2026 Nortgen · Northeast Genetics</p></div></footer>
@@ -778,10 +848,89 @@ const V = {
 };
 const waText = (r) => `Pré-cadastro Nortgen\nNome: ${r.nome}\nWhatsApp: ${r.whats}\nCidade: ${r.cidade || '-'}${r.uf ? '/' + r.uf : ''}\nFazenda/empresa: ${r.faz || '-'}\nPerfil: ${r.perfil}\nInteresses: ${(r.interesses || []).join(', ') || '-'}\nRebanho: ${r.reb || '-'}\nMensagem: ${r.obs || '-'}`;
 
+// ===== João: assistente de dúvidas (respostas da base do app; sem servidor de IA nesta versão) =====
+const JOAO_AV = `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#081C35"/><circle cx="32" cy="38" r="13" fill="#F2D3A8"/><path d="M8 30c6-3 14-4 24-4s18 1 24 4c-4 2-12 3-24 3S12 32 8 30z" fill="#B37D23"/><path d="M19 28c1-9 6-15 13-15s12 6 13 15c-8 1-18 1-26 0z" fill="#C9963E"/><rect x="19" y="24" width="26" height="4" fill="#081C35" opacity=".55"/><circle cx="27" cy="38" r="1.8" fill="#081C35"/><circle cx="37" cy="38" r="1.8" fill="#081C35"/><path d="M27 44c3 2.5 7 2.5 10 0" stroke="#081C35" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
+const jn = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const jLink = (h, t) => `<a href="${h}" data-jgo="1">${t}</a>`;
+const JKB = [
+  [['oi','ola','bom dia','boa tarde','boa noite','e ai','opa'], () => 'Opa, tudo bem? Sou o João, da Nortgen. Posso ajudar com anúncios, preços, frete, pagamento, cadastro, cotações e notícias. O que você procura?'],
+  [['obrigad','valeu','brigad'], () => 'Por nada! Se precisar, é só chamar. 🤠'],
+  [['nortgen','quem sao','o que e','marketplace','central'], () => 'A Nortgen é a Central Genética de Doadoras, em Quixadá (CE). O marketplace reúne a genética Boran da Central e anúncios de vendedores validados: animais, silagem, palma, feno, insumos, máquinas e serviços.'],
+  [['comprar','compro','pedido','carrinho','fechar'], () => `Para comprar: abra o anúncio na ${jLink('#s-vitrine', 'Vitrine')}, veja preço e detalhes e toque em <b>Negociar pelo WhatsApp</b>. A Central confirma estoque, frete e pagamento antes de qualquer cobrança.`],
+  [['frete','entrega','transporte','carreta','caminhao','prancha','km'], () => 'O frete é estimado pela distância, um por vendedor:<br>• Carreta boiadeira (animais): R$ 10/km, mínimo R$ 450 (local R$ 250)<br>• Caminhão de carga (silagem, feno, insumos): R$ 5/km, mínimo R$ 180 (local R$ 120)<br>• Prancha (máquinas): R$ 12/km, mínimo R$ 600 (local R$ 300)<br>• Retirada no vendedor: grátis<br>O valor final é confirmado pela Central com a transportadora.'],
+  [['pagamento','pagar','pix','boleto','parcel','cartao','credito'], () => 'Formas de pagamento: Pix, boleto (3 dias úteis), parcelado com a Central (sujeito a análise de crédito) ou na entrega/retirada. Nada é cobrado antes de a Central confirmar o pedido.'],
+  [['cadastr','anunciar','anuncio meu','vender','vendo','quero vender'], () => `Faça o ${jLink('#s-cadastro', 'pré-cadastro')} marcando "Quero vender" (leva 1 minuto). A Central valida seus dados e libera a publicação. Na fase de lançamento, anunciar não tem custo.`],
+  [['boran'], () => 'O Boran é um zebuíno africano (Quênia), rústico e adaptado ao calor e à seca, com boa fertilidade e temperamento manso. A Central Nortgen trabalha com reprodutores PO e sêmen Boran para o semiárido.'],
+  [['gta','document','sanitar','atestado','registro','vacina'], () => 'Animais viajam com GTA emitida para o comprador, com os atestados sanitários exigidos no estado. O registro genealógico é informado no anúncio. Recomendamos avaliação veterinária antes de fechar.'],
+  [['cotacao','cotacoes','arroba','boi gordo','bezerro','boi magro','milho','cepea'], () => 'Cotações de referência:<br>' + QUOTES.map(([l, v, d]) => `• ${l}: <b>${v}</b> (${d})`).join('<br>') + `<br>Mais em ${jLink('#s-cotacoes', 'Cotações')}.`],
+  [['noticia','noticias','mercado','novidade'], () => { const it = FEED.noticias && FEED.noticias.itens; return it && it.length ? 'Últimas notícias de preços:<br>' + it.slice(0, 3).map(n => `• ${esc(n.t)} <i>(${esc(n.fonte)})</i>`).join('<br>') + `<br>Veja todas em ${jLink('#s-noticias', 'Notícias')}.` : `As notícias de preços estão em ${jLink('#s-noticias', 'Notícias')}, atualizadas várias vezes ao dia.`; }],
+  [['ao vivo','live','leilao','leiloes','transmiss','canal rural','terraviva'], () => `Na aba ${jLink('#s-aovivo', 'Ao vivo')} você assiste ao Canal Rural, Terraviva e TV Leilão. As transmissões da Central Nortgen estão chegando: dá para pedir aviso pelo WhatsApp.`],
+  [['whatsapp','telefone','contato','falar com','atendente','humano','pessoa','ligar'], () => `Fale com a Central pelo WhatsApp (34) 9 9797-4485. ${jWa('Olá! Vim pelo João, assistente do site da Nortgen.')}`],
+  [['app','aplicativo','play store','baixar','celular'], () => 'O app Nortgen vai chegar à Play Store. Quem faz o pré-cadastro recebe o aviso pelo WhatsApp no lançamento. Por enquanto, use este site pelo celular.'],
+  [['lgpd','dados','privacidade'], () => 'Seus dados do pré-cadastro e dos pedidos são usados só para contato sobre o marketplace, conforme a LGPD.'],
+  [['regiao','distancia','perto','quixada','onde fica','localiza'], () => 'A Central fica em Quixadá (CE) e atende todo o Brasil. Nesta versão, as distâncias dos anúncios são calculadas a partir de Quixadá.'],
+  [['senha','login','acesso','entrar'], () => 'Para acesso ou troca de senha, fale com a Central pelo WhatsApp (34) 9 9797-4485.'],
+  [['sob consulta','quanto custa','valor','preco','precos'], () => `Na vitrine aparece "Sob consulta"; o preço fica dentro do anúncio. Me diga o produto (ex.: "silagem", "Boran", "feno") que eu mostro os valores, ou veja a ${jLink('#s-vitrine', 'Vitrine')}.`],
+  [['seca','silagem','palma','feno','volumoso','racao'], null]
+];
+const jWa = (q) => `<a class="j-wa" href="${waLink(q)}" target="_blank" rel="noopener">${ic('chat', '#fff', 16)} Falar com a Central</a>`;
+const JSTOP = new Set(['para','com','tem','voce','voces','quero','queria','preciso','qual','quais','como','onde','quanto','sobre','uma','uns','umas','dos','das','que','por','mais','esta','isso','algum','alguma','venda','vende','vendem','tudo','sim','nao']);
+function joaoResp(q) {
+  const n = jn(q), w = n.split(/[^a-z0-9]+/).filter(x => x.length >= 3 && !JSTOP.has(x));
+  const its = L.map(it => { const hay = jn(it.t + ' ' + it.cat + ' ' + it.raca + ' ' + it.cidade); return [it, w.filter(x => hay.includes(x.replace(/s$/, ''))).length]; }).filter(([, s]) => s).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([it]) => it);
+  let best = null, bs = 0; const jHas = (k) => new RegExp('(^|[^a-z])' + k.replace(/ /g, '[^a-z]+') + (k.length <= 4 ? '([^a-z]|$)' : ''), '').test(n);
+  JKB.forEach(([ks, f]) => { const s = ks.filter(jHas).length; if (f && s > bs) { best = f; bs = s; } });
+  const ads = its.length ? (best ? '<br><br>' : '') + 'Achei estes anúncios:' + its.map(it => `<a class="j-ad" href="#s-anuncio-${it.id}" data-jgo="1"><b>${it.t}</b><span>${it.preco ? brl(it.preco) + ' por ' + it.un : 'Sob consulta'} · ${it.cidade}, ${it.uf}</span></a>`).join('') : '';
+  if (best || ads) return (best ? best() : '') + ads;
+  return `Ainda não sei responder isso. A equipe da Central responde rapidinho no WhatsApp: ${jWa('Olá! Tenho uma dúvida: ' + q)}`;
+}
+const JSUG = ['Como comprar?', 'Quanto custa o frete?', 'Tem silagem?', 'Cotação da arroba', 'Quero vender'];
+const J = { open: false, msgs: [] };
+function joaoMsg(who, html) { J.msgs.push([who, html]); const b = $('#j-body'); if (!b) return; b.insertAdjacentHTML('beforeend', `<div class="j-m ${who}">${who === 'bot' ? `<span class="j-av">${JOAO_AV}</span>` : ''}<div>${html}</div></div>`); b.scrollTop = b.scrollHeight; }
+function joaoRender() {
+  const el = $('#joao'); if (!el) return;
+  el.innerHTML = `${J.open ? `<section class="j-panel" role="dialog" aria-label="João, assistente da Nortgen"><header><span class="j-av">${JOAO_AV}</span><div><b>João</b><small>Assistente da Nortgen · responde na hora</small></div><button data-jact="close" aria-label="Fechar conversa">×</button></header>
+    <div id="j-body" aria-live="polite"></div><div class="j-sug">${JSUG.map(s => `<button data-jsug="${esc(s)}">${s}</button>`).join('')}</div>
+    <form id="fjoao"><input id="j-in" placeholder="Escreva sua dúvida…" autocomplete="off" aria-label="Sua dúvida"><button aria-label="Enviar">${ic('back', '#081C35', 18).replace('<svg', '<svg style="transform:rotate(180deg)"')}</button></form>
+    <p class="j-foot">Assistente automático. Para negociar, fale com a Central no WhatsApp.</p></section>` : ''}
+    <button class="j-fab" data-jact="toggle" aria-label="${J.open ? 'Fechar o João' : 'Tirar dúvidas com o João'}" aria-expanded="${J.open}">${JOAO_AV}${J.open ? '' : '<span class="j-tip">Dúvidas? Fale com o João</span>'}</button>`;
+  if (J.open) { const m = J.msgs; J.msgs = []; if (!m.length) joaoMsg('bot', 'Olá! Sou o João 🤠 Tiro dúvidas sobre anúncios, preços, frete, pagamento, cadastro e cotações. Como posso ajudar?'); else m.forEach(([w, h]) => joaoMsg(w, h)); $('#j-in').focus(); }
+}
+function joaoAsk(q) { q = q.trim(); if (!q) return; joaoMsg('me', esc(q)); setTimeout(() => joaoMsg('bot', joaoResp(q)), 350); }
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('[data-jact],[data-jsug],[data-jgo]'); if (!t) return;
+  if (t.dataset.jact === 'toggle' || t.dataset.jact === 'close') { J.open = !J.open && t.dataset.jact === 'toggle'; joaoRender(); }
+  else if (t.dataset.jsug) joaoAsk(t.dataset.jsug);
+  else if (t.dataset.jgo && matchMedia('(max-width:600px)').matches) { J.open = false; setTimeout(joaoRender); }
+});
+document.addEventListener('submit', (e) => { if (e.target.id !== 'fjoao') return; e.preventDefault(); const i = $('#j-in'); joaoAsk(i.value); i.value = ''; });
+
+// ===== Login de entrada (protótipo: trava só a tela; não protege dados no servidor) =====
+const GATE_HASH = '3a6263725caa0476889bd88d4dbec1f7273c854f1abeef933cabcfd71434f730';
+const sha256 = async (t) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map(b => b.toString(16).padStart(2, '0')).join('');
+const ehAdm = (u, p) => u === ADM_USER && p.replace(/\s+/g, ' ').toUpperCase() === ADM_PASS;
+const loginOk = async (u, p) => ehAdm(u, p) || (await sha256(u + '|' + p)) === GATE_HASH;
+let AUTH = false;
+try { AUTH = localStorage.getItem('ng-entrada') === '1' || sessionStorage.getItem('ng-entrada') === '1'; } catch (x) {}
+const gateHTML = (err = '') => `<div class="g-card"><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" class="g-logo">
+  <h1>Nortgen Marketplace</h1><p>Entre com seu usuário e senha.</p>
+  <form id="fgate" autocomplete="on"><label for="g-user">Usuário</label><input id="g-user" name="username" autocomplete="username" autocapitalize="none" required>
+  <label for="g-pass">Senha</label><input id="g-pass" name="password" type="password" autocomplete="current-password" required>
+  <label class="g-keep"><input type="checkbox" id="g-keep" checked> Manter conectado neste aparelho</label>
+  ${err ? `<p class="g-err" role="alert">${err}</p>` : ''}<button type="submit">Entrar</button></form>
+  <p class="g-help">Não tem acesso? <a href="https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent('Olá! Quero acesso ao Nortgen Marketplace.')}" target="_blank" rel="noopener">Fale com a Central no WhatsApp</a></p></div>`;
+function sair() { AUTH = false; S.adm = false; try { ['ng-entrada', 'ng-adm'].forEach(k => { localStorage.removeItem(k); sessionStorage.removeItem(k); }); } catch (x) {} $('#gate').innerHTML = ''; location.hash = ''; route(); }
+
 function route() {
+  if (!AUTH) { $('#site').hidden = true; $('#app').hidden = true; $('#joao').hidden = true; $('#gate').hidden = false; if (!$('#gate').innerHTML) $('#gate').innerHTML = gateHTML(); document.title = 'Entrar · Nortgen Marketplace'; return; }
+  $('#gate').hidden = true;
   const raw = location.hash.slice(1), isSite = !raw || raw === 'site' || raw.startsWith('s-');
+  $('#joao').hidden = !isSite; if (!$('#joao').innerHTML) joaoRender();
   $('#site').hidden = !isSite; $('#app').hidden = isSite;
-  if (isSite) { S.stab = raw.startsWith('s-') ? raw.slice(2) : 'inicio'; $('#site').innerHTML = siteHTML(); document.title = 'Nortgen Marketplace'; return; }
+  if (isSite) { S.stab = raw.startsWith('s-') ? raw.slice(2) : 'inicio';
+    if (S.stab.startsWith('anuncio-')) { S.said = S.stab.slice(8); S.stab = 'anuncio'; }
+    $('#site').innerHTML = siteHTML(); const ad = S.stab === 'anuncio' && L.find(x => x.id === +S.said);
+    document.title = ad ? ad.t + ' · Nortgen Marketplace' : 'Nortgen Marketplace'; return; }
   const h = raw;
   const [name, arg] = h.startsWith('anuncio-') ? ['anuncio', h.slice(8)] : [h, null];
   const fn = V[name] || V.inicio;
@@ -822,9 +971,10 @@ document.addEventListener('click', async (e) => {
   const sc = e.target.closest('[data-scroll]');
   if (sc) { e.preventDefault(); if ($('#site').hidden) { location.hash = sc.dataset.scroll; return; } document.getElementById(sc.dataset.scroll)?.scrollIntoView({ behavior: 'smooth' }); return; }
   const b = e.target.closest('button,[data-set]'); if (!b) return;
-  if (b.dataset.gocat) { S.cat = b.dataset.gocat; S.tab = 'todos'; location.hash = 'inicio'; return; }
+  if (b.dataset.gocat) { S.scat = b.dataset.gocat; S.sf = 'todos'; S.sfAll = true; location.hash = 's-vitrine'; return; }
+  if (b.dataset.scatclr) { S.scat = ''; S.sfAll = false; rerender(); return; }
   if (b.dataset.news) { openNews(+b.dataset.news); return; }
-  if (b.dataset.sf) { S.sf = b.dataset.sf; S.sfAll = false; rerender(); return; }
+  if (b.dataset.sf) { S.sf = b.dataset.sf; S.scat = ''; S.sfAll = false; rerender(); return; }
   if (b.dataset.sfall) { S.sfAll = true; rerender(); return; }
   if (b.dataset.q) { const id = +b.dataset.q, it = L.find(x => x.id === id), d = +b.dataset.d, mn = minQ(it), mx = maxQ(it);
     if (b.dataset.k === 'dq') S.dq[id] = Math.min(mx, Math.max(mn, (S.dq[id] || mn) + d));
@@ -845,7 +995,7 @@ document.addEventListener('click', async (e) => {
     saveCart(); rerender(); toast('Adicionado ao carrinho'); }
   if (a === 'close') $('.sheet')?.remove();
   if (a === 'copysent') copy(waText(S.sent));
-  if (a === 'logout') { S.adm = false; try { sessionStorage.removeItem('ng-adm'); } catch (x) {} location.hash = 'entrar'; }
+  if (a === 'logout' || a === 'sair') { sair(); return; }
   if (a === 'csv') {
     const cols = ['nome','whats','cidade','uf','faz','perfil','interesses','reb','obs','criado'];
     const q = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
@@ -870,9 +1020,15 @@ document.addEventListener('input', (e) => {
 });
 document.addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (e.target.id === 'fgate') {
+    const u = $('#g-user').value.trim().toLowerCase(), p = $('#g-pass').value.trim(), keep = $('#g-keep').checked;
+    if (await loginOk(u, p)) { AUTH = true; S.adm = true; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', '1'); st.setItem('ng-adm', '1'); } catch (x) {} route(); scrollTo(0, 0); }
+    else { $('#gate').innerHTML = gateHTML('Usuário ou senha incorretos.'); $('#g-user').value = u; $('#g-pass').focus(); }
+    return;
+  }
   if (e.target.id === 'flog') {
     const u = $('#l-user').value.trim().toLowerCase(), p = $('#l-pass').value.trim();
-    if (u === ADM_USER && p.replace(/\s+/g, ' ').toUpperCase() === ADM_PASS) { S.adm = true; S.lerr = ''; try { sessionStorage.setItem('ng-adm', '1'); } catch (x) {} location.hash = 'admin'; }
+    if (await loginOk(u, p)) { S.adm = true; S.lerr = ''; try { localStorage.setItem('ng-adm', '1'); } catch (x) {} location.hash = 'admin'; }
     else { S.lerr = 'Usuário ou senha incorretos.'; rerender(); }
     return;
   }
