@@ -30,8 +30,8 @@ const ent = (s) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]
   .replace(/\s+/g, ' ').trim();
 const tag = (x, t) => { const m = x.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`, 'i')); return m ? ent(m[1]) : ''; };
 
-async function get(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'pt-BR,pt;q=0.9' }, signal: AbortSignal.timeout(25000) });
+async function get(url, ua = UA) {
+  const r = await fetch(url, { headers: { 'User-Agent': ua, 'Accept-Language': 'pt-BR,pt;q=0.9', 'Cookie': 'CONSENT=YES+1; SOCS=CAI' }, signal: AbortSignal.timeout(25000) });
   if (!r.ok) throw new Error(r.status + ' ' + url);
   return r.text();
 }
@@ -59,7 +59,7 @@ async function noticias() {
   for (const [fonte, url] of FEEDS) {
     try {
       for (const i of itens(await get(url))) {
-        if (!PRECO.test(i.t + ' ' + i.resumo)) continue;
+        if (!PRECO.test(i.t)) continue;
         todas.push({ t: i.t, fonte, link: i.link, data: i.data, tema: temaDe(i.t + ' ' + i.resumo), resumo: i.resumo.slice(0, 220) });
       }
     } catch (e) { erros.push(fonte + ': ' + e.message); }
@@ -75,10 +75,12 @@ async function noticias() {
 async function aoVivo() {
   const out = [];
   for (const c of CANAIS) {
-    const item = { ...c, live: false, video: '', titulo: '' };
+    const item = { ...c, live: null, video: '', titulo: '' };
     try {
-      const html = await get(`https://www.youtube.com/channel/${c.id}/live`);
+      const html = await get(`https://www.youtube.com/channel/${c.id}/live`, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36');
       const can = (html.match(/<link rel="canonical" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})"/) || [])[1];
+      if (!/"isLiveNow"/.test(html)) { out.push(item); continue; } // YouTube não respondeu de verdade: status desconhecido
+      item.live = false;
       if (can && /"isLiveNow":true/.test(html)) {
         item.live = true; item.video = can;
         item.titulo = ent((html.match(/<meta name="title" content="([^"]*)"/) || [, ''])[1]);
