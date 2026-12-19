@@ -35,7 +35,11 @@ const tag = (x, t) => { const m = x.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</$
 async function get(url, ua = UA) {
   const r = await fetch(url, { headers: { 'User-Agent': ua, 'Accept-Language': 'pt-BR,pt;q=0.9', 'Cookie': 'CONSENT=YES+1; SOCS=CAI' }, signal: AbortSignal.timeout(25000) });
   if (!r.ok) throw new Error(r.status + ' ' + url);
-  return r.text();
+  // Respeita a codificação da página (sites antigos usam ISO-8859-1)
+  const buf = await r.arrayBuffer();
+  let cs = ((r.headers.get('content-type') || '').match(/charset=["']?([\w-]+)/i) || [])[1];
+  if (!cs) cs = (new TextDecoder('latin1').decode(buf.slice(0, 5000)).match(/<meta[^>]+charset=["']?([\w-]+)/i) || [])[1];
+  try { return new TextDecoder(cs || 'utf-8').decode(buf); } catch (e) { return new TextDecoder('utf-8').decode(buf); }
 }
 const unq = (s) => (s || '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?38;/g, '&');
 function imgDe(x) {
@@ -125,12 +129,15 @@ async function aoVivo() {
 }
 
 const agora = new Date().toISOString();
-const { lista, erros } = await noticias();
+let { lista, erros } = await noticias();
 const antigo = existsSync('noticias.json') ? JSON.parse(readFileSync('noticias.json', 'utf8')) : null;
 // Prévia (link original, foto e resumo): reaproveita o que já foi buscado nas rodadas anteriores
-const cache = new Map((antigo?.itens || []).filter(n => n.prev).map(n => [norm(n.t), n]));
-for (const n of lista) { const c = cache.get(norm(n.t)); if (c) Object.assign(n, { link: c.link, img: c.img || n.img, resumo: c.resumo || n.resumo, prev: 1 }); }
-await emLotes(lista.filter(n => !n.prev), async (n) => { await previa(n); n.prev = 1; });
+const PREV = 2; // aumente para refazer todas as prévias
+const cache = new Map((antigo?.itens || []).filter(n => n.prev === PREV).map(n => [norm(n.t), n]));
+for (const n of lista) { const c = cache.get(norm(n.t)); if (c) Object.assign(n, { link: c.link, img: c.img || n.img, resumo: c.resumo || n.resumo, prev: PREV }); }
+await emLotes(lista.filter(n => !n.prev), async (n) => { await previa(n); n.prev = PREV; });
+// Só veículos brasileiros ou .com/.org/.net (descarta sites de outros países, como .vn, .pt, .ar)
+lista = lista.filter(n => { try { const tld = new URL(n.link).hostname.split('.').pop(); return tld === 'br' || tld.length > 2; } catch (e) { return false; } });
 for (const n of lista) {
   n.img = /^https:\/\//.test(n.img || '') ? n.img : '';
   n.resumo = (n.resumo || '').replace(/\s*(The post|O post) .*$/i, '').replace(/\s*\[(…|\.\.\.)\]\s*$/, '…');
