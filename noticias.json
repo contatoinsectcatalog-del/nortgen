@@ -1,22 +1,6 @@
 {
- "atualizado": "2026-12-19T19:41:28.229Z",
+ "atualizado": "2026-12-19T19:45:40.308Z",
  "itens": [
-  {
-   "t": "Sistema de produção de leite da Epagri reduz em 43% o custo por litro",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/pecuaria/leite/sistema-de-producao-de-leite-da-epagri-reduz-em-43-o-custo-por-litro/",
-   "data": "2026-12-19T16:02:00.000Z",
-   "tema": "Leite",
-   "resumo": "A produção à base de pasto proposta pelos extensionistas promove sustentabilidade e gerou retorno social de R$461,9 milhões em 2025 O post Sistema de produção de leite da Epagri reduz em 43% o custo por litro apareceu pr"
-  },
-  {
-   "t": "Instituto CNA participa de projeto para digitalizar indicações geográficas de queijos e mel",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/instituto-cna-participa-de-projeto-para-digitalizar-indicacoes-geograficas-de-queijos-e-mel/",
-   "data": "2026-12-19T13:35:26.000Z",
-   "tema": "Mercado",
-   "resumo": "Iniciativa busca fortalecer a gestão, a rastreabilidade e a valorização de produtos brasileiros com reconhecimento de origem O post Instituto CNA participa de projeto para digitalizar indicações geográficas de queijos e "
-  },
   {
    "t": "Produção agropecuária do Brasil atinge R$ 1,49 trilhão em novembro de 2026",
    "fonte": "bra1.com.br",
@@ -242,13 +226,6 @@
    "tema": "Boi gordo"
   },
   {
-   "t": "A Lam Thao Superphosphate mantém seu fornecimento de fertilizantes e expande seu mercado até 2027.",
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1ZXSDgyMjUxWDA0cngwaFZTNFdXMDMyQndPLU1iY0V4ZVJublZsM0dfSlpFa0ZpUjJOVFpzQjU3OU8wV19TOGFUTEsteW1IRDByQVlmRk8wSUVJejNxWEZBaTV5aVRWUUdHRWdzSU1IZks5ZlVsMzM2R1hkcGhIUG5aRjVXeUIyVG9XN3Ffa21aNk01NzgySzFfcmRVQ0VIV3dF?oc=5",
-   "data": "2026-12-18T08:00:00.000Z",
-   "tema": "Insumos"
-  },
-  {
    "t": "Mercado projeta para 2027 preços recordes para a arroba do boi gordo",
    "fonte": "SBA1",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlhVY1ZuZmlrS3VkQlJMdld6LVo1VXZOMTVManNLTk1Vb01ZLTNQb2V1LXQzSmwwWjFmZ1NnSWdHX1Z4SnBWNE1yX0VMUU9aRDdsYmdzQlNiOXRCNXpqVkNLSU1Uby0tVU5CbmNtTWdaUVdiRkNqS1k4eldkY011UUZnWHRadzQxSm5sbTVsVnU0cFcwazZsckVBRWFMSTB2VXh3WmdHXy0zYUVS?oc=5",
@@ -421,6 +398,27 @@
    "fonte": "CMB News",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDBUOXhobS1tazF6OE9UWnp6dnZmWHdTUFJKb0k5WmJoTG1Da2FuOC1RWFlPcldrMUJoQmhFMFF4dXBPY0dCTDByd2ZQS1FVcEJkZloyOG1JSl9xM1E5cmk4VHZmeF9CQkczcHlwcjF6UDlPT2VBQmN3QnUwcmgwTV9TbEotZVZIQW9zYUlWbDBubkpLVzNvSTB0Z2NLaGh1cHhsRXNQczhqdHhJMnhrZ20zeHY0MExPMnc?oc=5",
    "data": "2026-12-17T08:39:44.000Z",
+   "tema": "Insumos"
+  },
+  {
+   "t": "Preços da cevada estáveis na Ucrânia e UE, 17 dez. 2026: EUR 0.13/kg FCA",
+   "fonte": "CMB News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUjk3QmJIOENmQ1hxTjJRRC1FeUUyZVNPai1nNFk4UHY0aUlTVzZsOWU0cUZuZXlleVNzQWpsUkJ2VktWdDBFX0oxWmVUUEhxVXc1cDdERm9fRm9Oeng4MEV0ZDIzelVNdjR0SXRJUFRBaHVRNHhyb0RqZnJTWExjMkJiUXJiTC1KSUpoSVl3amFzdFBSWE5DYVF1Xy1jc29WVTN1LW81TE05T2JsS3VrM3RnWENaNXZuY0FFakZtWk1pUk1H?oc=5",
+   "data": "2026-12-17T07:42:58.000Z",
+   "tema": "Insumos"
+  },
+  {
+   "t": "Preços da aveia estáveis na UE, 17 Dec 2026: EUR 0.225/kg EXW",
+   "fonte": "CMB News",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYVZSaWpOTWpRYmp3MnZPX1dDaVA4UmhCUWNBaElUR3FRUlc3dVhuNGJzOTh5NVZYNXdyMi1RUDlRWWFVVUdMbkR1TDNoWGU1NXR5VGhQUTBTRUVlMmxBdnM5cTRKQ0RaT3U2Q0NjSGR4azVOZGlHak9TQ3BIU2d1cVRYOUx5VW1ta21ZdDBSUXFZSTEtMUpRZlVFdXN2N1dlMVZnX2pFcTU3YUZjblJSa3d4UXR4b1MzVDZLQlZ3?oc=5",
+   "data": "2026-12-17T07:42:09.000Z",
+   "tema": "Insumos"
+  },
+  {
+   "t": "Preços da cevada sobem na Índia, 17 Dec 2026: EUR 0.222/kg EXW",
+   "fonte": "CMB News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0RsSXJBOFNWUXQ0elZXSnU2Nm9WaE1GeWZuUjV0cFZRU2JWazhIb2VkLURBOHBIQkVmMmNzTVdJem9kOEh3VkNNQ2VFemdHUXIzNVluY0hPbzZLTzktWkktNXY2ZDNJSERLSDZ3dUJseVRyNXRWeGNzU3p1emRXOTkwMktVUi1jOUpJQ1lzeXNJZWk5ckJaTlV2M0xrUlhhSzJabi1JczdRbjA?oc=5",
+   "data": "2026-12-17T05:33:38.000Z",
    "tema": "Insumos"
   }
  ],
