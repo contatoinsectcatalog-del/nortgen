@@ -7,8 +7,8 @@ const DIAS = 7, MAX = 60;
 
 // Temas: nome, busca no Google Notícias, palavras que identificam o tema
 const TEMAS = [
-  ['Boi gordo', '"arroba do boi" OR "boi gordo" preço', /arroba|boi gordo|@/i],
   ['Reposição', 'bezerro OR "boi magro" OR reposição preço gado', /bezerr|boi magro|reposi[çc]|garrote|novilh/i],
+  ['Boi gordo', '"arroba do boi" OR "boi gordo" preço', /arroba|boi gordo|@/i],
   ['Leite', '"preço do leite" produtor', /leite/i],
   ['Grãos', '"preço do milho" OR "preço da soja" OR "saca de milho"', /milho|soja|sorgo|trigo|saca|arroz|feij[ãa]o|caf[ée]|algod[ãa]o/i],
   ['Insumos', 'preço fertilizantes OR ração OR silagem OR "sal mineral"', /fertiliz|ra[çc][ãa]o|silagem|sal mineral|insumo|adubo|diesel/i],
