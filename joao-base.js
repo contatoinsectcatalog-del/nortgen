@@ -51,9 +51,9 @@ window.JOAO_BASE = {
       resposta: 'A Nortgen (Northeast Genetics) é a Central Genética de Doadoras, em Quixadá (CE). O marketplace junta a <b>genética Boran da Central</b> com anúncios de <b>vendedores validados</b>: animais, silagem, palma, feno, insumos, máquinas e serviços rurais. {LINK:#s-como|Como funciona}' },
 
     { id: 'comprar',
-      palavras: ['comprar', 'compro', 'compra', 'adquirir', 'fechar negocio', 'fechar', 'pedido', 'encomendar', 'como faco pra comprar', 'quero comprar', 'carrinho'],
+      palavras: ['comprar', 'compro', 'compra', 'adquirir', 'fechar negocio', 'fechar', 'pedido', 'encomendar', 'como faco pra comprar', 'quero comprar', 'carrinho', 'finalizar', 'finalizar pedido', 'meu pedido'],
       exemplos: ['como faco para comprar', 'quero comprar um touro', 'como compro aqui', 'como fecho um pedido', 'da pra comprar pelo site'],
-      resposta: 'Para comprar:<br>1. Abra o anúncio na {LINK:#s-vitrine|Vitrine} e veja preço e detalhes.<br>2. Toque em <b>Negociar pelo WhatsApp</b>.<br>3. A Central confirma estoque, frete e pagamento.<br>Nada é cobrado antes dessa confirmação.',
+      resposta: 'Para comprar:<br>1. Abra o anúncio na {LINK:#s-vitrine|Vitrine}, escolha a quantidade e toque em <b>Adicionar ao carrinho</b>.<br>2. No {LINK:#s-carrinho|Carrinho} (no topo do site), escolha receber na fazenda ou retirar, e veja o frete.<br>3. Informe seus dados e a forma de pagamento e toque em <b>Finalizar pedido</b>.<br>4. Envie o pedido para a Central no WhatsApp: ela confirma estoque, frete e pagamento.<br>Nada é cobrado antes dessa confirmação. Se preferir, negocie direto pelo botão do WhatsApp no anúncio.',
       anuncios: true },
 
     { id: 'preco',

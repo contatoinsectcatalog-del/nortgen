@@ -24,6 +24,7 @@ window.JOAO_TESTES = [
   { p: 'como faço pra comprar?', tema: 'comprar' },
   { p: 'como compro aqui', tema: 'comprar' },
   { p: 'quero fechar um pedido', tema: 'comprar' },
+  { p: 'como uso o carrinho?', tema: 'comprar' },
   { p: 'por que tá sob consulta?', tema: 'preco' },
   { p: 'qual o preço?', tema: 'preco' },
   { p: 'qnt custa a silagem de milho', anuncio: 20 },

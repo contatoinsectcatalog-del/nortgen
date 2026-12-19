@@ -218,6 +218,10 @@ nav.tabs a span{position:relative}
 .s-ad>*,.s-adat>*,.s-adbox>*{min-width:0}.s-adref,.s-adnote{overflow-wrap:anywhere}
 #gate{min-height:100vh;background:linear-gradient(160deg,#081C35 0%,#0E2A4D 100%);display:flex;align-items:center;justify-content:center;padding:24px}
 #gate[hidden],#joao[hidden]{display:none}
+.s-cart{position:relative;display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:8px 10px;border-radius:12px}.s-cart:hover{background:rgba(255,255,255,.08)}.s-cart i{position:absolute;top:-2px;left:22px;min-width:20px;height:20px;border-radius:99px;background:#B37D23;color:#fff;font:700 12px/20px Inter;text-align:center;font-style:normal;padding:0 5px}
+.s-buy{display:flex;gap:10px;align-items:stretch;margin:8px 0 12px;flex-wrap:wrap}.s-buy .qty{min-height:52px}.s-buy .qty button{width:46px;height:50px}.s-buy .s-btn{flex:1;min-width:220px;justify-content:center;gap:8px}
+.s-cartw{max-width:640px}.s-cartw .pad{padding:8px 0 0;gap:16px}.s-cartw .ttl{font-size:30px}
+@media(max-width:640px){.s-cart span{display:none}}
 .s-treino .t-score{background:var(--navy);color:#fff;border-radius:18px;padding:22px 26px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:20px}.t-score b{font:800 34px Montserrat;color:#E2BE72}.t-score span{color:#C4CEDB}.t-score i{flex-basis:100%;height:8px;border-radius:9px;background:linear-gradient(90deg,#B37D23 var(--p),rgba(255,255,255,.15) var(--p))}
 .t-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.t-card{border:1.5px solid var(--line);border-radius:18px;padding:20px 22px;background:#fff;margin-bottom:20px}.t-card h3{font-size:18px;margin-bottom:10px}
 #ftreino{display:flex;gap:8px}#ftreino input{flex:1;min-width:0;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 12px;font:15px Inter}
@@ -617,10 +621,11 @@ const sCard = (it) => `<article class="s-card"><a class="im" href="#s-anuncio-${
   <a class="pr" href="#s-anuncio-${it.id}" style="text-decoration:none">Preço<b>Sob consulta</b><u>Ver preço e detalhes ›</u></a>
   <div class="ac"><a class="s-btn navy" href="#s-anuncio-${it.id}">Ver anúncio</a><a class="s-btn wa" href="${waLink(`Olá! Vi no site da Nortgen o anúncio "${it.t}" (${it.cidade}-${it.uf}). Pode me passar mais informações?`)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} WhatsApp</a></div>
   <span class="cr">${credTxt(it.foto)}</span></div></article>`;
+const sApp = (h) => h.replace(/href="#(carrinho|checkout|pedido)"/g, 'href="#s-$1"').replace(/href="#(inicio|buscar)"/g, 'href="#s-vitrine"').replace('Pedido criado no app', 'Pedido criado no site').replace('nenhum valor é cobrado no app', 'nenhum valor é cobrado no site');
 const STABS = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['noticias','Notícias','news'],['aovivo','Ao vivo','live'],['como','Como funciona','check'],['cadastro','Pré-cadastro','plus'],['contato','Contato','chat']];
 const QSRC = ['Canal Rural / CEPEA','Agrolink','CEPEA / Compre Rural','Compre Rural','Canal Rural / CEPEA','Agrolink','Compre Rural / Scot'];
 function siteHTML() {
-  const pg = ['anuncio', 'treino'].includes(S.stab) ? S.stab : STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio', tab = pg === 'anuncio' ? 'vitrine' : pg === 'treino' ? 'contato' : pg;
+  const pg = ['anuncio', 'treino', 'carrinho', 'checkout', 'pedido'].includes(S.stab) ? S.stab : STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio', tab = pg === 'anuncio' ? 'vitrine' : pg === 'treino' ? 'contato' : ['carrinho', 'checkout', 'pedido'].includes(pg) ? '' : pg;
   const inK = (it, k) => { const c = S.cat; S.cat = k; const r = inCat(it); S.cat = c; return r; };
   const nCat = (k) => L.filter(it => inK(it, k)).length;
   const sf = S.sf || 'todos', scat = S.scat || '', all = L.filter(it => sfMatch(it, sf) && (!scat || inK(it, scat))).sort(ordem), shown = S.sfAll ? all : all.slice(0, 9);
@@ -640,6 +645,9 @@ function siteHTML() {
       <div class="t-card"><h3>Rotina de treino (toda semana)</h3><ol class="t-rot"><li>Junte as perguntas que o João não soube: as do WhatsApp ("Pergunta que o João não soube responder") e a lista acima.</li><li>Para cada uma, decida a resposta certa com a Central. Só ensine o que é verdade.</li><li>No arquivo <b>joao-base.js</b>, acrescente a pergunta nos <b>exemplos</b> do tema certo (ou crie um tema novo) e as palavras novas em <b>palavras</b>.</li><li>No arquivo <b>joao-testes.js</b>, acrescente a pergunta com o tema esperado.</li><li>Abra esta página: a nota precisa continuar em 100%. Se algum teste quebrar, ajuste as palavras e teste de novo.</li><li>Publique e limpe a lista. Uma vez por mês, revise respostas que mudaram (frete, pagamento, cotações).</li></ol></div>
       <details class="t-card" ${ok < total ? 'open' : ''}><summary><b>Ver as ${total} perguntas de treino</b>${ok < total ? ` · <span style="color:#B42318">${total - ok} com erro</span>` : ''}</summary><table class="t-tab"><thead><tr><th></th><th>Pergunta</th><th>Esperado</th><th>João entendeu</th></tr></thead><tbody>${[...res.filter(x => !x.ok), ...res.filter(x => x.ok)].map(row).join('')}</tbody></table></details>
       </div></section>`; },
+    carrinho: () => `<section class="s-sec"><div class="s-wrap s-cartw"><a class="s-back" href="#s-vitrine">‹ Continuar comprando</a>${sApp(V.carrinho())}</div></section>`,
+    checkout: () => `<section class="s-sec"><div class="s-wrap s-cartw">${S.cart.length ? sApp(V.checkout()) : sApp(V.carrinho())}</div></section>`,
+    pedido: () => `<section class="s-sec"><div class="s-wrap s-cartw">${S.order ? sApp(V.pedido()) : sApp(V.carrinho())}</div></section>`,
     anuncio: () => { const it = L.find(x => x.id === +S.said) || L[0];
       const msg = `Olá! Vi no site da Nortgen o anúncio "${it.t}" de ${it.vend} (${it.preco ? brl(it.preco) + ' por ' + it.un : 'preço sob consulta'}, ${it.cidade}-${it.uf}). Ainda está disponível?`;
       return `<section class="s-sec"><div class="s-wrap"><a class="s-back" href="#s-vitrine">‹ Voltar à vitrine</a>
@@ -650,6 +658,7 @@ function siteHTML() {
       ${it.ref ? `<p class="s-adref"><b>Referência de preço</b>${it.ref}</p>` : ''}
       <div class="s-adbox"><div>${ic('home', '#8A5F14', 22)}<span><b>${it.cidade}, ${it.uf}</b>${it.km ? it.km.toLocaleString('pt-BR') + ' km de Quixadá (CE)' : 'Quixadá (CE)'}</span></div><div>${ic('user', '#8A5F14', 22)}<span><b>${it.vend}</b>Cadastro validado pela Central</span></div></div>
       ${it.pec ? `<p class="s-adnote"><b>Documentação:</b> GTA emitida na venda, atestados sanitários exigidos no estado, registro genealógico: ${it.reg}. Idade, peso e genética são informados pelo anunciante; recomendamos avaliação veterinária antes do fechamento.</p>` : `<p class="s-adnote">Informações de responsabilidade do anunciante. Confira o produto, a quantidade e a nota fiscal antes de pagar.</p>`}
+      ${canBuy(it) && it.preco ? `<div class="s-buy">${stepper(it, S.dq[it.id] || minQ(it), 'dq')}<button class="s-btn gold" data-act="sadd" data-id="${it.id}">${ic('cart', '#081C35', 18)} Adicionar ao carrinho · ${brl(it.preco * (S.dq[it.id] || minQ(it)))}</button></div>${minQ(it) > 1 ? `<p class="small" style="margin:6px 0 0">Pedido mínimo: ${minQ(it).toLocaleString('pt-BR')} ${it.un}s</p>` : ''}` : ''}
       <div class="s-ctas" style="margin:4px 0 0">${waBtn(msg, it.cat === 'Serviços rurais' ? 'Pedir orçamento no WhatsApp' : 'Negociar pelo WhatsApp')}</div>
       <p class="small" style="margin-top:10px">A Central confirma estoque, frete e pagamento pelo WhatsApp. Anúncio demonstrativo.</p></div></div>
       ${(() => { const rel = L.filter(x => x.id !== it.id && x.cat === it.cat).slice(0, 3); return rel.length ? `<h2 style="font-size:24px;margin:56px 0 20px">Mais em ${esc(it.cat)}</h2><div class="s-grid">${rel.map(sCard).join('')}</div>` : ''; })()}
@@ -696,7 +705,7 @@ function siteHTML() {
       <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div><div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#admin">Abrir o painel</a> · <a href="#s-treino">Treino do João</a></span></div></div></div></section>`
   };
   return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#s-inicio"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
-    <a class="s-btn gold" href="#s-cadastro" style="margin-left:auto">Pré-cadastro</a></div>
+    <a class="s-cart" href="#s-carrinho" aria-label="Carrinho${S.cart.length ? ', ' + S.cart.length + ' itens' : ''}" style="margin-left:auto">${ic('cart', '#fff', 24)}${S.cart.length ? `<i>${S.cart.length}</i>` : ''}<span>Carrinho</span></a><a class="s-btn gold" href="#s-cadastro">Pré-cadastro</a></div>
     <nav class="s-tabs" role="tablist" aria-label="Seções do site"><div class="s-wrap">${STABS.map(([k, l, i]) => `<a role="tab" href="#s-${k}" aria-selected="${tab === k}" class="${tab === k ? 'on' : ''}">${ic(i, 'currentColor', 18)}${l}</a>`).join('')}</div></nav></header>
   <main class="s-panel" role="tabpanel" aria-label="${(STABS.find(t => t[0] === tab) || [])[1]}">${P[pg]()}</main>
   <footer class="s-foot"><div class="s-wrap"><div class="cols"><div><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" style="width:200px;background:#fff;border-radius:12px;padding:8px"><p style="margin-top:14px;max-width:340px">Marketplace do agro da Central Genética de Doadoras Nortgen. Foco na raça Boran e na pecuária do semiárido.</p></div>
@@ -1032,7 +1041,8 @@ document.addEventListener('click', async (e) => {
   if (a === 'fav') { S.favs[S.sel.id] = !S.favs[S.sel.id]; rerender(); }
   if (a === 'clear') { Object.assign(S, { raca:'Todas', reg:'brasil', pmax:0, q:'', cat:'Todos' }); rerender(); }
   if (a === 'wa') openWa();
-  if (a === 'add') { const it = S.sel, q = S.dq[it.id] || minQ(it), c = S.cart.find(x => x.id === it.id);
+  if (a === 'sadd') S.sel = L.find(x => x.id === +b.dataset.id);
+  if (a === 'add' || a === 'sadd') { const it = S.sel, q = S.dq[it.id] || minQ(it), c = S.cart.find(x => x.id === it.id);
     if (c) c.q = Math.min(maxQ(it), c.q + q); else S.cart.push({ id: it.id, q });
     saveCart(); rerender(); toast('Adicionado ao carrinho'); }
   if (a === 'close') $('.sheet')?.remove();
@@ -1085,7 +1095,7 @@ document.addEventListener('submit', async (e) => {
     S.order = { num: 'NG-' + String(Date.now() % 100000).padStart(5, '0'), lines: gs.flatMap(g => g.items.map(({ it, q }) => ({ q, t: it.t, vend: it.vend, v: it.preco * q }))), fr, tot,
       ship: S.ship, payL: (PAYS.find(p => p[0] === S.pay) || PAYS[0])[1], nome: a.nome.trim(), whats: a.whats.trim(), local: (a.local || '').trim(), cidade: (a.cidade || '').trim() };
     S.cart = []; saveCart();
-    location.hash = 'pedido';
+    location.hash = location.hash.startsWith('#s-') ? 's-pedido' : 'pedido';
     return;
   }
   if (e.target.id !== 'fcad') return;
