@@ -218,6 +218,8 @@ nav.tabs a span{position:relative}
 .s-ad>*,.s-adat>*,.s-adbox>*{min-width:0}.s-adref,.s-adnote{overflow-wrap:anywhere}
 #gate{min-height:100vh;background:linear-gradient(160deg,#081C35 0%,#0E2A4D 100%);display:flex;align-items:center;justify-content:center;padding:24px}
 #gate[hidden],#joao[hidden]{display:none}
+.lrec{margin-top:18px}.lrec h3{font-size:17px;margin-bottom:10px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.lrec h3 .lnk{font-size:13px}.lrecg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.lvid{display:flex;flex-direction:column;gap:5px;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:6px 6px 10px;cursor:pointer;font:inherit;color:var(--navy)}.lvid img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:9px;background:#EEF1F6}.lvid b{font-size:13px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:0 4px}.lvid small{font-size:11.5px;color:#5A6577;padding:0 4px}.lvid.on,.lvid:hover{border-color:#B37D23}
+@media(max-width:700px){.lrecg{grid-template-columns:1fr 1fr}}
 .s-cart{position:relative;display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:8px 10px;border-radius:12px}.s-cart:hover{background:rgba(255,255,255,.08)}.s-cart i{position:absolute;top:-2px;left:22px;min-width:20px;height:20px;border-radius:99px;background:#B37D23;color:#fff;font:700 12px/20px Inter;text-align:center;font-style:normal;padding:0 5px}
 .s-buy{display:flex;gap:10px;align-items:stretch;margin:8px 0 12px;flex-wrap:wrap}.s-buy .qty{min-height:52px}.s-buy .qty button{width:46px;height:50px}.s-buy .s-btn{flex:1;min-width:220px;justify-content:center;gap:8px}
 .s-cartw{max-width:640px}.s-cartw .pad{padding:8px 0 0;gap:16px}.s-cartw .ttl{font-size:30px}
@@ -553,9 +555,10 @@ const header = () => `<div class="top"><div class="brand"><a class="lg" href="#s
 // ===== Notícias de preços e Ao vivo (dados atualizados pelo GitHub Actions: scripts/atualizar.mjs) =====
 const RAW_BASE = 'https://raw.githubusercontent.com/contatoinsectcatalog-del/nortgen/main/';
 const LIVE_CH = [
-  { id: 'UCPumJ2ayrr-JDsA9JDCUDDQ', nome: 'Canal Rural', desc: 'Notícias, mercado e cotações do agro, 24 horas.' },
+  { id: 'UCcmbSgSpK0dQhw3IBaBGo-g', nome: 'Canal Rural', desc: 'Notícias, mercado e cotações do agro, 24 horas.' },
   { id: 'UCg7OGZm5onXJ-RDeGW6c7YQ', nome: 'Canal Terraviva', desc: 'Programação do agro da Band, com mercado e pecuária.' },
-  { id: 'UCTQ3gFTy-6jTITsWXsYuMnA', nome: 'TV Leilão Oficial', desc: 'Leilões de gado de corte e elite transmitidos ao vivo.' }
+  { id: 'UCTQ3gFTy-6jTITsWXsYuMnA', nome: 'TV Leilão Oficial', desc: 'Leilões de gado de corte e elite transmitidos ao vivo.' },
+  { id: 'UCumKvcgpO2MCQ45pi-fXf_g', nome: 'Canal do Boi', desc: 'Pecuária, mercado do boi, clima e leilões.' }
 ];
 const FEED = { noticias: null, aovivo: null, at: 0, busy: false };
 async function loadFeed() {
@@ -602,13 +605,15 @@ function liveHTML() {
   const st = FEED.aovivo ? FEED.aovivo.canais : [];
   const cs = LIVE_CH.map(c => ({ ...c, ...(st.find(x => x.id === c.id) || {}) }));
   const sel = cs.find(c => c.id === S.lsel) || cs.find(c => c.live) || cs[0];
-  const src = sel.live && /^[\w-]{11}$/.test(sel.video || '') ? `https://www.youtube.com/embed/${sel.video}?rel=0&playsinline=1` : `https://www.youtube.com/embed/live_stream?channel=${sel.id}&rel=0&playsinline=1`;
+  const rec = (sel.recentes || []).filter(r => /^[\w-]{11}$/.test(r.v)), vid = rec.find(r => r.v === S.lvid);
+  const src = vid ? `https://www.youtube.com/embed/${vid.v}?rel=0&playsinline=1&autoplay=1` : sel.live && /^[\w-]{11}$/.test(sel.video || '') ? `https://www.youtube.com/embed/${sel.video}?rel=0&playsinline=1` : `https://www.youtube.com/embed/live_stream?channel=${sel.id}&rel=0&playsinline=1`;
   const dot = (c) => typeof c.live === 'boolean' ? `<span class="ldot ${c.live ? '' : 'off'}">${c.live ? 'AO VIVO' : 'FORA DO AR'}</span>` : '';
   return `<div class="lgrid"><div class="lmain"><div class="lplayer"><iframe src="${src}" title="Transmissão ao vivo: ${esc(sel.nome)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-    <div class="linfo"><div><b>${esc(sel.nome)}</b><span>${esc(sel.titulo || sel.desc)}</span></div><a href="https://www.youtube.com/channel/${sel.id}/live" target="_blank" rel="noopener">Abrir no YouTube</a></div>
+    <div class="linfo"><div><b>${esc(sel.nome)}</b><span>${esc(vid ? vid.t : sel.titulo || sel.desc)}</span></div><a href="https://www.youtube.com/channel/${sel.id}/live" target="_blank" rel="noopener">Abrir no YouTube</a></div>
+    ${rec.length ? `<div class="lrec"><h3>Vídeos recentes · ${esc(sel.nome)}${vid ? ` <button class="lnk" data-set="lvid" data-v="">Voltar ao ao vivo</button>` : ''}</h3><div class="lrecg">${rec.map(r => `<button class="lvid ${vid && vid.v === r.v ? 'on' : ''}" data-set="lvid" data-v="${r.v}"><img src="https://i.ytimg.com/vi/${r.v}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(r.t)}</b><small>${r.d ? quando(r.d) : ''}</small></button>`).join('')}</div></div>` : ''}
     <div class="lcentral"><small>TRANSMISSÕES DA CENTRAL NORTGEN</small><strong>Em breve: leilões e animais Boran ao vivo</strong><p>Leilões, apresentação dos reprodutores e dias de campo da Central vão passar aqui no app.</p><a class="btn gold" href="${waLink('Olá! Quero ser avisado das transmissões ao vivo da Central Nortgen.')}" target="_blank" rel="noopener">Quero ser avisado</a></div></div>
-    <div class="lside"><h3>Canais do agro</h3>${cs.map(c => `<button class="lch ${c.id === sel.id ? 'on' : ''}" data-set="lsel" data-v="${c.id}" aria-pressed="${c.id === sel.id}">${ic('live', '#8A5F14', 24)}<span style="flex:1"><b>${esc(c.nome)}</b><small>${esc(c.desc)}</small></span>${dot(c)}</button>`).join('')}
-    <p class="small">${cs.some(c => typeof c.live === 'boolean') ? 'Situação verificada ' + quando(FEED.aovivo.atualizado) + '.' : ''} Transmissões de terceiros, exibidas pelo YouTube. Se o canal estiver fora do ar, o player mostra a próxima transmissão ou um aviso.</p></div></div>`;
+    <div class="lside"><h3>Canais do agro</h3>${cs.map(c => `<button class="lch ${c.id === sel.id ? 'on' : ''}" data-set="lsel" data-v="${c.id}" data-lvidclr="1" aria-pressed="${c.id === sel.id}">${ic('live', '#8A5F14', 24)}<span style="flex:1"><b>${esc(c.nome)}</b><small>${esc(c.desc)}</small></span>${dot(c)}</button>`).join('')}
+    <p class="small">${FEED.aovivo ? 'Atualizado ' + quando(FEED.aovivo.atualizado) + '.' : ''} Transmissões de terceiros, exibidas pelo YouTube. Se o canal estiver fora do ar, o player mostra a próxima transmissão ou um aviso.</p></div></div>`;
 }
 
 // ===== Site (abre no navegador; o app fica em #inicio) =====
@@ -1032,6 +1037,7 @@ document.addEventListener('click', async (e) => {
     else { const c = S.cart.find(x => x.id === id); if (c) { c.q = Math.min(mx, Math.max(mn, c.q + d)); saveCart(); } }
     rerender(); return; }
   if (b.dataset.rm) { S.cart = S.cart.filter(x => x.id !== +b.dataset.rm); saveCart(); rerender(); return; }
+  if (b.dataset.lvidclr) S.lvid = '';
   if (b.dataset.set) { readAddr(); readForm(); const k = b.dataset.set; S[k] = k === 'pmax' ? +b.dataset.v : b.dataset.v; if (k === 'tab' && b.classList.contains('banner')) S.cat = 'Todos'; rerender(); return; }
   if (b.dataset.perfil) { readForm(); S.form.perfil = b.dataset.perfil; rerender(); return; }
   if (b.dataset.int) { readForm(); const x = b.dataset.int, a = S.form.interesses; S.form.interesses = a.includes(x) ? a.filter(y => y !== x) : [...a, x]; rerender(); return; }

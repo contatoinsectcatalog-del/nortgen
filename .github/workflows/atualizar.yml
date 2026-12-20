@@ -2,8 +2,9 @@ name: Atualizar notícias e ao vivo
 
 on:
   schedule:
-    # A cada 3 horas, das 6h às 21h de Brasília (UTC-3)
-    - cron: '0 9,12,15,18,21,0 * * *'
+    # A cada 2 horas, no minuto 17 (o GitHub atrasa ou pula horários cheios como :00).
+    # Mesmo se algumas rodadas falharem, notícias e Ao vivo mudam várias vezes por dia.
+    - cron: '17 */2 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -11,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: atualizar
@@ -36,3 +38,8 @@ jobs:
           git commit -m "Atualiza notícias e ao vivo"
           git pull --rebase origin main
           git push
+      - name: Manter a rotina ligada (o GitHub pausa após 60 dias sem atividade)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable atualizar.yml --repo "$GITHUB_REPOSITORY"

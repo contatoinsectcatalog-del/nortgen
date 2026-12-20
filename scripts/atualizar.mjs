@@ -21,9 +21,10 @@ const PRECO = /pre[çc]o|cota[çc]|arroba|indicador|mercado|valoriz|desvaloriz|q
 
 // Canais ao vivo no YouTube. Para pôr o canal da Central, acrescente uma linha com central: true.
 const CANAIS = [
-  { id: 'UCPumJ2ayrr-JDsA9JDCUDDQ', nome: 'Canal Rural', desc: 'Notícias, mercado e cotações do agro, 24 horas.' },
+  { id: 'UCcmbSgSpK0dQhw3IBaBGo-g', nome: 'Canal Rural', desc: 'Notícias, mercado e cotações do agro, 24 horas.' },
   { id: 'UCg7OGZm5onXJ-RDeGW6c7YQ', nome: 'Canal Terraviva', desc: 'Programação do agro da Band, com mercado e pecuária.' },
-  { id: 'UCTQ3gFTy-6jTITsWXsYuMnA', nome: 'TV Leilão Oficial', desc: 'Leilões de gado de corte e elite transmitidos ao vivo.' }
+  { id: 'UCTQ3gFTy-6jTITsWXsYuMnA', nome: 'TV Leilão Oficial', desc: 'Leilões de gado de corte e elite transmitidos ao vivo.' },
+  { id: 'UCumKvcgpO2MCQ45pi-fXf_g', nome: 'Canal do Boi', desc: 'Pecuária, mercado do boi, clima e leilões.' }
 ];
 
 const ent = (s) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, ' ')
@@ -109,6 +110,15 @@ async function noticias() {
   return { lista, erros };
 }
 
+// Vídeos mais recentes do canal (RSS do YouTube: funciona a partir do servidor, ao contrário da página /live)
+async function recentes(id) {
+  const xml = await get(`https://www.youtube.com/feeds/videos.xml?channel_id=${id}`);
+  // Sem Shorts (vídeos curtos verticais): só vídeos e transmissões
+  return [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].filter(m => !/youtube\.com\/shorts\//.test(m[1])).map(m => ({
+    v: (m[1].match(/<yt:videoId>([\w-]{11})<\/yt:videoId>/) || [])[1], t: tag(m[1], 'title'), d: tag(m[1], 'published')
+  })).filter(x => x.v && x.t).slice(0, 6);
+}
+
 async function aoVivo() {
   const out = [];
   for (const c of CANAIS) {
@@ -116,13 +126,14 @@ async function aoVivo() {
     try {
       const html = await get(`https://www.youtube.com/channel/${c.id}/live`, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36');
       const can = (html.match(/<link rel="canonical" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})"/) || [])[1];
-      if (!/"isLiveNow"/.test(html)) { out.push(item); continue; } // YouTube não respondeu de verdade: status desconhecido
+      if (!/"isLiveNow"/.test(html)) throw new Error('sem status'); // YouTube não respondeu de verdade: status desconhecido
       item.live = false;
       if (can && /"isLiveNow":true/.test(html)) {
         item.live = true; item.video = can;
         item.titulo = ent((html.match(/<meta name="title" content="([^"]*)"/) || [, ''])[1]);
       }
     } catch (e) { item.erro = e.message; }
+    try { item.recentes = await recentes(c.id); } catch (e) { item.erroRss = e.message; }
     out.push(item);
   }
   return out;
