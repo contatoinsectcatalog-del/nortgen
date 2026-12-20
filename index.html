@@ -395,8 +395,8 @@ nav.tabs a span{position:relative}
 <main id="view"><div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div></div></div><p class="pad">Carregando…</p></main>
 <nav class="tabs" id="tabs" aria-label="Navegação principal"></nav>
 </div>
-<script src="joao-base.js"></script>
-<script src="joao-testes.js"></script>
+<script src="joao-base.js?v=202612201237"></script>
+<script src="joao-testes.js?v=202612201237"></script>
 <script>
 {
 const CENTRAL_WA = '34997974485'; // número da Central com DDD, só dígitos, ex.: 85999998888
@@ -647,6 +647,7 @@ function siteHTML() {
       ${tr ? `<p class="small" style="margin:10px 0">Tema entendido: <b>${esc(tr.tema || 'nenhum (manda para o WhatsApp)')}</b> · pontuação ${tr.score}${tr.ads.length ? ' · anúncios: ' + tr.ads.map(a => a.t).join(', ') : ''}</p><div class="t-prev">${joaoResp(S.jtry)}</div>` : ''}</div>
       <div class="t-card"><h3>Perguntas que o João não soube</h3><p class="small">Neste aparelho. As de clientes chegam no WhatsApp da Central começando com "Pergunta que o João não soube responder".</p>
       ${fal.length ? `<ul class="t-fal">${fal.slice(0, 30).map(f => `<li>${esc(f.q)} <i>${new Date(f.t).toLocaleDateString('pt-BR')}</i></li>`).join('')}</ul><div style="display:flex;gap:8px;margin-top:10px"><button class="s-btn navy" data-act="jcopy">Copiar lista</button><button class="s-btn line" data-act="jclear" style="color:var(--navy);border-color:var(--line)">Limpar</button></div>` : '<p class="small" style="margin-top:8px">Nenhuma por enquanto.</p>'}</div></div>
+      ${(() => { const pr = joaoProcuras(), cnt = {}; pr.forEach(x => { cnt[x.p] = (cnt[x.p] || 0) + 1; }); const top = Object.entries(cnt).sort((a, b) => b[1] - a[1]); return `<div class="t-card"><h3>Produtos procurados que não temos</h3><p class="small">Neste aparelho. Mostra o que os clientes querem e vale buscar vendedor. Os pedidos chegam no WhatsApp começando com "Procuro:".</p>${top.length ? `<ul class="t-fal">${top.map(([p, n]) => `<li><b>${esc(p)}</b> · ${n} procura${n > 1 ? 's' : ''}</li>`).join('')}</ul>` : '<p class="small" style="margin-top:8px">Nenhuma por enquanto.</p>'}</div>`; })()}
       <div class="t-card"><h3>Rotina de treino (toda semana)</h3><ol class="t-rot"><li>Junte as perguntas que o João não soube: as do WhatsApp ("Pergunta que o João não soube responder") e a lista acima.</li><li>Para cada uma, decida a resposta certa com a Central. Só ensine o que é verdade.</li><li>No arquivo <b>joao-base.js</b>, acrescente a pergunta nos <b>exemplos</b> do tema certo (ou crie um tema novo) e as palavras novas em <b>palavras</b>.</li><li>No arquivo <b>joao-testes.js</b>, acrescente a pergunta com o tema esperado.</li><li>Abra esta página: a nota precisa continuar em 100%. Se algum teste quebrar, ajuste as palavras e teste de novo.</li><li>Publique e limpe a lista. Uma vez por mês, revise respostas que mudaram (frete, pagamento, cotações).</li></ol></div>
       <details class="t-card" ${ok < total ? 'open' : ''}><summary><b>Ver as ${total} perguntas de treino</b>${ok < total ? ` · <span style="color:#B42318">${total - ok} com erro</span>` : ''}</summary><table class="t-tab"><thead><tr><th></th><th>Pergunta</th><th>Esperado</th><th>João entendeu</th></tr></thead><tbody>${[...res.filter(x => !x.ok), ...res.filter(x => x.ok)].map(row).join('')}</tbody></table></details>
       </div></section>`; },
@@ -893,7 +894,7 @@ const jWa = (q, rot = 'Falar com a Central') => `<a class="j-wa" href="${waLink(
 const JB = window.JOAO_BASE || { temas: [], saudacao: 'Olá! Sou o João.', naoSei: 'Fale com a Central:', sugestoes: [] };
 const JSYN = [[/\b(voces|voce|vcs|vc) (vendem|vende)\b/g, 'tem'], [/\bvcs\b/g, 'voces'], [/\bvc\b/g, 'voce'], [/\b(qnt|qto|qnto)\b/g, 'quanto'], [/\bpq\b/g, 'por que'], [/\b(wpp|whats|zapzap)\b/g, 'whatsapp'], [/\bpra\b/g, 'para'], [/\bpro\b/g, 'para o'], [/\btb\b/g, 'tambem'], [/\b(voces|voce) compram\b/g, 'quero vender'], [/\btem (.{1,40}) para vender\b/g, 'tem $1'], [/\bta\b/g, 'esta'], [/\bq\b/g, 'que']];
 const jprep = (s) => { let t = jn(s).replace(/[^a-z0-9@ ]+/g, ' '); JSYN.forEach(([r, v]) => { t = t.replace(r, v); }); return t.replace(/\s+/g, ' ').trim(); };
-const jstem = (w) => { if (w.length <= 3) return w; w = w.replace(/(oes|aes)$/, 'ao').replace(/(es|s)$/, ''); return w.length > 4 ? w.replace(/[aeo]$/, '') : w; };
+const jstem = (w) => { if (w.length <= 3) return w; w = w.replace(/(oes|aes)$/, 'ao').replace(/(es|s)$/, ''); return w.length > 4 && !/ao$/.test(w) ? w.replace(/[aeo]$/, '') : w; };
 const jtok = (s) => jprep(s).split(' ').filter(Boolean).map(jstem);
 const jlev = (a, b) => { if (Math.abs(a.length - b.length) > 2) return 9; let p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[b.length]; };
 const jeq = (k, w) => k === w || (k.length >= 6 && w.length >= 5 && k[0] === w[0] && jlev(k, w) <= (k.length >= 8 ? 2 : 1));
@@ -902,6 +903,10 @@ const JPSTOP = new Set([...JSTOP, ...['preco','valor','custa','custo','venda','v
 const jcont = (toks) => toks.filter(w => w.length >= 3 && !JSTOP.has(w));
 const JIDX = JB.temas.map(t => ({ t, kws: t.palavras.map(jtok), exs: t.exemplos.map(e => new Set(jcont(jtok(e)))) }));
 const JHAY = L.map(it => ({ it, toks: jtok(`${it.t} ${it.raca} ${it.cat} ${it.cidade} ${it.cat === 'Reprodutores' ? 'touro' : ''} ${it.cat === 'Matrizes' ? 'vaca' : ''}`) }));
+// Produtos que ainda não temos (joao-base.js → produtos): o João avisa, mostra parecidos e oferece a Central procurar
+const JPROD = (JB.produtos || []).map(p => ({ p, kws: p.palavras.map(jtok) }));
+const JPROD_TEMAS = new Set(['comprar', 'preco', 'desconto', 'pedido_minimo', 'racas', 'seca', 'maquinas', 'genetica', 'detalhes', 'documentos', 'boran']);
+const jkw = (kws, qt) => { let s = 0; kws.forEach(k => { if (k.length === 1) { if (qt.some(w => jeq(k[0], w))) s += 1; } else { for (let i = 0; i + k.length <= qt.length; i++) if (k.every((w, j) => w === qt[i + j])) { s += 1 + 0.5 * (k.length - 1); break; } } }); return s; };
 function joaoEntender(q) {
   const qt = jtok(q), qc = jcont(qt), qs = new Set(qc);
   const scored = JIDX.map(({ t, kws, exs }) => {
@@ -917,6 +922,8 @@ function joaoEntender(q) {
   const mx = ps.length ? ps[0][1] : 0;
   const showAds = mx && ((best && best.t.anuncios) || mx >= 2 || !best);
   const ads = showAds ? ps.filter(([, s]) => s >= Math.max(1, mx - 1)).slice(0, 3).map(([it]) => it) : [];
+  const fp = JPROD.map(x => ({ p: x.p, s: jkw(x.kws, qt) })).filter(x => x.s > 0).sort((a, b) => b.s - a.s)[0];
+  if (fp && (!best || best.t.fraco || JPROD_TEMAS.has(best.t.id))) return { tema: 'falta', score: fp.s, temaObj: null, falta: fp.p, ads: (fp.p.parecidos || []).map(id => L.find(x => x.id === id)).filter(Boolean).slice(0, 3) };
   return { tema: best ? best.t.id : null, score: best ? +best.s.toFixed(2) : 0, temaObj: best ? best.t : null, ads };
 }
 function joaoTexto(r) {
@@ -925,11 +932,18 @@ function joaoTexto(r) {
     .replace(/\{COTACOES\}/g, QUOTES.map(([l, v, d]) => `• ${l}: <b>${v}</b> (${d})`).join('<br>'))
     .replace(/\{NOTICIAS\}/g, () => { const it = FEED.noticias && FEED.noticias.itens; return it && it.length ? 'Últimas notícias de preços:<br>' + it.slice(0, 3).map(n => `• ${esc(n.t)} <i>(${esc(n.fonte)})</i>`).join('<br>') + `<br>Veja todas em ${jLink('#s-noticias', 'Notícias')}.` : `As notícias de preços do agro estão em ${jLink('#s-noticias', 'Notícias')}, atualizadas várias vezes ao dia.`; });
 }
-const JFALHAS = 'ng-joao-falhas';
+const JFALHAS = 'ng-joao-falhas', JPROCURAS = 'ng-joao-procuras';
+const jAd = (it) => `<a class="j-ad" href="#s-anuncio-${it.id}" data-jgo="1"><b>${it.t}</b><span>${it.preco ? brl(it.preco) + ' por ' + it.un : 'Sob consulta'} · ${it.cidade}, ${it.uf}</span></a>`;
+const joaoProcuras = () => { try { return JSON.parse(localStorage.getItem(JPROCURAS) || '[]'); } catch (x) { return []; } };
 const joaoFalhas = () => { try { return JSON.parse(localStorage.getItem(JFALHAS) || '[]'); } catch (x) { return []; } };
 function joaoResp(q) {
   const r = joaoEntender(q);
-  const ads = r.ads.length ? (r.temaObj ? '<br><br>' : '') + 'Achei estes anúncios:' + r.ads.map(it => `<a class="j-ad" href="#s-anuncio-${it.id}" data-jgo="1"><b>${it.t}</b><span>${it.preco ? brl(it.preco) + ' por ' + it.un : 'Sob consulta'} · ${it.cidade}, ${it.uf}</span></a>`).join('') : '';
+  const ads = r.ads.length && !r.falta ? (r.temaObj ? '<br><br>' : '') + 'Achei estes anúncios:' + r.ads.map(jAd).join('') : '';
+  if (r.falta) {
+    try { const f = JSON.parse(localStorage.getItem(JPROCURAS) || '[]'); f.unshift({ q, p: r.falta.nome, t: Date.now() }); localStorage.setItem(JPROCURAS, JSON.stringify(f.slice(0, 300))); } catch (x) {}
+    return `No momento não temos <b>${esc(r.falta.nome)}</b> anunciad${r.falta.g === 'a' ? 'a' : 'o'}s no marketplace.` + (r.ads.length ? '<br><br>Veja o que temos de parecido:' + r.ads.map(jAd).join('') : '')
+      + `<br><br>${JB.faltaTexto || ''} ${jWa('Olá! Procuro: ' + q + '. A Central pode me ajudar a encontrar? Quantidade: ___ · Cidade: ___', 'Pedir para a Central procurar')}Ou faça o ${jLink('#s-cadastro', 'pré-cadastro')} marcando esse interesse para ser avisado quando chegar.`;
+  }
   if (r.temaObj || ads) return (r.temaObj ? joaoTexto(r.temaObj) : '') + ads;
   try { const f = joaoFalhas(); f.unshift({ q, t: Date.now() }); localStorage.setItem(JFALHAS, JSON.stringify(f.slice(0, 200))); } catch (x) {}
   return `${JB.naoSei} ${jWa('Olá! Pergunta que o João não soube responder: ' + q, 'Falar com um consultor')}`;

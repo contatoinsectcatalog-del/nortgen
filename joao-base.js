@@ -21,6 +21,30 @@ window.JOAO_BASE = {
   saudacao: 'Opa, tudo bem? Sou o João, assistente da Nortgen 🤠 Posso ajudar com anúncios, preços, frete, pagamento, cadastro, cotações e notícias. O que você procura?',
   naoSei: 'Não possuo essa informação, vou te direcionar para um dos nossos consultores!',
   sugestoes: ['Como comprar?', 'Quanto custa o frete?', 'Tem silagem?', 'Cotação da arroba', 'Quero vender', 'Falar com atendente'],
+  /* PRODUTOS QUE AINDA NÃO TEMOS ANUNCIADOS
+     Quando o cliente pede um destes, o João: diz que no momento não temos, mostra parecidos (ids em "parecidos")
+     e oferece "Pedir para a Central procurar". Quando o produto passar a ter anúncio, APAGUE a linha daqui.
+     nome = como o João fala ("cabras" → "No momento não temos cabras anunciadas"); genero: 'a' (feminino) ou 'o'. */
+  faltaTexto: 'Quer que a Central procure para você? Ela tem contato com criadores e fornecedores da região.',
+  produtos: [
+    { nome: 'cabras e bodes', g: 'o', palavras: ['cabra', 'cabras', 'bode', 'bodes', 'caprino', 'caprinos', 'cabrito', 'cabritos', 'boer', 'anglo nubiano', 'saanen'], parecidos: [] },
+    { nome: 'ovelhas e carneiros', g: 'o', palavras: ['ovelha', 'ovelhas', 'carneiro', 'carneiros', 'ovino', 'ovinos', 'borrego', 'borregos', 'dorper', 'santa ines', 'morada nova'], parecidos: [] },
+    { nome: 'cavalos e muares', g: 'o', palavras: ['cavalo', 'cavalos', 'egua', 'eguas', 'potro', 'potra', 'equino', 'equinos', 'mula', 'burro', 'jumento', 'jegue', 'quarto de milha', 'mangalarga'], parecidos: [] },
+    { nome: 'aves', g: 'a', palavras: ['galinha', 'galinhas', 'frango', 'frangos', 'pintinho', 'pintinhos', 'galinha caipira', 'codorna', 'pato', 'peru', 'ovos'], parecidos: [] },
+    { nome: 'suínos', g: 'o', palavras: ['porco', 'porcos', 'suino', 'suinos', 'leitao', 'leitoes', 'porca', 'cachaco'], parecidos: [] },
+    { nome: 'búfalos', g: 'o', palavras: ['bufalo', 'bufalos', 'bufala', 'bufalas'], parecidos: [] },
+    { nome: 'gado Girolando ou Holandês', g: 'o', palavras: ['girolando', 'holandes', 'holandesa', 'jersey', 'pardo suico'], parecidos: [14, 13, 10] },
+    { nome: 'gado Angus, Brahman, Senepol ou Tabapuã', g: 'o', palavras: ['angus', 'brahman', 'senepol', 'tabapua', 'simental', 'hereford', 'canchim', 'brangus', 'indubrasil', 'caracu'], parecidos: [1, 2, 11] },
+    { nome: 'ração e sal mineral', g: 'a', palavras: ['racao', 'sal mineral', 'mineral', 'suplemento', 'proteinado', 'nucleo', 'farelo', 'torta de algodao', 'ureia', 'concentrado'], parecidos: [20, 22, 23] },
+    { nome: 'vacinas e medicamentos', g: 'a', palavras: ['vacina', 'vacinas', 'vermifugo', 'medicamento', 'remedio', 'antibiotico', 'carrapaticida', 'ivermectina', 'mata bicheira'], parecidos: [] },
+    { nome: 'adubos e fertilizantes', g: 'o', palavras: ['adubo', 'adubos', 'fertilizante', 'fertilizantes', 'calcario', 'esterco', 'npk'], parecidos: [27] },
+    { nome: 'sementes de milho, sorgo e outras culturas', g: 'a', palavras: ['semente de milho', 'semente de sorgo', 'semente de feijao', 'semente de palma', 'muda de palma', 'mudas', 'semente de capim mombaca', 'mombaca', 'brachiaria', 'braquiaria', 'tifton muda'], parecidos: [27, 22] },
+    { nome: 'equipamentos de curral e cocho', g: 'o', palavras: ['bebedouro', 'cocho', 'balanca', 'tronco de contencao', 'brete', 'porteira', 'cerca eletrica', 'eletrificador', 'mourao', 'moura', 'caixa d agua'], parecidos: [26] },
+    { nome: 'outras máquinas e veículos', g: 'a', palavras: ['colheitadeira', 'plantadeira', 'ensiladeira', 'forrageira', 'picadeira', 'triturador', 'pulverizador', 'grade aradora', 'arado', 'carreta agricola', 'caminhonete', 'ordenhadeira', 'resfriador de leite', 'drone', 'irrigacao', 'pivo', 'motobomba', 'gerador', 'placa solar'], parecidos: [28, 29] },
+    { nome: 'terras e fazendas', g: 'a', palavras: ['terra', 'terreno', 'fazenda a venda', 'sitio', 'chacara', 'hectare', 'hectares', 'arrendamento', 'arrendar', 'aluguel de pasto', 'alugar pasto'], parecidos: [] },
+    { nome: 'serviços de veterinário e inseminação', g: 'o', palavras: ['veterinario', 'veterinaria', 'inseminador', 'zootecnista', 'agronomo', 'consultoria', 'assistencia tecnica', 'castracao', 'exame andrologico', 'ultrassom'], parecidos: [29, 30] },
+    { nome: 'leite, queijo e mel', g: 'o', palavras: ['comprar leite', 'litro de leite', 'queijo', 'manteiga', 'requeijao', 'mel', 'carne', 'carne de sol'], parecidos: [] }
+  ],
   temas: [
     { id: 'saudacao',
       palavras: ['oi', 'ola', 'bom dia', 'boa tarde', 'boa noite', 'e ai', 'opa', 'salve', 'eae', 'oii', 'alo', 'tudo bem'],
@@ -57,7 +81,7 @@ window.JOAO_BASE = {
       anuncios: true },
 
     { id: 'preco',
-      palavras: ['preco', 'precos', 'valor', 'quanto custa', 'quanto e', 'quanto ta', 'quanto sai', 'quanto fica', 'custa', 'sob consulta', 'tabela', 'qnt', 'qto', 'caro', 'barato'],
+      palavras: ['preco', 'precos', 'valor', 'quanto custa', 'quanto e', 'quanto ta', 'quanto sai', 'quanto fica', 'custa', 'sob consulta', 'tabela', 'caro', 'barato'],
       exemplos: ['quanto custa', 'qual o preco', 'qual o valor do boi', 'por que esta sob consulta', 'quanto ta a silagem'],
       resposta: 'Na vitrine aparece "Sob consulta"; o <b>preço fica dentro do anúncio</b>. Me diga o produto (ex.: "preço da silagem", "touro Boran") que eu mostro os valores, ou veja a {LINK:#s-vitrine|Vitrine}.',
       anuncios: true },
@@ -116,7 +140,7 @@ window.JOAO_BASE = {
       anuncios: true },
 
     { id: 'documentos',
-      palavras: ['gta', 'documento', 'documentos', 'documentacao', 'sanitario', 'atestado', 'registro', 'vacina', 'vacinado', 'brucelose', 'aftosa', 'nota fiscal', 'nf', 'pedigree'],
+      palavras: ['gta', 'documento', 'documentos', 'documentacao', 'sanitario', 'atestado', 'registro', 'vacinado', 'vacinados', 'brucelose', 'aftosa', 'nota fiscal', 'nf', 'pedigree'],
       exemplos: ['os animais vem com gta', 'tem registro', 'sao vacinados', 'emite nota fiscal', 'tem atestado sanitario'],
       resposta: 'Animais viajam com <b>GTA</b> emitida para o comprador e os <b>atestados sanitários</b> exigidos no estado. O registro genealógico vem informado no anúncio. Recomendamos avaliação veterinária e conferir os documentos antes de fechar. Produtos têm nota fiscal do vendedor.' },
 
@@ -209,7 +233,7 @@ window.JOAO_BASE = {
       anuncios: true },
 
     { id: 'maquinas',
-      palavras: ['trator', 'maquina', 'maquinas', 'implemento', 'implementos', 'ensilagem', 'servico', 'servicos', 'arame', 'cerca', 'veterinario'],
+      palavras: ['trator', 'maquina', 'maquinas', 'implemento', 'implementos', 'ensilagem', 'servico', 'servicos', 'arame', 'cerca'],
       exemplos: ['tem trator', 'voces fazem ensilagem', 'vende arame', 'tem servico de veterinario'],
       resposta: 'Em máquinas, insumos e serviços a vitrine tem trator, arame farpado, ensilagem terceirizada e frete boiadeiro. Serviços são orçados pelo WhatsApp.',
       anuncios: true }

@@ -133,6 +133,18 @@ window.JOAO_TESTES = [
   { p: 'tem manual?', tema: 'manual' },
   { p: 'o que fazem com meus dados', tema: 'lgpd' },
 
+  // Produto que não temos: avisa, mostra parecidos e oferece a Central procurar
+  { p: 'tem cabra?', tema: 'falta' },
+  { p: 'vcs vendem ovelha dorper', tema: 'falta' },
+  { p: 'quero comprar um cavalo', tema: 'falta' },
+  { p: 'tem novilha girolando?', tema: 'falta' },
+  { p: 'quanto custa o sal mineral', tema: 'falta' },
+  { p: 'tem vacina de aftosa', tema: 'falta' },
+  { p: 'preciso de uma ensiladeira', tema: 'falta' },
+  { p: 'bom dia, tem galinha caipira?', tema: 'falta' },
+  { p: 'quero vender minhas cabras', tema: 'vender' },
+  { p: 'quanto custa o frete de 20 bois', tema: 'frete' },
+
   // Fora do assunto: deve mandar para o WhatsApp
   { p: 'qual a previsão do tempo amanhã', tema: 'naosei' },
   { p: 'quem ganhou o jogo ontem', tema: 'naosei' },
