@@ -19,7 +19,7 @@
 window.JOAO_BASE = {
   versao: '2026-12-19 · v2',
   saudacao: 'Opa, tudo bem? Sou o João, assistente da Nortgen 🤠 Posso ajudar com anúncios, preços, frete, pagamento, cadastro, cotações e notícias. O que você procura?',
-  naoSei: 'Essa eu ainda não sei responder direitinho. Para não te passar informação errada, a equipe da Central responde no WhatsApp:',
+  naoSei: 'Não possuo essa informação, vou te direcionar para um dos nossos consultores!',
   sugestoes: ['Como comprar?', 'Quanto custa o frete?', 'Tem silagem?', 'Cotação da arroba', 'Quero vender', 'Falar com atendente'],
   temas: [
     { id: 'saudacao',

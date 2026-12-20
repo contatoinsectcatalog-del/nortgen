@@ -888,7 +888,7 @@ const waText = (r) => `Pré-cadastro Nortgen\nNome: ${r.nome}\nWhatsApp: ${r.wha
 const JOAO_AV = `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#081C35"/><circle cx="32" cy="38" r="13" fill="#F2D3A8"/><path d="M8 30c6-3 14-4 24-4s18 1 24 4c-4 2-12 3-24 3S12 32 8 30z" fill="#B37D23"/><path d="M19 28c1-9 6-15 13-15s12 6 13 15c-8 1-18 1-26 0z" fill="#C9963E"/><rect x="19" y="24" width="26" height="4" fill="#081C35" opacity=".55"/><circle cx="27" cy="38" r="1.8" fill="#081C35"/><circle cx="37" cy="38" r="1.8" fill="#081C35"/><path d="M27 44c3 2.5 7 2.5 10 0" stroke="#081C35" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
 const jn = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const jLink = (h, t) => `<a href="${h}" data-jgo="1">${t}</a>`;
-const jWa = (q) => `<a class="j-wa" href="${waLink(q)}" target="_blank" rel="noopener">${ic('chat', '#fff', 16)} Falar com a Central</a>`;
+const jWa = (q, rot = 'Falar com a Central') => `<a class="j-wa" href="${waLink(q)}" target="_blank" rel="noopener">${ic('chat', '#fff', 16)} ${rot}</a>`;
 // --- Motor de entendimento (a base fica em joao-base.js, os testes em joao-testes.js) ---
 const JB = window.JOAO_BASE || { temas: [], saudacao: 'Olá! Sou o João.', naoSei: 'Fale com a Central:', sugestoes: [] };
 const JSYN = [[/\b(voces|voce|vcs|vc) (vendem|vende)\b/g, 'tem'], [/\bvcs\b/g, 'voces'], [/\bvc\b/g, 'voce'], [/\b(qnt|qto|qnto)\b/g, 'quanto'], [/\bpq\b/g, 'por que'], [/\b(wpp|whats|zapzap)\b/g, 'whatsapp'], [/\bpra\b/g, 'para'], [/\bpro\b/g, 'para o'], [/\btb\b/g, 'tambem'], [/\b(voces|voce) compram\b/g, 'quero vender'], [/\btem (.{1,40}) para vender\b/g, 'tem $1'], [/\bta\b/g, 'esta'], [/\bq\b/g, 'que']];
@@ -932,7 +932,7 @@ function joaoResp(q) {
   const ads = r.ads.length ? (r.temaObj ? '<br><br>' : '') + 'Achei estes anúncios:' + r.ads.map(it => `<a class="j-ad" href="#s-anuncio-${it.id}" data-jgo="1"><b>${it.t}</b><span>${it.preco ? brl(it.preco) + ' por ' + it.un : 'Sob consulta'} · ${it.cidade}, ${it.uf}</span></a>`).join('') : '';
   if (r.temaObj || ads) return (r.temaObj ? joaoTexto(r.temaObj) : '') + ads;
   try { const f = joaoFalhas(); f.unshift({ q, t: Date.now() }); localStorage.setItem(JFALHAS, JSON.stringify(f.slice(0, 200))); } catch (x) {}
-  return `${JB.naoSei} ${jWa('Olá! Pergunta que o João não soube responder: ' + q)}`;
+  return `${JB.naoSei} ${jWa('Olá! Pergunta que o João não soube responder: ' + q, 'Falar com um consultor')}`;
 }
 function joaoTreinoRun() {
   const T = window.JOAO_TESTES || [];
