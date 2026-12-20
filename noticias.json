@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T15:09:53.635Z",
+ "atualizado": "2026-12-20T15:27:02.794Z",
  "itens": [
   {
    "t": "Cuiabá lidera avaliação de gastronomia e preços no Centro-Oeste",
@@ -66,15 +66,6 @@
    "img": "https://s2-g1.glbimg.com/S4yyXjkmrjTEapJoCQtXlmJOvho=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/v/TyitlUSAONmTILNwu39w/emilly-gabryelle-amaral-da-silva-estudante-da-rede-municipal-de-ingazeira-estava-em-confraternizacao-promovida-pela-professora-acordada-com-os-pais-da-turminha-em-uma-chacara-com-piscina-sentada-na-borda-da-p-6-.png",
    "resumo": "O benefício do Cartão Ração Solidária, começa em janeiro de 2027 e beneficiará inicialmente 70 voluntários cadastrados na prefeitura.",
    "prev": 2
-  },
-  {
-   "t": "Soja fecha a semana em alta na bolsa de Chicago",
-   "fonte": "agronoticia.com.br",
-   "link": "https://agronoticia.com.br/noticia/29984/soja-fecha-a-semana-em-alta-na-bolsa-de-chicago.html",
-   "data": "2026-12-19T11:01:26.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Produção agropecuária do Brasil atinge R$ 1,49 trilhão em novembro de 2026",
@@ -353,16 +344,6 @@
    "prev": 2
   },
   {
-   "t": "Preço do boi gordo cai e mercado desacelera na véspera do Natal",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/agronegocio/id-752433/preco_do_boi_gordo_cai_e_mercado_desacelera_na_vespera_do_natal",
-   "data": "2026-12-18T14:10:30.000Z",
-   "tema": "Boi gordo",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/752433.webp",
-   "resumo": "O mercado brasileiro de boi gordo teve movimento fraco e preços com leve queda nos últimos dias de dezembro, aponta o Cepea....",
-   "prev": 2
-  },
-  {
    "t": "Preço futuro do milho na mínima para março de 2027. Expectativa de recuperação?",
    "fonte": "Farmnews",
    "link": "https://farmnews.com.br/mercado/preco-futuro-do-milho-na-minima-para-marco-de-2027-expectativa-de-recuperacao/",
@@ -459,6 +440,15 @@
    "img": "https://s2-globorural.glbimg.com/WIYMsmDzGAEp_ms-C_Vur9K6bG8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2023/S/W/Y7LBWAQYuMtT8lBHlpBg/copia-de-20231108-081505.jpg",
    "resumo": "Boi gordo caiu em diversas regiões; fraco desempenho nas vendas de carne explica o cenário",
    "prev": 2
+  },
+  {
+   "t": "Boi gordo: boi-China perde os R$ 400/@, mas retenção de fêmeas e exportações limitam queda da arroba",
+   "fonte": "CompreRural",
+   "link": "https://www.comprerural.com/boi-gordo-boi-china-perde-os-r-400-mas-retencao-de-femeas-e-exportacoes-limitam-queda-da-arroba/",
+   "data": "2026-12-18T09:07:00.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
   },
   {
    "t": "Mercado projeta para 2027 preços recordes para a arroba do boi gordo",

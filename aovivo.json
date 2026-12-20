@@ -1,13 +1,46 @@
 {
- "atualizado": "2026-12-20T15:09:53.635Z",
+ "atualizado": "2026-12-20T15:27:02.794Z",
  "canais": [
   {
-   "id": "UCPumJ2ayrr-JDsA9JDCUDDQ",
+   "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
    "nome": "Canal Rural",
    "desc": "Notícias, mercado e cotações do agro, 24 horas.",
    "live": null,
    "video": "",
-   "titulo": ""
+   "titulo": "",
+   "erro": "sem status",
+   "recentes": [
+    {
+     "v": "p2LLjfiNA7w",
+     "t": "Endividamento do agro avança e aumenta risco para próximas safras | Estúdio Rural",
+     "d": "2026-12-19T10:00:36+00:00"
+    },
+    {
+     "v": "Qi4r3PUk7Hg",
+     "t": "Congresso aprova orçamento de 2027 com recorde de recursos para emendas parlamentares",
+     "d": "2026-12-18T23:16:55+00:00"
+    },
+    {
+     "v": "cAKzEK33be4",
+     "t": "CMN amplia renegociação rural; exportações de suco de laranja e fraude em fertilizantes",
+     "d": "2026-12-18T23:14:51+00:00"
+    },
+    {
+     "v": "H1X0HyVvmJ8",
+     "t": "Itaipu Rural Show 2027 é lançada com mais de 350 expositores e expectativa de R$ 650 milhões",
+     "d": "2026-12-18T23:10:28+00:00"
+    },
+    {
+     "v": "LEnMLw0pB5Y",
+     "t": "Produção de ovos bate recorde no Brasil, enquanto carne de frango ganha competitividade",
+     "d": "2026-12-18T23:07:24+00:00"
+    },
+    {
+     "v": "Zw1_7dHjw_A",
+     "t": "Focos de incêndio na Amazônia aumentam 82% em relação ao mesmo período do ano passado",
+     "d": "2026-12-18T23:06:15+00:00"
+    }
+   ]
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -15,7 +48,40 @@
    "desc": "Programação do agro da Band, com mercado e pecuária.",
    "live": null,
    "video": "",
-   "titulo": ""
+   "titulo": "",
+   "erro": "sem status",
+   "recentes": [
+    {
+     "v": "7J5hN5xKMEo",
+     "t": "2° LEILÃO VIRTUAL MATRIZES DO FUTURO FAZENDA CONQUISTA | 20/12/2026 – 10H",
+     "d": "2026-12-07T14:06:12+00:00"
+    },
+    {
+     "v": "hvO0PLutOvQ",
+     "t": "LEILÃO VIRTUAL FAZENDA DC ESTRELA D'OESTE | 19/12/2026 – 10H",
+     "d": "2026-12-19T19:12:40+00:00"
+    },
+    {
+     "v": "5hKr0YIafqw",
+     "t": "Oportunidades de negócios e investimentos: relação comercial entre Brasil e Europa",
+     "d": "2026-12-18T23:48:59+00:00"
+    },
+    {
+     "v": "X5boUhOTpd4",
+     "t": "Íntegra Dia Dia Rural - 18/12/2026",
+     "d": "2026-12-18T23:38:08+00:00"
+    },
+    {
+     "v": "egJyhptOgZ0",
+     "t": "Íntegra Jornal Terraviva 1ª edição - 18/12/2026",
+     "d": "2026-12-18T23:37:14+00:00"
+    },
+    {
+     "v": "4suNf3c6-hQ",
+     "t": "Biodiversidade: resíduos alteram hábitos de animais marinhos",
+     "d": "2026-12-18T22:18:51+00:00"
+    }
+   ]
   },
   {
    "id": "UCTQ3gFTy-6jTITsWXsYuMnA",
@@ -23,7 +89,81 @@
    "desc": "Leilões de gado de corte e elite transmitidos ao vivo.",
    "live": null,
    "video": "",
-   "titulo": ""
+   "titulo": "",
+   "erro": "sem status",
+   "recentes": [
+    {
+     "v": "U3-slzQv0LI",
+     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-20T06:50:40+00:00"
+    },
+    {
+     "v": "lx56FgWXmKw",
+     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
+     "d": "2026-12-19T01:39:00+00:00"
+    },
+    {
+     "v": "_dSIGosh--E",
+     "t": "17/12/2026 - BOI BÃO LEILÕES AO VIVO em PENÁPOLIS/SP | LEILÃO DE GADO",
+     "d": "2026-12-18T02:59:13+00:00"
+    },
+    {
+     "v": "4cxHRK_UOuM",
+     "t": "16/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | LEILÃO DE GADO",
+     "d": "2026-12-17T04:01:42+00:00"
+    },
+    {
+     "v": "r87w2-TMWjs",
+     "t": "16/12/2026 - LEILÃO DE URÂNIA AO VIVO em URÂNIA/SP | LEILÃO DE GADO",
+     "d": "2026-12-17T03:42:01+00:00"
+    },
+    {
+     "v": "FovX4OeqJKE",
+     "t": "15/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
+     "d": "2026-12-16T01:59:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "UCumKvcgpO2MCQ45pi-fXf_g",
+   "nome": "Canal do Boi",
+   "desc": "Pecuária, mercado do boi, clima e leilões.",
+   "live": null,
+   "video": "",
+   "titulo": "",
+   "erro": "sem status",
+   "recentes": [
+    {
+     "v": "4deuwBvjsng",
+     "t": "Chuva avança pelo Sudeste e pode provocar maiores acumulados neste domingo | 20/12/2026",
+     "d": "2026-12-20T04:00:23+00:00"
+    },
+    {
+     "v": "5VmpWbQA7BE",
+     "t": "#34 Podcast Agro em Voz | Comunicação do Agro com a sociedade com Ricardo Nicodemos",
+     "d": "2026-12-19T11:00:09+00:00"
+    },
+    {
+     "v": "YOA3oWTylPc",
+     "t": "Agricultura BR 3ª Edição | 18/12/2026",
+     "d": "2026-12-19T07:37:33+00:00"
+    },
+    {
+     "v": "GaheQ1ccBMY",
+     "t": "Plantio de milho 2026/27 abaixo da previsão; Importação de fertilizantes recua- AGRBR2 | 18/12/2026",
+     "d": "2026-12-19T04:39:11+00:00"
+    },
+    {
+     "v": "Q26WFTvBxqg",
+     "t": "Sábado terá risco de temporais no Sul e chuva volumosa em áreas do Sudeste | 19/12/2026",
+     "d": "2026-12-19T04:00:16+00:00"
+    },
+    {
+     "v": "aLCA6j40p2U",
+     "t": "Canal do Boi news | 18/12/2026",
+     "d": "2026-12-19T03:20:28+00:00"
+    }
+   ]
   }
  ]
 }
