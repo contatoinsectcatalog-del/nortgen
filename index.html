@@ -236,6 +236,8 @@ nav.tabs a span{position:relative}
 .j-tip{position:absolute;right:70px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#fff;color:#081C35;font:700 13px Inter;padding:8px 12px;border-radius:12px;box-shadow:0 6px 18px rgba(8,28,53,.18)}
 .j-panel{position:fixed;right:22px;bottom:166px;width:370px;max-height:min(560px,calc(100vh - 190px));background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(8,28,53,.35);z-index:42;display:flex;flex-direction:column;overflow:hidden;font-family:Inter}
 .j-panel header{background:#081C35;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 12px 12px 16px;border-bottom:4px solid #B37D23}
+.j-panel header{cursor:grab;user-select:none;touch-action:none}.j-panel.j-arrastando{box-shadow:0 30px 80px rgba(8,28,53,.45)}.j-panel.j-arrastando header{cursor:grabbing}
+@media(max-width:600px){.j-panel header{cursor:default}}
 .j-panel header b{font:800 17px Montserrat;display:block}.j-panel header small{color:#C4CEDB;font-size:12px}
 .j-panel header button{margin-left:auto;background:none;border:0;color:#fff;font-size:28px;width:44px;height:44px;cursor:pointer}
 .j-av{flex:none;width:36px;height:36px;display:block}.j-av svg{width:100%;height:100%}
@@ -959,11 +961,12 @@ const J = { open: false, msgs: [] };
 function joaoMsg(who, html) { J.msgs.push([who, html]); const b = $('#j-body'); if (!b) return; b.insertAdjacentHTML('beforeend', `<div class="j-m ${who}">${who === 'bot' ? `<span class="j-av">${JOAO_AV}</span>` : ''}<div>${html}</div></div>`); b.scrollTop = b.scrollHeight; }
 function joaoRender() {
   const el = $('#joao'); if (!el) return;
-  el.innerHTML = `${J.open ? `<section class="j-panel" role="dialog" aria-label="João, assistente da Nortgen"><header><span class="j-av">${JOAO_AV}</span><div><b>João</b><small>Assistente da Nortgen · responde na hora</small></div><button data-jact="close" aria-label="Fechar conversa">×</button></header>
+  el.innerHTML = `${J.open ? `<section class="j-panel" role="dialog" aria-label="João, assistente da Nortgen"><header data-jdrag="1" title="Arraste para mover · dois cliques para voltar ao canto"><span class="j-av">${JOAO_AV}</span><div><b>João</b><small>Assistente da Nortgen · responde na hora</small></div><button data-jact="close" aria-label="Fechar conversa">×</button></header>
     <div id="j-body" aria-live="polite"></div><div class="j-sug">${JSUG.map(s => `<button data-jsug="${esc(s)}">${s}</button>`).join('')}</div>
     <form id="fjoao"><input id="j-in" placeholder="Escreva sua dúvida…" autocomplete="off" aria-label="Sua dúvida"><button aria-label="Enviar">${ic('back', '#081C35', 18).replace('<svg', '<svg style="transform:rotate(180deg)"')}</button></form>
     <p class="j-foot">Assistente automático. Para negociar, fale com a Central no WhatsApp.</p></section>` : ''}
     <button class="j-fab" data-jact="toggle" aria-label="${J.open ? 'Fechar o João' : 'Tirar dúvidas com o João'}" aria-expanded="${J.open}">${JOAO_AV}${J.open ? '' : '<span class="j-tip">Dúvidas? Fale com o João</span>'}</button>`;
+  if (J.open) joaoPos();
   if (J.open) { const m = J.msgs; J.msgs = []; if (!m.length) joaoMsg('bot', JB.saudacao); else m.forEach(([w, h]) => joaoMsg(w, h)); $('#j-in').focus(); }
 }
 function joaoAsk(q) { q = q.trim(); if (!q) return; joaoMsg('me', esc(q)); setTimeout(() => joaoMsg('bot', joaoResp(q)), 350); }
@@ -975,6 +978,29 @@ document.addEventListener('click', (e) => {
 });
 document.addEventListener('submit', (e) => { if (e.target.id === 'ftreino') { e.preventDefault(); S.jtry = $('#t-q').value.trim(); rerender(); return; } if (e.target.id !== 'fjoao') return; e.preventDefault(); const i = $('#j-in'); joaoAsk(i.value); i.value = ''; });
 
+// João: janela arrastável pelo cabeçalho (só no computador; no celular ocupa a tela toda)
+const JPOS = 'ng-joao-pos';
+const jMovel = () => !matchMedia('(max-width:600px)').matches;
+function joaoPos(x, y) {
+  const p = $('.j-panel'); if (!p) return;
+  if (x === undefined) { try { [x, y] = JSON.parse(localStorage.getItem(JPOS) || 'null') || []; } catch (e) {} }
+  if (!jMovel() || x == null) { p.style.left = p.style.top = p.style.right = p.style.bottom = ''; return; }
+  const w = p.offsetWidth, h = p.offsetHeight;
+  x = Math.min(Math.max(8, x), innerWidth - w - 8); y = Math.min(Math.max(8, y), innerHeight - h - 8);
+  Object.assign(p.style, { left: x + 'px', top: y + 'px', right: 'auto', bottom: 'auto' });
+  return [x, y];
+}
+document.addEventListener('pointerdown', (e) => {
+  const hd = e.target.closest('[data-jdrag]'); if (!hd || e.target.closest('button') || !jMovel()) return;
+  const p = hd.closest('.j-panel'), r = p.getBoundingClientRect(), dx = e.clientX - r.left, dy = e.clientY - r.top;
+  let last = null; p.classList.add('j-arrastando'); e.preventDefault();
+  const mv = (ev) => { last = joaoPos(ev.clientX - dx, ev.clientY - dy); };
+  const up = () => { p.classList.remove('j-arrastando'); removeEventListener('pointermove', mv); removeEventListener('pointerup', up);
+    if (last) try { localStorage.setItem(JPOS, JSON.stringify(last)); } catch (x) {} };
+  addEventListener('pointermove', mv); addEventListener('pointerup', up);
+});
+document.addEventListener('dblclick', (e) => { if (!e.target.closest('[data-jdrag]') || e.target.closest('button')) return; try { localStorage.removeItem(JPOS); } catch (x) {} joaoPos(); });
+addEventListener('resize', () => { if ($('.j-panel')) joaoPos(); });
 // ===== Login de entrada (protótipo: trava só a tela; não protege dados no servidor) =====
 const GATE_HASH = '3a6263725caa0476889bd88d4dbec1f7273c854f1abeef933cabcfd71434f730';
 const sha256 = async (t) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map(b => b.toString(16).padStart(2, '0')).join('');
