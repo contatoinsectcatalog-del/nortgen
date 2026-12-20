@@ -1,33 +1,15 @@
 {
- "atualizado": "2026-12-20T15:27:02.794Z",
+ "atualizado": "2026-12-20T20:00:05.828Z",
  "itens": [
   {
-   "t": "Cuiabá lidera avaliação de gastronomia e preços no Centro-Oeste",
-   "fonte": "Seu portal de notícias de Mato Grosso",
-   "link": "https://kb2noticias.com.br/noticia/53517/cuiaba-lidera-avaliacao-de-gastronomia-e-precos-no-centro-oeste",
-   "data": "2026-12-20T11:43:45.000Z",
-   "tema": "Mercado",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Reta final do ano! Como estão os preços da soja no Brasil e o que esperar do mercado?",
-   "fonte": "Seu portal de notícias de Mato Grosso",
-   "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/reta-final-do-ano-como-estao-os-precos-da-soja-no-brasil-e-o-que-esperar-do-mercado/",
-   "data": "2026-12-20T11:33:07.000Z",
-   "tema": "Grãos",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/09/Gemini_Generated_Image_pd4638pd4638pd46.jpg",
-   "resumo": "Cotações recuaram nas principais praças brasileiras, enquanto negócios perderam ritmo com a proximidade das festas de fim de ano",
+   "t": "Resíduo tóxico da mandioca vira adubo e gera ganhos de R$ 7,9 milhões",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/residuo-toxico-da-mandioca-vira-adubo-e-gera-ganhos-de-r-79-milhoes/",
+   "data": "2026-12-20T16:03:00.000Z",
+   "tema": "Insumos",
+   "resumo": "Técnica desenvolvida pela Epagri permite aproveitar a manipueira na fertirrigação e contribui para a retomada das atividades de engenhos catarinenses",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/12/mandioca-manipueira-polvilho-azedo.webp",
    "prev": 2
-  },
-  {
-   "t": "Promotoria de Vera firma 64 acordos que somam R$ 2,6 milhões",
-   "fonte": "Seu portal de notícias de Mato Grosso",
-   "link": "https://kb2noticias.com.br/noticia/53521/promotoria-de-vera-firma-64-acordos-que-somam-r-2-6-milhoes",
-   "data": "2026-12-20T11:25:20.000Z",
-   "tema": "Mercado",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Preço da soja cai no Brasil na semana que fecha o ano",
@@ -68,6 +50,16 @@
    "prev": 2
   },
   {
+   "t": "Boi gordo fecha a semana com indicador Cepea em R$ 393,55 e queda de 1,14% em dezembro",
+   "fonte": "WebTV Paracatu",
+   "link": "https://www.webtvparacatu.com.br/noticias/boi-gordo-fecha-a-semana-com-indicador-cepea-em-r-393-55-e-queda-de-1-14-em-dezembro",
+   "data": "2026-12-19T12:36:44.000Z",
+   "tema": "Boi gordo",
+   "img": "https://www.webtvparacatu.com.br/uploads/2026/12/boi-gordo-fecha-a-semana-com-indicador-cepea-em-r-393-55-e-q-8582e76108.webp",
+   "resumo": "Boi gordo encerra a semana com poucos negócios: indicador Cepea fecha em R$ 393,55 a arroba e acumula queda de 1,14% em dezembro, diz a Safras & Mercado.",
+   "prev": 2
+  },
+  {
    "t": "Produção agropecuária do Brasil atinge R$ 1,49 trilhão em novembro de 2026",
    "fonte": "bra1.com.br",
    "link": "https://www.bra1.com.br/agronegocio/id-753437/producao_agropecuaria_do_brasil_atinge_r_1_49_trilhao_em_novembro_de_2026",
@@ -95,6 +87,16 @@
    "tema": "Grãos",
    "img": "",
    "resumo": "A cuva futura da soja para 2027 abaixo do índice de preço sazonais dos últimos 5 anos reforça sinal de cautela. Na leitura do fechamento de dezembro (17), a curva futura da soja está abaixo do padrão sazonal médio dos últimos cinco anos. O índice de sazonalidade de preço do Farmnews apresentado…",
+   "prev": 2
+  },
+  {
+   "t": "Cotação do agro: boi gordo a R$ 374,50/@ no Sudoeste de MT; soja a R$ 137,35",
+   "fonte": "Canal Diário",
+   "link": "https://canaldiario.com.br/noticia/cotacao-do-agro-19-de-dezembro-boi-soja-milho-dolar",
+   "data": "2026-12-19T09:58:14.000Z",
+   "tema": "Boi gordo",
+   "img": "https://canaldiario.com.br/media/dcb70251-db60-4fb5-8189-f564ee728830.webp",
+   "resumo": "Fechamento de sexta (18) traz indicador do boi em R$ 372,20/@, milho entre R$ 45 e R$ 49 em MT e dólar a R$ 5,6592, em queda na semana",
    "prev": 2
   },
   {
@@ -148,6 +150,16 @@
    "prev": 2
   },
   {
+   "t": "Preço do trigo cai na Bolsa de Chicago nesta sexta-feira",
+   "fonte": "boca.com.br",
+   "link": "https://boca.com.br/agronegocio/preco-do-trigo-cai-na-bolsa-de-chicago-nesta-sexta-feira",
+   "data": "2026-12-19T07:43:58.000Z",
+   "tema": "Grãos",
+   "img": "https://images.boca.com.br/upload/imagens-resizes/f4d0921fed6e3c46215789e8cf703665_858x483.jpg",
+   "resumo": "Soja e milho apresentam altas em meio a movimentações de mercado.",
+   "prev": 2
+  },
+  {
    "t": "Preços das ervilhas sobem na Polônia: EUR 0.38/kg FCA",
    "fonte": "CMB News",
    "link": "https://commodity-board.com/precos-das-ervilhas-sobem-na-polonia-com-importacoes-da-ue-fortes",
@@ -182,6 +194,24 @@
    "fonte": "Canal Rural",
    "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-escalas-de-abate-ficam-entre-cinco-e-nove-dias-uteis-e-mercado-tem-negociacoes-mais-lentas/",
    "data": "2026-12-18T22:48:51.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Agrifatto prevê retorno do boi gordo aos R$ 400/@ em janeiro/27",
+   "fonte": "Portal DBO",
+   "link": "https://portaldbo.com.br/agrifatto-preve-retorno-do-boi-gordo-aos-r-400-em-janeiro-27/",
+   "data": "2026-12-18T21:55:56.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Cotações do boi gordo – 18/12/26",
+   "fonte": "Portal DBO",
+   "link": "https://portaldbo.com.br/cotacoes-do-boi-gordo-18-12-26/",
+   "data": "2026-12-18T21:55:56.000Z",
    "tema": "Boi gordo",
    "img": "",
    "resumo": ""
@@ -277,15 +307,6 @@
    "prev": 2
   },
   {
-   "t": "Boi gordo registra maior preço médio da história e acumula alta de 7,5% em outubro, aponta Cepea",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/radar/boi-gordo-registra-maior-preco-medio-da-historia-e-acumula-alta-de-75-em-outubro-aponta-cepea/",
-   "data": "2026-12-18T17:51:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Por que travar o preço da safra não garante lucro?",
    "fonte": "Agrolink",
    "link": "https://www.agrolink.com.br/noticias/por-que-travar-o-preco-da-safra-nao-garante-lucro-_522601.html",
@@ -354,6 +375,15 @@
    "prev": 2
   },
   {
+   "t": "Bezerro sobe e relação de troca com boi gordo piora",
+   "fonte": "SBA1",
+   "link": "https://sba1.com/noticias/noticia/86949/Bezerro-sobe-e-relacao-de-troca-com-boi-gordo-piora",
+   "data": "2026-12-18T13:38:00.000Z",
+   "tema": "Reposição",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Arroba do boi gordo fecha semana em queda na Capital - - Folha de Campo Grande -",
    "fonte": "Folha de Campo Grande -",
    "link": "https://folhacg.com.br/mercado-pecuario/arroba-do-boi-gordo-fecha-semana-em-queda-na-capital/",
@@ -382,6 +412,15 @@
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2419b3c5518.jpg",
    "resumo": "Brasil abateu 9,82 milhões de bovinos entre julho e setembro de 2026. Queda de 17,8% no abate de fêmeas reforça os sinais de retenção de matrizes, segundo o Cepea.",
    "prev": 2
+  },
+  {
+   "t": "Preço do frango recua com demanda enfraquecida",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/aves-e-suinos/preco-do-frango-recua-com-demanda-enfraquecida/",
+   "data": "2026-12-18T12:24:51.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": ""
   },
   {
    "t": "Mercado do boi gordo desacelera às vésperas do Natal e arroba recua, aponta Cepea",
@@ -428,6 +467,15 @@
    "link": "https://cenariomt.com.br/agro/preco-do-leite-recua-em-outubro-e-custos-de-producao-sobem-em-novembro/",
    "data": "2026-12-18T10:26:17.000Z",
    "tema": "Leite",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Custo em alta deixa o milho 2ª safra mais caro e torna o sorgo competitivo",
+   "fonte": "CenárioMT",
+   "link": "https://cenariomt.com.br/agro/custo-em-alta-deixa-o-milho-2a-safra-mais-caro-e-torna-o-sorgo-competitivo/",
+   "data": "2026-12-18T10:20:25.000Z",
+   "tema": "Grãos",
    "img": "",
    "resumo": ""
   },
@@ -505,54 +553,6 @@
    "tema": "Grãos",
    "img": "https://opresenterural.com.br/wp-content/uploads/2026/08/Sementes-de-soja-Imagem-CNA.jpg",
    "resumo": "Em Sorriso (MT), saca foi cotada a R$ 140 em novembro, com valorização de 1,5% no mês, mesmo diante da queda das cotações internacionais em Chicago.",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo: confira os preços da arroba e do mercado atacadista",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-confira-os-precos-da-arroba-e-do-mercado-atacadista/",
-   "data": "2026-12-17T22:43:47.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Milho cai 6,8% em Chicago e saca fica em R$ 47,40 em Sorriso com apoio do dólar",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://www.portaldoagronegocio.com.br/agricultura/milho-e-sorgo/noticias/milho-cai-6-8-em-chicago-e-saca-fica-em-r-47-40-em-sorriso-com-apoio-do-dolar",
-   "data": "2026-12-17T21:00:00.000Z",
-   "tema": "Grãos",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b21f4222fb22.jpg",
-   "resumo": "Oferta elevada nos Estados Unidos pressionou os futuros em novembro. No Brasil, estoques limitaram a alta dos preços, e chuvas irregulares no Centro-Norte estão no radar para a safrinha de 2027.",
-   "prev": 2
-  },
-  {
-   "t": "CUSTOS/CEPEA: Custo em alta deixa o milho 2ª safra mais caro e torna o sorgo competitivo - CEPEA-Esalq/USP",
-   "fonte": "CEPEA-Esalq/USP",
-   "link": "https://www.cepea.org.br/br/releases/custos-cepea-custo-em-alta-deixa-o-milho-2a-safra-mais-caro-e-torna-o-sorgo-competitivo.aspx",
-   "data": "2026-12-17T19:17:36.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Custo do milho 2ª safra sobe mais de 4% em três regiões",
-   "fonte": "Agrolink",
-   "link": "https://www.agrolink.com.br/noticias/custo-do-milho-2--safra-sobe-mais-de-4--em-tres-regioes_522544.html",
-   "data": "2026-12-17T19:03:00.000Z",
-   "tema": "Grãos",
-   "img": "https://www.agrolink.com.br/upload/imagens-resizes/dee6634cf3344795984d70bc68e91d29_1200x630.jpg",
-   "resumo": "O aumento dos custos de produção em novembro de 2026 reduziu as margens do milho segunda safra e ampliou a competitividade do sorgo em regiões produtoras do Brasil. Segundo dados divulgados pelo Cepea, da Esalq/USP, por meio do projeto Campo Futuro, da CNA, o encarecimento de sementes e…",
-   "prev": 2
-  },
-  {
-   "t": "Preços do boi gordo ficam estáveis após queda, mas negociações estão mais lentas",
-   "fonte": "Acrissul",
-   "link": "https://www.acrissul.com.br/2026/12/17/precos-do-boi-gordo-ficam-estaveis-apos-queda-mas-negociacoes-estao-mais-lentas.html",
-   "data": "2026-12-17T18:21:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://cdn1.acrissul.com.br/Folder/2026/12/7375bc30-778c-45be-86e7-0f50af77c939/conversions/boi-no-pasto-large.webp",
-   "resumo": "Fraco escoamento de carne e as escalas de abate fechadas até o final do ano pesaram nas cotações. A oferta de animais terminados segue restrita diante da retenção de fêmeas",
    "prev": 2
   }
  ],
