@@ -1,9 +1,47 @@
 {
- "atualizado": "2026-12-20T04:29:35.862Z",
+ "atualizado": "2026-12-20T15:09:53.635Z",
  "itens": [
   {
+   "t": "Cuiabá lidera avaliação de gastronomia e preços no Centro-Oeste",
+   "fonte": "Seu portal de notícias de Mato Grosso",
+   "link": "https://kb2noticias.com.br/noticia/53517/cuiaba-lidera-avaliacao-de-gastronomia-e-precos-no-centro-oeste",
+   "data": "2026-12-20T11:43:45.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Reta final do ano! Como estão os preços da soja no Brasil e o que esperar do mercado?",
+   "fonte": "Seu portal de notícias de Mato Grosso",
+   "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/reta-final-do-ano-como-estao-os-precos-da-soja-no-brasil-e-o-que-esperar-do-mercado/",
+   "data": "2026-12-20T11:33:07.000Z",
+   "tema": "Grãos",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/09/Gemini_Generated_Image_pd4638pd4638pd46.jpg",
+   "resumo": "Cotações recuaram nas principais praças brasileiras, enquanto negócios perderam ritmo com a proximidade das festas de fim de ano",
+   "prev": 2
+  },
+  {
+   "t": "Promotoria de Vera firma 64 acordos que somam R$ 2,6 milhões",
+   "fonte": "Seu portal de notícias de Mato Grosso",
+   "link": "https://kb2noticias.com.br/noticia/53521/promotoria-de-vera-firma-64-acordos-que-somam-r-2-6-milhoes",
+   "data": "2026-12-20T11:25:20.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Preço da soja cai no Brasil na semana que fecha o ano",
+   "fonte": "TV Sim Brasil",
+   "link": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/20/preco-soja-cai-brasil-semana-fecha-ano",
+   "data": "2026-12-20T05:42:14.000Z",
+   "tema": "Grãos",
+   "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F6839982c-58d2-4a2b-89b5-efa278df7f47.webp&w=1200&q=75",
+   "resumo": "A saca de soja caiu nas principais praças do Brasil na semana até sexta-feira (18 de dezembro), pressionada pela baixa liquidez do fim de ano e pelo avanço das",
+   "prev": 2
+  },
+  {
    "t": "Milho em Campinas a R$ 65,73 e produtor de olho na venda",
-   "fonte": "www.agronews.tv.br",
+   "fonte": "Agronews",
    "link": "https://www.agronews.tv.br/milho-campinas-r-6573-produtor-olho",
    "data": "2026-12-19T23:09:00.000Z",
    "tema": "Grãos",
@@ -12,22 +50,12 @@
   },
   {
    "t": "Soja recua em Paranaguá a R$ 157,13 e muda a venda",
-   "fonte": "www.agronews.tv.br",
+   "fonte": "Agronews",
    "link": "https://www.agronews.tv.br/soja-recua-paranagua-r-15713-muda",
    "data": "2026-12-19T23:08:00.000Z",
    "tema": "Grãos",
    "img": "",
    "resumo": ""
-  },
-  {
-   "t": "Reta final do ano! Como estão os preços da soja no Brasil e o que esperar do mercado?",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/reta-final-do-ano-como-estao-os-precos-da-soja-no-brasil-e-o-que-esperar-do-mercado/",
-   "data": "2026-12-19T22:01:00.000Z",
-   "tema": "Grãos",
-   "resumo": "Cotações recuaram nas principais praças brasileiras, enquanto negócios perderam ritmo com a proximidade das festas de fim de ano",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/09/Gemini_Generated_Image_pd4638pd4638pd46.jpg",
-   "prev": 2
   },
   {
    "t": "Protetores de animais de Caruaru vão receber auxílio mensal de R$ 300 para compra de ração",
@@ -40,6 +68,15 @@
    "prev": 2
   },
   {
+   "t": "Soja fecha a semana em alta na bolsa de Chicago",
+   "fonte": "agronoticia.com.br",
+   "link": "https://agronoticia.com.br/noticia/29984/soja-fecha-a-semana-em-alta-na-bolsa-de-chicago.html",
+   "data": "2026-12-19T11:01:26.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Produção agropecuária do Brasil atinge R$ 1,49 trilhão em novembro de 2026",
    "fonte": "bra1.com.br",
    "link": "https://www.bra1.com.br/agronegocio/id-753437/producao_agropecuaria_do_brasil_atinge_r_1_49_trilhao_em_novembro_de_2026",
@@ -50,6 +87,16 @@
    "prev": 2
   },
   {
+   "t": "Preço da arroba do bezerro interrompe sequência de 4 meses de alta consecutiva",
+   "fonte": "Farmnews",
+   "link": "https://farmnews.com.br/mercado/preco-da-arroba-do-bezerro-interrompe-sequencia-de-4-meses-de-alta-consecutiva/",
+   "data": "2026-12-19T10:08:34.000Z",
+   "tema": "Reposição",
+   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/boi-22072026-2.jpg",
+   "resumo": "O preço da arroba do bezerro interrompeu sequência de alta na parcial de dezembro de 2026, influenciado pelo aumento do peso de venda dos animais. O preço da arroba do bezerro (Cepea, Mato Grosso do Sul) caiu na parcial de dezembro (primeira Figura), devido ao aumento do peso médio de venda que,…",
+   "prev": 2
+  },
+  {
    "t": "Curva futura da soja para 2027: preço abaixo da sazonalidade de 5 anos",
    "fonte": "Farmnews",
    "link": "https://www.farmnews.com.br/mercado/curva-futura-da-soja-para-2027-preco-abaixo-da-sazonalidade-de-5-anos/",
@@ -57,16 +104,6 @@
    "tema": "Grãos",
    "img": "",
    "resumo": "A cuva futura da soja para 2027 abaixo do índice de preço sazonais dos últimos 5 anos reforça sinal de cautela. Na leitura do fechamento de dezembro (17), a curva futura da soja está abaixo do padrão sazonal médio dos últimos cinco anos. O índice de sazonalidade de preço do Farmnews apresentado…",
-   "prev": 2
-  },
-  {
-   "t": "Preço da arroba do bezerro interrompe sequência de 4 meses de alta consecutiva",
-   "fonte": "Farmnews",
-   "link": "https://farmnews.com.br/mercado/preco-da-arroba-do-bezerro-interrompe-sequencia-de-4-meses-de-alta-consecutiva/",
-   "data": "2026-12-19T10:03:15.000Z",
-   "tema": "Reposição",
-   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/boi-22072026-2.jpg",
-   "resumo": "O preço da arroba do bezerro interrompeu sequência de alta na parcial de dezembro de 2026, influenciado pelo aumento do peso de venda dos animais. O preço da arroba do bezerro (Cepea, Mato Grosso do Sul) caiu na parcial de dezembro (primeira Figura), devido ao aumento do peso médio de venda que,…",
    "prev": 2
   },
   {
@@ -120,6 +157,16 @@
    "prev": 2
   },
   {
+   "t": "Preços das ervilhas sobem na Polônia: EUR 0.38/kg FCA",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-das-ervilhas-sobem-na-polonia-com-importacoes-da-ue-fortes",
+   "data": "2026-12-19T02:00:00.000Z",
+   "tema": "Mercado",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/98a381ca-0056-45ad-193a-a22a3a0e3100/og",
+   "resumo": "Os preços das ervilhas polonesas sobem para EUR 0.38/kg FCA com demanda estável e fortes importações da UE, enquanto a oferta ucraniana barata limita os ganhos; perspectiva de curto prazo limitada a uma faixa.",
+   "prev": 2
+  },
+  {
    "t": "Preço da soja sobe a R$ 165,59 em Paranaguá e trigo avança no Paraná",
    "fonte": "Brasil 61",
    "link": "https://brasil61.com/n/preco-da-soja-sobe-a-r-165-59-em-paranagua-e-trigo-avanca-no-parana-pagr266725",
@@ -150,21 +197,12 @@
   },
   {
    "t": "Preço do milho cai para R$ 62,22 por saca no Brasil, com demanda fraca e produtores restringindo oferta",
-   "fonte": "RADAR DIGITAL BRASÍLIA",
-   "link": "https://radardigitalbrasilia.com.br/agronegocio/preco-do-milho-cai-para-r-6222-por-saca-no-brasil-com-demanda-fraca-e-produtores-restringindo-oferta/",
-   "data": "2026-12-18T22:38:02.000Z",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://www.portaldoagronegocio.com.br/agricultura/milho-e-sorgo/noticias/preco-do-milho-cai-para-r-62-22-por-saca-no-brasil-com-demanda-fraca-e-produtores-restringindo-oferta",
+   "data": "2026-12-18T21:30:00.000Z",
    "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Importações de fertilizantes recuam 12,9% no Brasil",
-   "fonte": "O Presente Rural",
-   "link": "https://opresenterural.com.br/importacoes-de-fertilizantes-recuam-129-no-brasil/",
-   "data": "2026-12-18T22:26:28.000Z",
-   "tema": "Insumos",
-   "img": "https://opresenterural.com.br/wp-content/uploads/2025/07/6fertilizantes-foto-Portos-do-Parana.jpg",
-   "resumo": "País recebeu 37,1 milhões de toneladas no acumulado do ano, enquanto relação de troca desfavorável com o milho adia compras. MAP exige 69 sacas por hectare e ureia, 37 sacas para aquisição de uma t…",
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b25784043cd6.jpg",
+   "resumo": "Comercialização do cereal segue lenta na reta final de 2026, enquanto exportações recuam 12% na média diária de dezembro e preços internacionais sofrem pressão do clima favorável na América do Sul",
    "prev": 2
   },
   {
@@ -195,6 +233,16 @@
    "tema": "Grãos",
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b257736e5a9c.jpg",
    "resumo": "Mercado brasileiro de soja encerra a semana com preços pressionados e baixo volume de negócios, enquanto recuperação em Chicago limita perdas e produtores concentram atenções na safra 2026/27",
+   "prev": 2
+  },
+  {
+   "t": "Custos de produção e demanda influenciam o preço das flores no Brasil",
+   "fonte": "Globo",
+   "link": "https://redeglobo.globo.com/sp/eptv/noticia/custos-de-producao-e-demanda-influenciam-o-preco-das-flores-no-brasil.ghtml",
+   "data": "2026-12-18T19:20:31.000Z",
+   "tema": "Mercado",
+   "img": "https://s2-redeglobo.glbimg.com/o-3u9Ew81k4LOPWCS8cW9-M9bAI=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b58693ed41d04a39826739159bf600a0/internal_photos/bs/2026/Q/6/LForcSSpihldKhHnEEkQ/clipboard-20261218-161821.png",
+   "resumo": "Planejamento antecipado, condições climáticas e logística estão entre os fatores que impactam o setor de floricultura, especialmente em datas comemorativas",
    "prev": 2
   },
   {
@@ -236,6 +284,15 @@
    "img": "https://www.webtvparacatu.com.br/uploads/2026/12/preco-da-soja-no-mercado-interno-cai-em-24-das-38-pracas-e-s-7f0420001d.webp",
    "resumo": "Soja cai em 24 das 38 praças do Brasil nesta quinta (17) e saca recua a R$ 163,17 em Paranaguá, com dólar mais fraco e colheita próxima, diz AgRural.",
    "prev": 2
+  },
+  {
+   "t": "Boi gordo registra maior preço médio da história e acumula alta de 7,5% em outubro, aponta Cepea",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/radar/boi-gordo-registra-maior-preco-medio-da-historia-e-acumula-alta-de-75-em-outubro-aponta-cepea/",
+   "data": "2026-12-18T17:51:00.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
   },
   {
    "t": "Por que travar o preço da safra não garante lucro?",
@@ -296,6 +353,16 @@
    "prev": 2
   },
   {
+   "t": "Preço do boi gordo cai e mercado desacelera na véspera do Natal",
+   "fonte": "bra1.com.br",
+   "link": "https://www.bra1.com.br/agronegocio/id-752433/preco_do_boi_gordo_cai_e_mercado_desacelera_na_vespera_do_natal",
+   "data": "2026-12-18T14:10:30.000Z",
+   "tema": "Boi gordo",
+   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/752433.webp",
+   "resumo": "O mercado brasileiro de boi gordo teve movimento fraco e preços com leve queda nos últimos dias de dezembro, aponta o Cepea....",
+   "prev": 2
+  },
+  {
    "t": "Preço futuro do milho na mínima para março de 2027. Expectativa de recuperação?",
    "fonte": "Farmnews",
    "link": "https://farmnews.com.br/mercado/preco-futuro-do-milho-na-minima-para-marco-de-2027-expectativa-de-recuperacao/",
@@ -334,6 +401,15 @@
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2419b3c5518.jpg",
    "resumo": "Brasil abateu 9,82 milhões de bovinos entre julho e setembro de 2026. Queda de 17,8% no abate de fêmeas reforça os sinais de retenção de matrizes, segundo o Cepea.",
    "prev": 2
+  },
+  {
+   "t": "Mercado do boi gordo desacelera às vésperas do Natal e arroba recua, aponta Cepea",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/pecuaria/mercado-do-boi-gordo-desacelera-as-vesperas-do-natal-e-arroba-recua-aponta-cepea/",
+   "data": "2026-12-18T12:15:40.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
   },
   {
    "t": "Reforma tributária pode reduzir em R$ 0,12 o valor pago por litro de leite ao produtor",
@@ -480,62 +556,14 @@
    "prev": 2
   },
   {
-   "t": "Preço do boi gordo devem se manter sustentado em Mato Grosso, em 2027",
-   "fonte": "GC Notícias",
-   "link": "https://www.gcnoticias.com.br/rural/preco-do-boi-gordo-devem-se-manter-sustentado-em-mato-grosso-em-2027/273296080",
-   "data": "2026-12-17T17:23:30.000Z",
+   "t": "Preços do boi gordo ficam estáveis após queda, mas negociações estão mais lentas",
+   "fonte": "Acrissul",
+   "link": "https://www.acrissul.com.br/2026/12/17/precos-do-boi-gordo-ficam-estaveis-apos-queda-mas-negociacoes-estao-mais-lentas.html",
+   "data": "2026-12-17T18:21:00.000Z",
    "tema": "Boi gordo",
-   "img": "https://www.gcnoticias.com.br/files/fotos/mega_noticias/full/58926.png",
-   "resumo": "O preço do boi gordo deve se manter sustentado em Mato Grosso no ano de 2027. A avaliação é do Instituto de Economia Agropecuária do Estado (Imea). A retenção de fêmeas limita a",
+   "img": "https://cdn1.acrissul.com.br/Folder/2026/12/7375bc30-778c-45be-86e7-0f50af77c939/conversions/boi-no-pasto-large.webp",
+   "resumo": "Fraco escoamento de carne e as escalas de abate fechadas até o final do ano pesaram nas cotações. A oferta de animais terminados segue restrita diante da retenção de fêmeas",
    "prev": 2
-  },
-  {
-   "t": "Preço da arroba do boi gordo sobe até 22% e puxa alta nos cortes bovinos no Paraná",
-   "fonte": "Minuto Rural",
-   "link": "https://www.minutorural.com.br/noticia/22688/preco-da-arroba-do-boi-gordo-sobe-ate-22-e-puxa-alta-nos-cortes-bovinos-no-parana",
-   "data": "2026-12-17T16:24:02.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Milho enfrenta demanda fraca e pressão nos preços; em MT, saca varia de R$ 45 a R$ 49",
-   "fonte": "Canal Diário",
-   "link": "https://canaldiario.com.br/noticia/milho-enfrenta-demanda-fraca-e-pressao-nos-precos-em-mt-saca-varia-de-45-a-49",
-   "data": "2026-12-17T16:01:23.000Z",
-   "tema": "Grãos",
-   "img": "https://canaldiario.com.br/media/8e808712-c180-45b4-8904-68a66d7feaae.webp",
-   "resumo": "Baixa liquidez trava negociações no país; em Mato Grosso, usinas de etanol ajudam a segurar as cotações",
-   "prev": 2
-  },
-  {
-   "t": "Arrobas de boi gordo por bezerro em 2026: indicador volta a subir em dezembro",
-   "fonte": "Farmnews",
-   "link": "https://farmnews.com.br/mercado/arrobas-de-boi-gordo-por-bezerro-em-2026-indicador-volta-a-subir-em-dezembro/",
-   "data": "2026-12-17T15:59:07.000Z",
-   "tema": "Reposição",
-   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/boi-22072026-1.jpg",
-   "resumo": "O indicador de arrobas de boi gordo por bezerro voltou a subir em dezembro, interrompendo sequência de quedas.",
-   "prev": 2
-  },
-  {
-   "t": "Escala 5x2 já começa a mexer no preço do boi gordo no Brasil, revela Cepea",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/agronegocio/id-750947/escala_5x2_ja_comeca_a_mexer_no_preco_do_boi_gordo_no_brasil_revela_cepea",
-   "data": "2026-12-17T14:10:34.000Z",
-   "tema": "Boi gordo",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/750947.webp",
-   "resumo": "A nova jornada de trabalho 5x2 nas indústrias frigoríficas está mudando a dinâmica de abate e impactando diretamente os preços do boi gordo...",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo: negócios a R$ 400/@ ficam cada vez mais raros em SP",
-   "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/boi-gordo-negocios-a-r-400-ficam-cada-vez-mais-raros-em-sp/",
-   "data": "2026-12-17T13:26:03.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
   }
  ],
  "erros": [
