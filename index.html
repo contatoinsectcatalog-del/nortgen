@@ -395,8 +395,8 @@ nav.tabs a span{position:relative}
 <main id="view"><div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div></div></div><p class="pad">Carregando…</p></main>
 <nav class="tabs" id="tabs" aria-label="Navegação principal"></nav>
 </div>
-<script src="joao-base.js?v=202612201237"></script>
-<script src="joao-testes.js?v=202612201237"></script>
+<script src="joao-base.js?v=202612201239"></script>
+<script src="joao-testes.js?v=202612201239"></script>
 <script>
 {
 const CENTRAL_WA = '34997974485'; // número da Central com DDD, só dígitos, ex.: 85999998888
@@ -923,7 +923,8 @@ function joaoEntender(q) {
   const showAds = mx && ((best && best.t.anuncios) || mx >= 2 || !best);
   const ads = showAds ? ps.filter(([, s]) => s >= Math.max(1, mx - 1)).slice(0, 3).map(([it]) => it) : [];
   const fp = JPROD.map(x => ({ p: x.p, s: jkw(x.kws, qt) })).filter(x => x.s > 0).sort((a, b) => b.s - a.s)[0];
-  if (fp && (!best || best.t.fraco || JPROD_TEMAS.has(best.t.id))) return { tema: 'falta', score: fp.s, temaObj: null, falta: fp.p, ads: (fp.p.parecidos || []).map(id => L.find(x => x.id === id)).filter(Boolean).slice(0, 3) };
+  const termo = fp && fp.p.nome.includes('{termo}') ? (fp.p.palavras.find(w => jkw([jtok(w)], qt) > 0) || '').replace(/\b\w/g, c => c.toUpperCase()) : '';
+  if (fp && (!best || best.t.fraco || JPROD_TEMAS.has(best.t.id))) return { tema: 'falta', score: fp.s, temaObj: null, falta: { ...fp.p, nome: fp.p.nome.replace('{termo}', termo) }, ads: (fp.p.parecidos || []).map(id => L.find(x => x.id === id)).filter(Boolean).slice(0, 3) };
   return { tema: best ? best.t.id : null, score: best ? +best.s.toFixed(2) : 0, temaObj: best ? best.t : null, ads };
 }
 function joaoTexto(r) {

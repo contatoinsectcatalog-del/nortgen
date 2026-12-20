@@ -40,6 +40,7 @@ window.JOAO_BASE = {
     { nome: 'adubos e fertilizantes', g: 'o', palavras: ['adubo', 'adubos', 'fertilizante', 'fertilizantes', 'calcario', 'esterco', 'npk'], parecidos: [27] },
     { nome: 'sementes de milho, sorgo e outras culturas', g: 'a', palavras: ['semente de milho', 'semente de sorgo', 'semente de feijao', 'semente de palma', 'muda de palma', 'mudas', 'semente de capim mombaca', 'mombaca', 'brachiaria', 'braquiaria', 'tifton muda'], parecidos: [27, 22] },
     { nome: 'equipamentos de curral e cocho', g: 'o', palavras: ['bebedouro', 'cocho', 'balanca', 'tronco de contencao', 'brete', 'porteira', 'cerca eletrica', 'eletrificador', 'mourao', 'moura', 'caixa d agua'], parecidos: [26] },
+    { nome: 'máquinas {termo}', g: 'a', palavras: ['new holland', 'john deere', 'valtra', 'case ih', 'jacto', 'stara', 'baldan', 'tatu marchesan', 'kuhn', 'jumil', 'yanmar', 'agrale', 'mahindra', 'landini', 'ls tractor', 'kubota', 'jf maquinas', 'nogueira', 'casale', 'vence tudo', 'ford', 'caterpillar', 'komatsu'], parecidos: [28, 29] },
     { nome: 'outras máquinas e veículos', g: 'a', palavras: ['colheitadeira', 'plantadeira', 'ensiladeira', 'forrageira', 'picadeira', 'triturador', 'pulverizador', 'grade aradora', 'arado', 'carreta agricola', 'caminhonete', 'ordenhadeira', 'resfriador de leite', 'drone', 'irrigacao', 'pivo', 'motobomba', 'gerador', 'placa solar'], parecidos: [28, 29] },
     { nome: 'terras e fazendas', g: 'a', palavras: ['terra', 'terreno', 'fazenda a venda', 'sitio', 'chacara', 'hectare', 'hectares', 'arrendamento', 'arrendar', 'aluguel de pasto', 'alugar pasto'], parecidos: [] },
     { nome: 'serviços de veterinário e inseminação', g: 'o', palavras: ['veterinario', 'veterinaria', 'inseminador', 'zootecnista', 'agronomo', 'consultoria', 'assistencia tecnica', 'castracao', 'exame andrologico', 'ultrassom'], parecidos: [29, 30] },
@@ -233,7 +234,7 @@ window.JOAO_BASE = {
       anuncios: true },
 
     { id: 'maquinas',
-      palavras: ['trator', 'maquina', 'maquinas', 'implemento', 'implementos', 'ensilagem', 'servico', 'servicos', 'arame', 'cerca'],
+      palavras: ['trator', 'tratores', 'maquina', 'maquinas', 'maquinario', 'maquinarios', 'implemento', 'implementos', 'massey', 'massey ferguson', 'ensilagem', 'servico', 'servicos', 'arame', 'cerca'],
       exemplos: ['tem trator', 'voces fazem ensilagem', 'vende arame', 'tem servico de veterinario'],
       resposta: 'Em máquinas, insumos e serviços a vitrine tem trator, arame farpado, ensilagem terceirizada e frete boiadeiro. Serviços são orçados pelo WhatsApp.',
       anuncios: true }
