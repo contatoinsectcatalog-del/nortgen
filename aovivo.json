@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T05:28:46.027Z",
+ "atualizado": "2026-12-21T15:01:13.488Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -11,6 +11,26 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "rYP2jhmVIlA",
+     "t": "Economia brasileira deve crescer menos em 2027",
+     "d": "2026-12-21T14:06:29+00:00"
+    },
+    {
+     "v": "KxHYSulFxT4",
+     "t": "Verão começa sob forte El Niño, com calor intenso e chuvas acima da média | M&C – 21/12/26",
+     "d": "2026-12-21T13:48:32+00:00"
+    },
+    {
+     "v": "O2hcM2JOdUc",
+     "t": "🔴 AO VIVO | Os impactos da reforma tributária e do ajuste fiscal no agro | Radar Rural",
+     "d": "2026-12-21T13:08:24+00:00"
+    },
+    {
+     "v": "AQBM06ZWZN4",
+     "t": "Clima Campo: acompanhe a previsão do tempo",
+     "d": "2026-12-21T12:41:12+00:00"
+    },
+    {
      "v": "p2LLjfiNA7w",
      "t": "Endividamento do agro avança e aumenta risco para próximas safras | Estúdio Rural",
      "d": "2026-12-19T10:00:36+00:00"
@@ -19,26 +39,6 @@
      "v": "Qi4r3PUk7Hg",
      "t": "Congresso aprova orçamento de 2027 com recorde de recursos para emendas parlamentares",
      "d": "2026-12-18T23:16:55+00:00"
-    },
-    {
-     "v": "cAKzEK33be4",
-     "t": "CMN amplia renegociação rural; exportações de suco de laranja e fraude em fertilizantes",
-     "d": "2026-12-18T23:14:51+00:00"
-    },
-    {
-     "v": "H1X0HyVvmJ8",
-     "t": "Itaipu Rural Show 2027 é lançada com mais de 350 expositores e expectativa de R$ 650 milhões",
-     "d": "2026-12-18T23:10:28+00:00"
-    },
-    {
-     "v": "LEnMLw0pB5Y",
-     "t": "Produção de ovos bate recorde no Brasil, enquanto carne de frango ganha competitividade",
-     "d": "2026-12-18T23:07:24+00:00"
-    },
-    {
-     "v": "Zw1_7dHjw_A",
-     "t": "Focos de incêndio na Amazônia aumentam 82% em relação ao mesmo período do ano passado",
-     "d": "2026-12-18T23:06:15+00:00"
     }
    ]
   },
@@ -51,6 +51,16 @@
    "titulo": "",
    "erro": "sem status",
    "recentes": [
+    {
+     "v": "XST_qAa6zF0",
+     "t": "Íntegra DBO- 18/12/2026",
+     "d": "2026-12-21T12:57:12+00:00"
+    },
+    {
+     "v": "y1htDhyiApM",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 21/12/2026",
+     "d": "2026-12-16T14:06:01+00:00"
+    },
     {
      "v": "7J5hN5xKMEo",
      "t": "2° LEILÃO VIRTUAL MATRIZES DO FUTURO FAZENDA CONQUISTA | 20/12/2026 – 10H",
@@ -70,16 +80,6 @@
      "v": "X5boUhOTpd4",
      "t": "Íntegra Dia Dia Rural - 18/12/2026",
      "d": "2026-12-18T23:38:08+00:00"
-    },
-    {
-     "v": "egJyhptOgZ0",
-     "t": "Íntegra Jornal Terraviva 1ª edição - 18/12/2026",
-     "d": "2026-12-18T23:37:14+00:00"
-    },
-    {
-     "v": "4suNf3c6-hQ",
-     "t": "Biodiversidade: resíduos alteram hábitos de animais marinhos",
-     "d": "2026-12-18T22:18:51+00:00"
     }
    ]
   },
@@ -134,6 +134,21 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "mbtdGCGWcyY",
+     "t": "Canal do Boi News | 21/12/2026",
+     "d": "2026-12-21T12:38:33+00:00"
+    },
+    {
+     "v": "6HgId_fKX0g",
+     "t": "Bom Dia Produtor | 21/12/2026",
+     "d": "2026-12-21T10:26:07+00:00"
+    },
+    {
+     "v": "fkrnU6ZUHHQ",
+     "t": "#14 Boi é no Canal do Boi - Mosca-dos-estábulos, inseminação artificial e mercado do boi gordo",
+     "d": "2026-12-21T11:31:40+00:00"
+    },
+    {
      "v": "BxHH3Y_Wm-w",
      "t": "Semana começa com tempo firme e calor em grande parte do Brasil | 21/12/2026",
      "d": "2026-12-21T04:00:26+00:00"
@@ -147,21 +162,6 @@
      "v": "5VmpWbQA7BE",
      "t": "#34 Podcast Agro em Voz | Comunicação do Agro com a sociedade com Ricardo Nicodemos",
      "d": "2026-12-19T11:00:09+00:00"
-    },
-    {
-     "v": "YOA3oWTylPc",
-     "t": "Agricultura BR 3ª Edição | 18/12/2026",
-     "d": "2026-12-19T07:37:33+00:00"
-    },
-    {
-     "v": "GaheQ1ccBMY",
-     "t": "Plantio de milho 2026/27 abaixo da previsão; Importação de fertilizantes recua- AGRBR2 | 18/12/2026",
-     "d": "2026-12-19T04:39:11+00:00"
-    },
-    {
-     "v": "Q26WFTvBxqg",
-     "t": "Sábado terá risco de temporais no Sul e chuva volumosa em áreas do Sudeste | 19/12/2026",
-     "d": "2026-12-19T04:00:16+00:00"
     }
    ]
   }
