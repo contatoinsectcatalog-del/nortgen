@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T23:28:40.306Z",
+ "atualizado": "2026-12-21T05:28:46.027Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -93,6 +93,11 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "2oj-u_m5OJQ",
+     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-21T01:08:49+00:00"
+    },
+    {
      "v": "U3-slzQv0LI",
      "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
      "d": "2026-12-20T06:50:40+00:00"
@@ -116,11 +121,6 @@
      "v": "r87w2-TMWjs",
      "t": "16/12/2026 - LEILÃO DE URÂNIA AO VIVO em URÂNIA/SP | LEILÃO DE GADO",
      "d": "2026-12-17T03:42:01+00:00"
-    },
-    {
-     "v": "FovX4OeqJKE",
-     "t": "15/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
-     "d": "2026-12-16T01:59:16+00:00"
     }
    ]
   },
@@ -133,6 +133,11 @@
    "titulo": "",
    "erro": "sem status",
    "recentes": [
+    {
+     "v": "BxHH3Y_Wm-w",
+     "t": "Semana começa com tempo firme e calor em grande parte do Brasil | 21/12/2026",
+     "d": "2026-12-21T04:00:26+00:00"
+    },
     {
      "v": "4deuwBvjsng",
      "t": "Chuva avança pelo Sudeste e pode provocar maiores acumulados neste domingo | 20/12/2026",
@@ -157,11 +162,6 @@
      "v": "Q26WFTvBxqg",
      "t": "Sábado terá risco de temporais no Sul e chuva volumosa em áreas do Sudeste | 19/12/2026",
      "d": "2026-12-19T04:00:16+00:00"
-    },
-    {
-     "v": "aLCA6j40p2U",
-     "t": "Canal do Boi news | 18/12/2026",
-     "d": "2026-12-19T03:20:28+00:00"
     }
    ]
   }

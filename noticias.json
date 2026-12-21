@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-20T23:28:40.306Z",
+ "atualizado": "2026-12-21T05:28:46.027Z",
  "itens": [
+  {
+   "t": "Enxofre cai 50%, mas fertilizantes continuam caros",
+   "fonte": "Agrolink",
+   "link": "https://www.agrolink.com.br/noticias/enxofre-cai-50---mas-fertilizantes-continuam-caros_522639.html",
+   "data": "2026-12-21T05:15:00.000Z",
+   "tema": "Insumos",
+   "img": "https://www.agrolink.com.br/upload/imagens-resizes/b124c8215ab74db6be7c0a5bff53bffa_1200x630.jpg",
+   "resumo": "A redução de aproximadamente 50% no preço do enxofre desde julho ainda não se traduziu em um barateamento significativo dos fertilizantes fosfatados no Brasil. Segundo Felipe Fuchs, da Agri Capital, o descompasso está relacionado principalmente às restrições de abastecimento nos mercados…",
+   "prev": 2
+  },
   {
    "t": "Farrmnews Negócios: curva futura do preço do boi gordo para 2027 e a sazonalidade",
    "fonte": "Farmnews",
@@ -37,16 +47,6 @@
    "tema": "Grãos",
    "img": "https://cdn6.campograndenews.com.br/uploads/noticias/2026/12/20/3scilku0bmyog.png",
    "resumo": "A saca de 60 quilos de soja est&aacute; quase 21% mais cara em Mato Grosso do Sul na compara&ccedil;&atilde;o com dezembro do ano passado. Entre os dias 7 e 14 deste m&ecirc;s, o gr&atilde;o ...",
-   "prev": 2
-  },
-  {
-   "t": "Resíduo tóxico da mandioca vira adubo e gera ganhos de R$ 7,9 milhões",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/residuo-toxico-da-mandioca-vira-adubo-e-gera-ganhos-de-r-79-milhoes/",
-   "data": "2026-12-20T16:03:00.000Z",
-   "tema": "Insumos",
-   "resumo": "Técnica desenvolvida pela Epagri permite aproveitar a manipueira na fertirrigação e contribui para a retomada das atividades de engenhos catarinenses",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/12/mandioca-manipueira-polvilho-azedo.webp",
    "prev": 2
   },
   {
@@ -95,16 +95,6 @@
    "tema": "Insumos",
    "img": "https://s2-g1.glbimg.com/S4yyXjkmrjTEapJoCQtXlmJOvho=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/v/TyitlUSAONmTILNwu39w/emilly-gabryelle-amaral-da-silva-estudante-da-rede-municipal-de-ingazeira-estava-em-confraternizacao-promovida-pela-professora-acordada-com-os-pais-da-turminha-em-uma-chacara-com-piscina-sentada-na-borda-da-p-6-.png",
    "resumo": "O benefício do Cartão Ração Solidária, começa em janeiro de 2027 e beneficiará inicialmente 70 voluntários cadastrados na prefeitura.",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo fecha a semana com indicador Cepea em R$ 393,55 e queda de 1,14% em dezembro",
-   "fonte": "WebTV Paracatu",
-   "link": "https://www.webtvparacatu.com.br/noticias/boi-gordo-fecha-a-semana-com-indicador-cepea-em-r-393-55-e-queda-de-1-14-em-dezembro",
-   "data": "2026-12-19T12:36:44.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.webtvparacatu.com.br/uploads/2026/12/boi-gordo-fecha-a-semana-com-indicador-cepea-em-r-393-55-e-q-8582e76108.webp",
-   "resumo": "Boi gordo encerra a semana com poucos negócios: indicador Cepea fecha em R$ 393,55 a arroba e acumula queda de 1,14% em dezembro, diz a Safras & Mercado.",
    "prev": 2
   },
   {
@@ -355,6 +345,24 @@
    "prev": 2
   },
   {
+   "t": "Boi gordo registra maior preço médio da história e acumula alta de 7,5% em outubro, aponta Cepea",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/radar/boi-gordo-registra-maior-preco-medio-da-historia-e-acumula-alta-de-75-em-outubro-aponta-cepea/",
+   "data": "2026-12-18T17:51:00.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Preços do boi gordo estreiam a semana com preços firmes e perspectivas de alta",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/radar/precos-do-boi-gordo-estreiam-a-semana-com-precos-firmes-e-perspectivas-de-alta/",
+   "data": "2026-12-18T17:51:00.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Por que travar o preço da safra não garante lucro?",
    "fonte": "Agrolink",
    "link": "https://www.agrolink.com.br/noticias/por-que-travar-o-preco-da-safra-nao-garante-lucro-_522601.html",
@@ -433,15 +441,6 @@
    "prev": 2
   },
   {
-   "t": "Bezerro sobe e relação de troca com boi gordo piora",
-   "fonte": "SBA1",
-   "link": "https://sba1.com/noticias/noticia/86949/Bezerro-sobe-e-relacao-de-troca-com-boi-gordo-piora",
-   "data": "2026-12-18T13:38:00.000Z",
-   "tema": "Reposição",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Arroba do boi gordo fecha semana em queda na Capital - - Folha de Campo Grande -",
    "fonte": "Folha de Campo Grande -",
    "link": "https://folhacg.com.br/mercado-pecuario/arroba-do-boi-gordo-fecha-semana-em-queda-na-capital/",
@@ -511,6 +510,16 @@
    "prev": 2
   },
   {
+   "t": "Preços do suíno vivo ficam estáveis na maioria das praças; boi gordo recua e frango apresenta alta",
+   "fonte": "Rádio Tropical FM 99.1",
+   "link": "https://brasil61.com/n/precos-do-suino-vivo-ficam-estaveis-na-maioria-das-pracas-boi-gordo-recua-e-frango-apresenta-alta-pagr266721",
+   "data": "2026-12-18T11:18:00.000Z",
+   "tema": "Boi gordo",
+   "img": "https://cdn.brasil61.com/e6Yw8HS7YKLiMb3u4ojtZ8cV?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Indicador do boi gordo registra leve queda de 0,03%. Frango congelado sobe 0,37%, enquanto a carcaça suína especial permanece cotada a R$ 8,27 por quilo",
+   "prev": 2
+  },
+  {
    "t": "Preço do leite recua em outubro e custos de produção sobem em novembro",
    "fonte": "CenárioMT",
    "link": "https://cenariomt.com.br/agro/preco-do-leite-recua-em-outubro-e-custos-de-producao-sobem-em-novembro/",
@@ -559,23 +568,14 @@
    "resumo": ""
   },
   {
-   "t": "Preços do suíno vivo ficam estáveis na maioria das praças; boi gordo recua e frango apresenta alta",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/precos-do-suino-vivo-ficam-estaveis-na-maioria-das-pracas-boi-gordo-recua-e-frango-apresenta-alta-pagr266721",
-   "data": "2026-12-18T00:30:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://cdn.brasil61.com/e6Yw8HS7YKLiMb3u4ojtZ8cV?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Indicador do boi gordo registra leve queda de 0,03%. Frango congelado sobe 0,37%, enquanto a carcaça suína especial permanece cotada a R$ 8,27 por quilo",
-   "prev": 2
-  },
-  {
-   "t": "IBS e CBS: produtor rural poderá ter R$ 300 mil em tributos na venda de mil bois gordos em 2027",
-   "fonte": "CompreRural",
-   "link": "https://www.comprerural.com/ibs-e-cbs-produtor-rural-podera-ter-r-300-mil-em-tributos-na-venda-de-mil-bois-gordos-em-2027/",
-   "data": "2026-12-18T00:18:58.000Z",
-   "tema": "Mercado",
+   "t": "Arrobas de boi gordo por bezerro em 2026: indicador volta a subir em dezembro",
+   "fonte": "Farmnews",
+   "link": "https://www.farmnews.com.br/mercado/arrobas-de-boi-gordo-por-bezerro-em-2026-indicador-volta-a-subir-em-dezembro/",
+   "data": "2026-12-17T15:59:07.000Z",
+   "tema": "Reposição",
+   "resumo": "O indicador de arrobas de boi gordo por bezerro voltou a subir em dezembro, interrompendo sequência de quedas. Isso porque foram necessárias, em média, 9,31 arrobas de boi gordo para a compra de um bezerro na parcial de dezembro de 2026, segundo dados do Cepea, valor acima do que foi observado…",
    "img": "",
-   "resumo": ""
+   "prev": 2
   }
  ],
  "erros": [
