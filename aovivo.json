@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T22:59:43.038Z",
+ "atualizado": "2026-12-22T06:39:11.243Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -9,38 +9,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "sCoPPn2AEqA",
-     "t": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027 | RN 21/12/2026",
-     "d": "2026-12-21T22:44:47+00:00"
-    },
-    {
-     "v": "NjEAa2cdbKk",
-     "t": "Soja em 2027: o que esperar dos preços e comercialização? | Commodities em Foco",
-     "d": "2026-12-21T21:39:24+00:00"
-    },
-    {
-     "v": "p_Aui_iMVkQ",
-     "t": "Sula Miranda celebra o pioneirismo e a força das mulheres no sertanejo | A Protagonista",
-     "d": "2026-12-21T21:00:06+00:00"
-    },
-    {
-     "v": "KxHYSulFxT4",
-     "t": "Verão começa sob forte El Niño, com calor intenso e chuvas acima da média | M&C – 21/12/26",
-     "d": "2026-12-21T17:44:14+00:00"
-    },
-    {
-     "v": "1uxiJ1W-xCA",
-     "t": "Produção de trigo no Sul tem quebra e fica abaixo de 3,1 milhões de toneladas",
-     "d": "2026-12-21T17:27:30+00:00"
-    },
-    {
-     "v": "aJq6LXLQX9I",
-     "t": "Verão começa com calor e pancadas de chuva em grande parte do país",
-     "d": "2026-12-21T17:25:03+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcmbSgSpK0dQhw3IBaBGo-g"
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -91,38 +60,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "MG1va91eLo4",
-     "t": "21/12/2026 - MASSA LEILÕES AO VIVO em JOSÉ BONIFÁCIO/SP | LEILÃO DE GADO",
-     "d": "2026-12-21T21:56:15+00:00"
-    },
-    {
-     "v": "2oj-u_m5OJQ",
-     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-21T01:08:49+00:00"
-    },
-    {
-     "v": "U3-slzQv0LI",
-     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-20T06:50:40+00:00"
-    },
-    {
-     "v": "lx56FgWXmKw",
-     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
-     "d": "2026-12-19T01:39:00+00:00"
-    },
-    {
-     "v": "_dSIGosh--E",
-     "t": "17/12/2026 - BOI BÃO LEILÕES AO VIVO em PENÁPOLIS/SP | LEILÃO DE GADO",
-     "d": "2026-12-18T02:59:13+00:00"
-    },
-    {
-     "v": "4cxHRK_UOuM",
-     "t": "16/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | LEILÃO DE GADO",
-     "d": "2026-12-17T04:01:42+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCTQ3gFTy-6jTITsWXsYuMnA"
   },
   {
    "id": "UCumKvcgpO2MCQ45pi-fXf_g",
@@ -132,38 +70,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "3Q0GapkJyuE",
-     "t": "Mais Pecuária | 21/12/2026",
-     "d": "2026-12-21T19:46:25+00:00"
-    },
-    {
-     "v": "IcUqvBaZVco",
-     "t": "Café encerra 2026 com recorde de embarques e incertezas para a próxima safra",
-     "d": "2026-12-21T20:53:34+00:00"
-    },
-    {
-     "v": "pyYmMkeeKNw",
-     "t": "Boi gordo perde força no fim do ano e escalas de abate avançam",
-     "d": "2026-12-21T20:50:34+00:00"
-    },
-    {
-     "v": "5NQqMvyKdyg",
-     "t": "Soja sobe em Chicago com tensões no Mar Negro",
-     "d": "2026-12-21T20:50:13+00:00"
-    },
-    {
-     "v": "uOqZYGYUbh0",
-     "t": "Agroclima | 21/12/2026",
-     "d": "2026-12-21T19:51:05+00:00"
-    },
-    {
-     "v": "BJdpi37-w-c",
-     "t": "2026 foi marcado por grandes desafios para o agronegócio brasileiro",
-     "d": "2026-12-21T19:51:02+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCumKvcgpO2MCQ45pi-fXf_g"
   }
  ]
 }
