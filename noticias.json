@@ -1,14 +1,35 @@
 {
- "atualizado": "2026-12-23T02:15:57.504Z",
+ "atualizado": "2026-12-23T08:49:31.364Z",
  "itens": [
+  {
+   "t": "Trigo Argentino Se Prepara para Bater Novo Recorde com Mais de US$ 4 Bilhões e Novos Mercados",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/trigo-argentino-se-prepara-para-bater-novo-recorde-com-mais-de-us-4-bilhoes-e-novos-mercados/",
+   "data": "2026-12-23T07:59:00.000Z",
+   "tema": "Grãos",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com uma produção estimada em até 25,8 milhões de toneladas, país caminha para registrar a segunda maior safra de sua história com Brasil entre os maiores compradores",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_trigo_colheita_Forbes-Argentina-1200x675.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Preço do milho cai com demanda fraca e negociações devem parar até janeiro",
+   "fonte": "Rádio Itatiaia",
+   "link": "https://www.itatiaia.com.br/agro/preco-do-milho-cai-com-demanda-fraca-e-negociacoes-devem-parar-ate-janeiro/",
+   "data": "2026-12-23T06:05:07.000Z",
+   "tema": "Grãos",
+   "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/1800px-X-1200px-13-2.png?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+   "resumo": "Compradores pretendem retomar as operações no mercado spot apenas no início de 2027; enquanto isso, semeadura da safra 2026/27 avança no país, mas excesso de chuvas e baixa luminosidade preocupam produtores do Sul",
+   "prev": 2
+  },
   {
    "t": "Preços do suíno vivo sobem em Minas Gerais; carcaça especial chega a R$ 8,62 por quilo",
    "fonte": "Brasil 61",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOFJzZWJfSmMybVpocTY2ZE5WY01mMDBzSHNickZxSnpmRk03QU9raEM5Y2pRZkNST3VLZFllRWFCMFp6d3RQeVBtZFBPR1pzSGVQUFk5R2pSLUkzeVVNYlZFMjJtVm1aSzBMM3VubXdNckctM3VIRTN4WFFnUHJFVzFXdzVicjdlRHlnU1A1SGs1OWJxMlZWdFpoY3VYaTZ5Y3k0dHN1ZUVQUkJ2a2lPSjBTNkN6ZnUwZnfSAb8BQVVfeXFMTnZldWVYWVduQ0tKc2wtQ0VJMzA0VFdmdFVYbFRHeGQyUE9RWGVkb0k2VEJnU2FkMnNyLUhRSm5RNWVsQ0RwU085elBWNURScV90eVpFRVZiZG9vcldIWUh4d0pfMzF2U0dOdDktZnJfSzBVYXZqeUF3VUJ6cndkZWFNelJKOVFueFJxNzJZVGFpRTQ2dWo5SDdldkt0c0lWT0JSN2JrMkFWTG9ra2lnTVZ2MzllcmFLREhmNHR0dzA?oc=5",
+   "link": "https://brasil61.com/n/precos-do-suino-vivo-sobem-em-minas-gerais-carcaca-especial-chega-a-r-8-62-por-quilo-pagr266731",
    "data": "2026-12-23T00:30:00.000Z",
    "tema": "Mercado",
-   "img": "",
-   "resumo": ""
+   "img": "https://cdn.brasil61.com/w9yRGuEEKFerL3pzxVzSBNg3?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Indicador mineiro registra alta diária de 4,93%, enquanto a carcaça suína avança 0,58%. Boi gordo recua 0,15% e frango congelado permanece estável em São Paulo",
+   "prev": 2
   },
   {
    "t": "Preços da soja recuam no Paraná; trigo registra estabilidade no Rio Grande do Sul",
@@ -53,11 +74,12 @@
   {
    "t": "Preço da soja hoje cai em Chicago com temor de corte da China",
    "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOHMwUGFTazJYOWtldWgzVTdpMlRNX2dWcm5uYktaOXRCdGRaeHZrTzFXWkF4WmFSMXl3VkZGZzFoSzVsNzMzSk1PQjJYaklBN2NtMnFEdFFILWl0ejdMS1pEWHQ5SnVDQjltX2RiaGlIVERZcmdTcGtWQ05Gbi1uMjRHT2c5WWZ4QWt3bzZWdlBFeVowR2NhSFpsVmc3TDRJR1E1eQ?oc=5",
+   "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/22/preco-soja-cai-chicago-temor-corte-china",
    "data": "2026-12-22T22:36:40.000Z",
    "tema": "Grãos",
-   "img": "",
-   "resumo": ""
+   "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F22022a42-0647-4fac-ac0b-5e18b3af46ec.webp&w=1200&q=75",
+   "resumo": "A soja caiu um dia depois de a Câmara dos EUA aprovar por 331 a 0 uma lei de controle a chips; analistas temem que a China cancele pedidos de soja americana.",
+   "prev": 2
   },
   {
    "t": "Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro",
@@ -67,16 +89,6 @@
    "tema": "Grãos",
    "resumo": "Realização de lucros na bolsa norte-americana e ausência de compradores no mercado físico pressionam as cotações",
    "img": "https://imagens-cdn.canalrural.com.br/2026/10/Campo-de-Soja-ao-Por-do-Sol.png",
-   "prev": 2
-  },
-  {
-   "t": "Moagem de cana recua no Norte e Nordeste, mas safra deve crescer 6,4%",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/cana/moagem-de-cana-recua-no-norte-e-nordeste-mas-safra-deve-crescer-64/",
-   "data": "2026-12-22T21:00:00.000Z",
-   "tema": "Nordeste",
-   "resumo": "Processamento caiu 2,8%, enquanto a produção total de etanol, considerando diferentes matérias-primas, avançou 33,7%",
-   "img": "https://imagens-cdn.canalrural.com.br/2024/04/cana-de-acucar-foto-CNA-e1556107964749.jpg",
    "prev": 2
   },
   {
@@ -92,11 +104,12 @@
   {
    "t": "Realização de lucros derruba preço da soja na bolsa de Chicago",
    "fonte": "Globo Rural",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlZmQzBta2tOVTk5bG03OVV5ZUtqTi1CcnFTcHF5Yk9Od1dhZzdoUHdpdmlPMXdPQi1idmZ3bXlyZ1RWTDh1UTNCd1FCQWlPYUJ1b2syNGNWSnFVX2hQeFh1RldkU0o5cjNTVkVxS2tiU0tVeE1yWUZxT1VHU3FWeGhqSE0tbnBRQ0xGaTEwNGlJbG51VHVQYzJ2ZEpzWFdSZFFIdENGUFVMMXdwUlN1a3poUjd6V0dpY2FDNFdLUdIBzgFBVV95cUxOempXUmZKbVRlcVpVZ1N3S2R0T0hPSllnYTNsc1l5bUdxOWNKU243THFkTk5tN1c1cEhwN0NYVm5VelZWckZqdHJIb1d2eWoxbTNiWjNqck5tNDBVWlRDWXFqdHFGNmlJMzVBeWFwUkREeGF1dHJnNktKajZ1TC1qbnVkVnlFWEVQZUxsTmNSVXp4QVAydXFaM0hGYWJLZlJodWY4TmJTTGhqWElYOHo5V2JBUVdPYm9iM3hhbFc5azEwSEF1TjZzMl8xdkNxQQ?oc=5",
+   "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/realizacao-de-lucros-derruba-preco-da-soja-na-bolsa-de-chicago.ghtml",
    "data": "2026-12-22T20:10:00.000Z",
    "tema": "Grãos",
-   "img": "",
-   "resumo": ""
+   "img": "https://s2-globorural.glbimg.com/G3OE8vEjda-IJhekJDouxiYHb3Y=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/P/X/zABjDwROmd3YcIHukERg/soja-especial-lavoura-produtor-paulo-bertolini-parana-foto-divulgacao-05-2-.jpg",
+   "resumo": "Oleaginosa recuou no mercado internacional após uma sequência de quatro altas consecutivas",
+   "prev": 2
   },
   {
    "t": "Adulteração de fertilizantes causa prejuízo de R$ 35 milhões no Brasil entre 2021 e 2025",
@@ -128,15 +141,6 @@
    "prev": 2
   },
   {
-   "t": "Valor Bruto de Produção do Paraná deve alcançar R$ 216,7 bilhões em 2026, com alta de 1,7%",
-   "fonte": "Tá No Site",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcjZIVnZOa2U5Mlg1MER2cnJlUmtMR0V5UjE2RmltbDR2UFExLWhQUWIta2pvOUQzNHhWWExpTkdwWmZ2VGJUSVY0Smtlc2I0YlhYakRXeFp6QXNKTXVNV0NWN2JweGZzZWgxNXN5akxhTHplVThmRzRYcnJCN0tzXzl0dlZyc3c4VjhPQnRrZ3J1SmdsLWJrUWxPTm85Zm1tUG9kMzVHUGludTVhc2I3UUVFOWc2UXBBb2xWMFowX2wwTXJBeTFLM3N0X2xfaE0?oc=5",
-   "data": "2026-12-22T17:12:06.000Z",
-   "tema": "Mercado",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Boi gordo pode seguir valorizado",
    "fonte": "Agrolink",
    "link": "https://www.agrolink.com.br/noticias/boi-gordo-pode-seguir-valorizado_522707.html",
@@ -159,11 +163,12 @@
   {
    "t": "Boi gordo recua em dezembro, arroba fica em R$ 394,60 e alta da reposição reduz poder de compra do pecuarista",
    "fonte": "Portal do Agronegócio",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNak0weks5RlE5a2lvWUZoVDVhc1ZLNHlsLVl3NEZkSWRjbXFndXNLSXBUT1RXZkZjcldVY0lFRXltYTQtWnk4UHFrenBZaTBXX01ta0xlbl9May1lRGtiUWd3bTV2Z2EtRGFYR0xXQk1LaVRLZE9sbUx0aXF2VW5acHgtVVNuMWJXZmExMGF6QzBDTkI2NzJRUUo4YUdoNWpFaVBQV3RLMktWQk40M2RQcjhXb0h0TkZEa0J6eTVmLWZsNUw5NDlvUVBSajVsTVBGS0pJWG95cFB0NExDM0xsTk9QeHlkcGgtZzFQdHM4UV92TUYwTTA0RWFfUmZYZmxCVnNtQ25UM2MxRE0tdGc?oc=5",
+   "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/boi-gordo-recua-em-dezembro-arroba-fica-em-r-394-60-e-alta-da-reposicao-reduz-poder-de-compra-do-pecuarista",
    "data": "2026-12-22T16:00:00.000Z",
    "tema": "Reposição",
-   "img": "",
-   "resumo": ""
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2a8c34a1606.jpg",
+   "resumo": "Preço do boi gordo acumula queda de 0,88% no mês, enquanto boi magro sobe 2,13% e pressiona margens da recria e engorda; mercado futuro registra desvalorização de 3,25% na B3",
+   "prev": 2
   },
   {
    "t": "Soja sobe até R$ 1 por saca no Sul e no Centro-Oeste, e Chicago realiza lucros após alta de quase 2%",
@@ -217,7 +222,7 @@
   {
    "t": "Dólar impulsiona preço da soja no Brasil em 2026",
    "fonte": "Notícias Agrícolas",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanVpMWZmdXMxV2VkMG1mazlLN2hFYThPbFNULW5nZVZqckZweWJwb1FSMjU5bHlFTGJIT1h0OGF5eE1VbWtlLU9kZl9sYkFLNktOeFpOM2tQY3lXQ1lnZ0YyY2xTT1k5dEVYOWxyUTgtVU5aZ3lGY1JXQ1JJWnZIYjFEMXk4dmdoR2JXd2JIUUxZN0QxS2pDUjVpa2twVkxLRmREWkR1NmR6T0VIUDZXbtIBtgFBVV95cUxPWmpZZnNwU2kzaXpESTJOd0JZZHVDZlpWeF9ZR0FHN3NvMlppbjVzVjg3Q196MTZmUUFFbElVNTBXblA5WkNmNFJHSFl1bHJSOG9YaWVNb0puSVByV0hvaGpLRzNCVzFmVWFsYUYzZ3BaSGp0VnpETGVDcHJFZlM1ajNxU29MZ2VQQm1zRmJONE96SlJRVU1YNzB4dWtTdnNQcGQ0Y1d0bHhCSDhsVFo5UWF5aG9GZw?oc=5",
+   "link": "https://www.noticiasagricolas.com.br/noticias/soja/433465-dolar-impulsiona-preco-da-soja-no-brasil-em-2026.html",
    "data": "2026-12-22T14:00:52.000Z",
    "tema": "Grãos",
    "img": "",
@@ -272,15 +277,6 @@
    "prev": 2
   },
   {
-   "t": "Syngenta Seeds lança milho hiperprecoce NK301 VIP3 para grãos e silagem",
-   "fonte": "CONEXÃO MT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeF9VNzhBd1lNSGx0SUtNYXd3QTlqeW9DR2JrUFA2LVg0SW43NjBZV0h3TG5keVk0VFFKNFlVcURCRTltWmc2Z0tjR1NTdHktVmlGbi1kZWxueDA0YloyUEdBUldGenZEM1RPdThZREktc29zYVhSVWNUdDJDUDJwTnNzeW5fYlpZM1FsQ1FLTGxnOHFQc1U3SFByTC1lNGlrMW1yOXprTThrZw?oc=5",
-   "data": "2026-12-22T11:04:01.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Senepol alcança R$ 410 por arroba na Bahia e amplia rentabilidade com carne bovina premium",
    "fonte": "Portal do Agronegócio",
    "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/senepol-alcanca-r-410-por-arroba-na-bahia-e-amplia-rentabilidade-com-carne-bovina-premium",
@@ -293,7 +289,7 @@
   {
    "t": "Boi gordo fecha a R$ 395 em São Paulo e mercado sinaliza resistência a novas quedas da arroba",
    "fonte": "CompreRural",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZGNOemhfdllxYVMyblZ4UGdIT19rTGV4OGJtak5uQWRKODU2TWxaMExyQzl1R2QwSDZoUHgyeWFfZkxNMjd2NC1BTTJ4aE5oUUpTNlFhOF81ZDh5bWRMRXRXMkMyTzhsSkc4bFphQVZBcWM0Wm9YRXEtS2tXWHFxRUlsbWZLUnFzWWxyNmF5RWpfS3dBdDBmNE1NNEJkUTMtV1l4VXphZDZIQmh5OUdOb2tpTWR3blFHU2dnQlJ3?oc=5",
+   "link": "https://www.comprerural.com/boi-gordo-fecha-a-r-395-em-sao-paulo-e-mercado-sinaliza-resistencia-a-novas-quedas-da-arroba/",
    "data": "2026-12-22T10:21:46.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -321,11 +317,12 @@
   {
    "t": "Preços da soja recuam no interior do Paraná, enquanto indicador de Paranaguá permanece praticamente estável",
    "fonte": "Brasil 61",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMTg0OS1mejZaMjlmRTVFdS1rbWNFWUEwbWhsZ1k3SDlUZW9feGk2bXpmczBEX0lsTllPZEZCc3FiVUNXZjJQUEVtOGR3TnhYclZCMDhFdk4tTnV2Z2VIbFlPNFA0Vmw1TFpBZEZFOUpwX2IySWR2U1FPdTIxQnlySm90Vnd5cm0wWDgtZjZna2l2WUJ3VXpZSGdUT2FzLWxfZ3E5X0tJUW9YN3M1Vl9iX0FJZmJXWEFXaEEzVmZjaDI4QmdQVDhQZFJRRUM2OWh4b3ZBblhqVdIB3AFBVV95cUxPa250REpPWGUzVzQtTGJETkhncFFfTi1qeUxQVW1LeEd6eHpfckE4YkRJeDV6QktGZTNERE1JSG56RGRwdWJvWjhfVlQwTFNGblluWWtrems0OVFua3NpRm80ZXJmY1JualdJSmxqLUE0NHNMOVc4SmJXVjhxck1tUkg4UVFQaXR5dnlwbVpVTC0tekFuQ3ZDbDlxb1duZkdmUHhEVWV4b2VhdWNDMGxVaFVadzU3VmlPMWV1MFA1aTFHRHd4WE5PS1FJNlZaZEVsaWp5Q0NMdXBzVHRl?oc=5",
+   "link": "https://brasil61.com/n/precos-da-soja-recuam-no-interior-do-parana-enquanto-indicador-de-paranagua-permanece-praticamente-estavel-pagr266727",
    "data": "2026-12-22T00:45:00.000Z",
    "tema": "Grãos",
-   "img": "",
-   "resumo": ""
+   "img": "https://cdn.brasil61.com/a3GTzU7KekyQwbm2wo37CdFj?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Saca da oleaginosa é negociada a R$ 165,56 no porto, com baixa de 0,02%. No mercado do trigo, indicadores do Paraná e do Rio Grande do Sul não apresentam variação diária.",
+   "prev": 2
   },
   {
    "t": "Preços do boi gordo e do suíno vivo sobem em algumas praças; carcaça suína avança 2,63%",
@@ -358,6 +355,16 @@
    "prev": 2
   },
   {
+   "t": "CVM absolve Seara e dois executivos em processo por suposta manipulação de preços",
+   "fonte": "Tribuna do Sertão",
+   "link": "https://www.tribunadosertao.com.br/geral/2026/12/21/1050449-cvm-absolve-seara-e-dois-executivos-em-processo-por-suposta-manipulacao-de-precos",
+   "data": "2026-12-21T20:00:00.000Z",
+   "tema": "Mercado",
+   "img": "https://img.dhost.cloud/ooT5A9JNOVU5NEmbv7BqVom4Tks=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/36669/0f21725791675af5a3b84e173a7a38ecee9.webp",
+   "resumo": "Acusação envolvia contratos futuros de milho negociados na B3 entre dezembro de 2021 e agosto de 2022; companhia e executivos alegaram que as operações tinham finalidade de proteção.",
+   "prev": 2
+  },
+  {
    "t": "Crédito restrito e enxofre caro marcam mercado de fertilizantes em 2026 e deixam desafios para 2027",
    "fonte": "Notícias Agrícolas",
    "link": "https://www.noticiasagricolas.com.br/videos/agronegocio/433400-credito-restrito-e-enxofre-caro-marcam-mercado-de-fertilizantes-em-2026-e-deixam-desafios-para-2027.html",
@@ -379,11 +386,12 @@
   {
    "t": "Preço do leite cai ao produtor",
    "fonte": "Jornal de Beltrão",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vcVlnMGx2RDBqdEdtNHFTNDhQOFJVSmZ1eWt5bER3bHZ4WHhZQjNEcVAtS3RxdVZVcU5Fa1B0aWkwTXVZeC1sMUtmOExwWmhEV195bDIyYk5keENidDNFQ2FQWDNqd19nQS15emJJSUlwcXM4TXhTamM2ZmwwQQ?oc=5",
+   "link": "https://jornaldebeltrao.com.br/agro/leite/preco-do-leite-cai-ao-produtor/",
    "data": "2026-12-21T17:55:15.000Z",
    "tema": "Leite",
-   "img": "",
-   "resumo": ""
+   "img": "https://cdn.jornaldebeltrao.com.br/wp-content/uploads/2026/08/leite-marmeleiro-1.webp",
+   "resumo": "Preço do leite no Paraná caiu 4,2% em outubro e ficou em R$ 2,68 por litro, segundo levantamento da Embrapa Gado de Leite.",
+   "prev": 2
   },
   {
    "t": "Preço da ureia recua, mas produtor perde poder de compra",
@@ -454,6 +462,16 @@
    "prev": 2
   },
   {
+   "t": "Valor Bruto da Produção agropecuária está estimado em R$ 1,49 trilhão em novembro",
+   "fonte": "portalmaisagro.com",
+   "link": "https://portalmaisagro.com/valor-bruto-da-producao-agropecuaria-esta-estimado-em-r-149-trilhao-em-novembro/",
+   "data": "2026-12-21T12:40:06.000Z",
+   "tema": "Mercado",
+   "img": "https://portalmaisagro.com/wp-content/uploads/2026/12/695bedd5-7d05-479e-9b94-f558afc3f58b.png",
+   "resumo": "Soja, milho e bovinos têm maior participação no indicador, que registra recuo de 2,4% em relação a 2025 O Valor Bruto da Produção Agropecuária (VBP) a",
+   "prev": 2
+  },
+  {
    "t": "Boi gordo: arroba entra na semana do Natal sob forte pressão",
    "fonte": "Portal DBO",
    "link": "https://portaldbo.com.br/boi-gordo-arroba-entra-na-semana-do-natal-sob-forte-pressao/",
@@ -465,7 +483,7 @@
   {
    "t": "Arroba do boi gordo perde valor em 25 das 28 praças acompanhadas pelo Cepea",
    "fonte": "Canal Rural",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVkdKOEt1WFlQaDIxVjlySW0wbDVCS0t4VGVyMDZ3SGZNeEdDOWtlOFpRdWZ2Q3FGaU5peEtZVWJOX2tTbDJhbzB0MWpCV3RiSjhOX3Z2RXFmMVJZOGtBZk10TTdOUmdpd25BVzREWmQ5bnVRTE5lMzNuckNENXhvYXljUXBkN1RyU01nYi03YUMyQ0VTNU1YTU5maGlnTVNJTVkxT2tiblBZaTQtU3hlMHYxTFNTUQ?oc=5",
+   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-valor-em-25-das-28-pracas-acompanhadas-pelo-cepea/",
    "data": "2026-12-21T12:22:43.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -492,6 +510,15 @@
    "prev": 2
   },
   {
+   "t": "Produtor da Bahia conquista duas premiações nacionais com milho de 315 sacas por hectare e destaque no sorgo",
+   "fonte": "RADAR DIGITAL BRASÍLIA",
+   "link": "https://radardigitalbrasilia.com.br/agronegocio/produtor-da-bahia-conquista-duas-premiacoes-nacionais-com-milho-de-315-sacas-por-hectare-e-destaque-no-sorgo/",
+   "data": "2026-12-21T11:36:31.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Milho e soja recuam, mas custos de produção de aves e suínos seguem em alta",
    "fonte": "Feed&Food",
    "link": "https://feedfood.com.br/milho-e-soja-recuam-mas-custos-de-producao-de-aves-e-suinos-seguem-em-alta/",
@@ -500,15 +527,6 @@
    "img": "https://feedfood.com.br/wp-content/uploads/2026/12/Giro-dos-Insumos_-Mercado-Agropecuario.jpg",
    "resumo": "Indicadores da Embrapa apontam avanço dos custos em 12 meses, enquanto preços dos grãos, oferta de proteínas e combustíveis movimentam o mercado.",
    "prev": 2
-  },
-  {
-   "t": "Preço do etanol sobe em 10 estados e no DF, diz ANP",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/preco-do-etanol-sobe-em-10-estados-e-no-df-diz-anp-2/",
-   "data": "2026-12-21T11:22:53.000Z",
-   "tema": "Mercado",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Enxofre cai 50% e ainda assim fertilizantes seguem caros no Brasil",
@@ -539,15 +557,6 @@
    "img": "https://cdn.brasil61.com/1KUYBmhxzTUegePfrXCuHQaF?width=1200&height=630&format=webp&quality=85",
    "resumo": "Agricultura perdeu R$ 8,3 bilhões e pecuária, R$ 3,5 bilhões entre julho e novembro; juntas, respondem por cerca de 88% das perdas privadas contabilizadas pela CNM",
    "prev": 2
-  },
-  {
-   "t": "Preços do milho firmam na Índia, 21 dez. 2026: EUR 1.319/kg FOB",
-   "fonte": "CMB News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUtPaksyV1NqMC1lTFFXUXNBRTVBVXZGMURUS3REY0NkNmlRQXNPTXFYeWtYcHhGMlF4SGNWMFdhaExHcnFWTmhGUEhwMGNrUzBkWk9LRTFwMjZDVXcwWmNQY1NrYzUxUUx0b2NQSHZ0bEppQktJRUtVUVJYeGlSWHV6ZnZOQjVENzZ5OHEwelhxR0d5em1VTkxobUQ2SXZqTVRndTFzSDlMMEVnTjZocE9NM25sWnl6Z2FF?oc=5",
-   "data": "2026-12-21T05:51:57.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Preços do milheto sobem na Índia, 21 dez 2026: EUR 0.565/kg FCA",

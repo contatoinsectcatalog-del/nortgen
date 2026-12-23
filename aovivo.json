@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T02:15:57.504Z",
+ "atualizado": "2026-12-23T08:49:31.364Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -93,14 +93,14 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "HTs0Ovfcsvg",
+     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
+     "d": "2026-12-23T04:01:33+00:00"
+    },
+    {
      "v": "MFgrl0NPnu8",
      "t": "22/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
      "d": "2026-12-23T01:47:14+00:00"
-    },
-    {
-     "v": "HTs0Ovfcsvg",
-     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
-     "d": "2026-12-22T14:34:15+00:00"
     },
     {
      "v": "2oj-u_m5OJQ",
@@ -134,6 +134,26 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "5jnnY9QixVs",
+     "t": "Agricultura BR 3ª Edição | 22/12/2026",
+     "d": "2026-12-23T07:12:27+00:00"
+    },
+    {
+     "v": "Ehm1L-pkdpg",
+     "t": "Soja tem demanda aquecida nos EUA; Parcelas de três safras vencem em 2027 - AGRBR2 | 22/12/2026",
+     "d": "2026-12-23T04:31:43+00:00"
+    },
+    {
+     "v": "wST83iLBtp8",
+     "t": "Insegurança hídrica e calor desafiam agropecuária no Semiárido frente ao El Niño | 23/12/2026",
+     "d": "2026-12-23T04:00:18+00:00"
+    },
+    {
+     "v": "53KCvo6Figw",
+     "t": "Canal do Boi News | 22/12/2026",
+     "d": "2026-12-23T03:21:29+00:00"
+    },
+    {
      "v": "y3pw7mp3nDc",
      "t": "Bom Dia Produtor | 22/12/2026",
      "d": "2026-12-22T23:36:49+00:00"
@@ -142,26 +162,6 @@
      "v": "BX23sOnMKzs",
      "t": "Mais Pecuária | 22/12/2026",
      "d": "2026-12-22T23:26:30+00:00"
-    },
-    {
-     "v": "nZfBLFAEe-Y",
-     "t": "Mais Pecuária | 22/12/2026",
-     "d": "2026-12-22T19:52:26+00:00"
-    },
-    {
-     "v": "5jnnY9QixVs",
-     "t": "Agricultura BR 3ª Edição | 22/12/2026",
-     "d": "2026-12-22T16:27:54+00:00"
-    },
-    {
-     "v": "TfCkdlZAbYE",
-     "t": "Endividamento e influência do El Niño devem pesar na agricultura brasileira em 2027",
-     "d": "2026-12-22T19:13:02+00:00"
-    },
-    {
-     "v": "cIIN1O5XwhQ",
-     "t": "Soja recua em Chicago perante novas vendas dos EUA para China e clima no Brasil",
-     "d": "2026-12-22T19:09:33+00:00"
     }
    ]
   }
