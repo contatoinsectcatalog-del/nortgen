@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T22:52:03.211Z",
+ "atualizado": "2026-12-24T05:57:34.646Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -9,38 +9,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "XpOcTaRmjDs",
-     "t": "Inflação acelera em dezembro e supera 5% em 12 meses pela primeira vez em 4 anos | RN 23/12/2026",
-     "d": "2026-12-23T22:36:37+00:00"
-    },
-    {
-     "v": "YIdOoRRueBc",
-     "t": "Soja Brasil: Paraná deve colher 22,5 milhões de toneladas de soja na safra 2026/27",
-     "d": "2026-12-23T19:10:44+00:00"
-    },
-    {
-     "v": "KRLt3chRyz0",
-     "t": "Nova onda de calor começa no Brasil; acompanhe a previsão para os próximos dias",
-     "d": "2026-12-23T19:09:49+00:00"
-    },
-    {
-     "v": "H1BO-getiLc",
-     "t": "Chuvas em MS comprometem estradas e preocupam suinocultores com custos e escoamento",
-     "d": "2026-12-23T19:08:46+00:00"
-    },
-    {
-     "v": "OO6LeyEr654",
-     "t": "Boi gordo tem forte valorização em 2026 diante de baixa oferta e exportações aquecidas",
-     "d": "2026-12-23T19:07:28+00:00"
-    },
-    {
-     "v": "Dvca8hy2h4Q",
-     "t": "Feijão ganha espaço entre as tendências mundiais de alimentação para 2027",
-     "d": "2026-12-23T19:05:29+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcmbSgSpK0dQhw3IBaBGo-g"
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -50,38 +19,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "KV_tQ9H5a-s",
-     "t": "Íntegra Jornal Terraviva 1ª edição - 23/12/2026",
-     "d": "2026-12-23T21:27:46+00:00"
-    },
-    {
-     "v": "B6zZlZ8NHSA",
-     "t": "EUDR: novas regras da União Europeia exigem rastreabilidade do agro brasileiro",
-     "d": "2026-12-23T21:27:12+00:00"
-    },
-    {
-     "v": "iqAKxiZECZs",
-     "t": "Mercadão de São Paulo: frutas da estação e compras de Natal movimentam o mercado",
-     "d": "2026-12-23T21:26:50+00:00"
-    },
-    {
-     "v": "VWj5i43ZZ7I",
-     "t": "Fazenda no interior de São Paulo se especializou na criação de touro simental",
-     "d": "2026-12-23T21:26:27+00:00"
-    },
-    {
-     "v": "YzZo2sSAox4",
-     "t": "Preparação para o Natal: Mercadão de São Paulo registra movimento intenso",
-     "d": "2026-12-23T21:24:35+00:00"
-    },
-    {
-     "v": "MwgzCS1PqkM",
-     "t": "Safra de lichia: expectativa dos produtores é ter a melhor colheita dos últimos anos.",
-     "d": "2026-12-23T21:22:44+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCg7OGZm5onXJ-RDeGW6c7YQ"
   },
   {
    "id": "UCTQ3gFTy-6jTITsWXsYuMnA",
@@ -91,38 +29,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "HTs0Ovfcsvg",
-     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
-     "d": "2026-12-23T04:01:33+00:00"
-    },
-    {
-     "v": "MFgrl0NPnu8",
-     "t": "22/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
-     "d": "2026-12-23T01:47:14+00:00"
-    },
-    {
-     "v": "2oj-u_m5OJQ",
-     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-22T06:02:45+00:00"
-    },
-    {
-     "v": "MG1va91eLo4",
-     "t": "21/12/2026 - MASSA LEILÕES AO VIVO em JOSÉ BONIFÁCIO/SP | LEILÃO DE GADO",
-     "d": "2026-12-22T01:46:33+00:00"
-    },
-    {
-     "v": "U3-slzQv0LI",
-     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-20T06:50:40+00:00"
-    },
-    {
-     "v": "lx56FgWXmKw",
-     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
-     "d": "2026-12-19T01:39:00+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCTQ3gFTy-6jTITsWXsYuMnA"
   },
   {
    "id": "UCumKvcgpO2MCQ45pi-fXf_g",
@@ -132,38 +39,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "Rje9HUIbJrU",
-     "t": "Mais Pecuária | 23/12/2026",
-     "d": "2026-12-23T22:39:41+00:00"
-    },
-    {
-     "v": "FBtyRTQaivU",
-     "t": "Agroclima | 23/12/2026",
-     "d": "2026-12-23T19:54:00+00:00"
-    },
-    {
-     "v": "QFjHU9sNh8o",
-     "t": "Agricultura BR 3ª Edição | 23/12/2026",
-     "d": "2026-12-23T17:18:07+00:00"
-    },
-    {
-     "v": "3jmRk64XZmY",
-     "t": "Chuvas afetam BR-463 e comprometem escoamento de Ponta Porã/MS",
-     "d": "2026-12-23T19:15:50+00:00"
-    },
-    {
-     "v": "MxEDH_vq4Wc",
-     "t": "Movimento Juntos por MS arrecada doações para população do sul do estado afetada pelas chuvas",
-     "d": "2026-12-23T19:01:38+00:00"
-    },
-    {
-     "v": "MvxFwEkPH-I",
-     "t": "Cerca de 42 municípios estão em situação de calamidade pública em MS devido as chuvas",
-     "d": "2026-12-23T19:01:23+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCumKvcgpO2MCQ45pi-fXf_g"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T22:52:03.211Z",
+ "atualizado": "2026-12-24T05:57:34.646Z",
  "itens": [
   {
    "t": "Onda de calor no Brasil impulsiona preços da soja em Chicago; veja cotações",
@@ -51,6 +51,16 @@
    "prev": 2
   },
   {
+   "t": "Mercado Sem Rodeios - Episódio 568 - Boi gordo, milho e soja: cotações em alta em 2027?",
+   "fonte": "Scot Consultoria",
+   "link": "https://www.scotconsultoria.com.br/noticias/tv-scot/61225/mercado-sem-rodeios-episodio-568-boi-gordo-milho-e-soja-cotacoes-em-alta-em-2027.htm",
+   "data": "2026-12-23T19:00:00.000Z",
+   "tema": "Boi gordo",
+   "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1798052272_261222_Lorenzo_Cracco_Felipe_Fabbri_Site.jpg",
+   "resumo": "Fundamentos de mercado ao fim de dezembro de 2026 indicam maior firmeza aos preços do boi gordo, do milho e da soja no próximo ano.",
+   "prev": 2
+  },
+  {
    "t": "Dólar leva preço da soja ao maior patamar desde 2023, e milho sofre",
    "fonte": "TV Sim Brasil",
    "link": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/23/dolar-leva-soja-maior-preco-desde-2023-milho-pressao",
@@ -58,26 +68,6 @@
    "tema": "Grãos",
    "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F0dfeb162-72a7-4c92-962e-bbdd423d8ffa.webp&w=1200&q=75",
    "resumo": "A saca de soja fechou 2026 no maior valor em reais desde 2023, puxada pelo dólar. O milho termina o ano abaixo do preço de janeiro.",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo bate recorde real em 2026 com restrição de oferta; reposição sobe mais de 16%",
-   "fonte": "Rádio Itatiaia",
-   "link": "https://www.itatiaia.com.br/agro/boi-gordo-bate-recorde-real-em-2026-com-restricao-de-oferta-reposicao-sobe-mais-de-16/",
-   "data": "2026-12-23T17:46:13.000Z",
-   "tema": "Reposição",
-   "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/IMAGENS-PORTAL-ITATIAIA-2026-10-22T154209.505.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-   "resumo": "Balanço do ano do Cepea mostra que média do indicador paulista atingiu R$ 394,55 a arroba em novembro, maior patamar desde 1994; nas exportações, queda nas compras da China foi compensada por avanço de mercados como EUA e Indonésia",
-   "prev": 2
-  },
-  {
-   "t": "Palavra que resume o ano de 2026 do mercado de fertilizantes é cautela",
-   "fonte": "SAFRAS & Mercado",
-   "link": "https://safras.com.br/palavra-que-resume-o-ano-de-2026-do-mercado-de-fertilizantes-e-cautela/",
-   "data": "2026-12-23T17:43:17.000Z",
-   "tema": "Insumos",
-   "img": "https://safras.com.br/wp-content/uploads/2023/02/fertilizantes.jpg",
-   "resumo": "O ano de 2026 foi marcado por um fator geopolítico que dominou o mercado de fertilizantes e impactou significativamente nos preços",
    "prev": 2
   },
   {
@@ -272,46 +262,6 @@
    "prev": 2
   },
   {
-   "t": "Guardar milho por 12 meses exige alta de 32% no preço",
-   "fonte": "Agrolink",
-   "link": "https://www.agrolink.com.br/noticias/guardar-milho-por-12-meses-exige-alta-de-32--no-preco_522728.html",
-   "data": "2026-12-23T05:15:00.000Z",
-   "tema": "Grãos",
-   "img": "https://www.agrolink.com.br/upload/imagens-resizes/f0b749daba5a4fc1a60b1842c376bbac_1200x630.jpg",
-   "resumo": "Manter o milho no armazém à espera de preços melhores tem um custo que muitas vezes passa despercebido na hora de decidir a venda. Além da armazenagem em si, entram na conta os juros do capital parado, a taxa de recepção e a perda de peso do grão ao longo dos meses. Por isso, a valorização…",
-   "prev": 2
-  },
-  {
-   "t": "Preços do suíno vivo sobem em Minas Gerais; carcaça especial chega a R$ 8,62 por quilo",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/precos-do-suino-vivo-sobem-em-minas-gerais-carcaca-especial-chega-a-r-8-62-por-quilo-pagr266731",
-   "data": "2026-12-23T00:30:00.000Z",
-   "tema": "Mercado",
-   "img": "https://cdn.brasil61.com/w9yRGuEEKFerL3pzxVzSBNg3?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Indicador mineiro registra alta diária de 4,93%, enquanto a carcaça suína avança 0,58%. Boi gordo recua 0,15% e frango congelado permanece estável em São Paulo",
-   "prev": 2
-  },
-  {
-   "t": "Preços da soja recuam no Paraná; trigo registra estabilidade no Rio Grande do Sul",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/precos-da-soja-recuam-no-parana-trigo-registra-estabilidade-no-rio-grande-do-sul-pagr266730",
-   "data": "2026-12-23T00:25:00.000Z",
-   "tema": "Grãos",
-   "img": "https://cdn.brasil61.com/h7o5zTpAvbQMdum16QhTxyfm?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Saca da oleaginosa cai 1,52% no porto paranaense e 0,45% no indicador estadual. No mercado do trigo, cotação do Paraná apresenta leve baixa, enquanto a do Rio Grande do Sul permanece estável",
-   "prev": 2
-  },
-  {
-   "t": "Milho recua em Chicago após forte alta; em MT, Imea projeta produção de 54,28 milhões de toneladas",
-   "fonte": "Canal Diário",
-   "link": "https://canaldiario.com.br/noticia/milho-recua-em-chicago-apos-forte-alta-em-mt-imea-projeta-producao-de-54-28-milhoes-de-toneladas",
-   "data": "2026-12-22T22:59:14.000Z",
-   "tema": "Grãos",
-   "img": "https://canaldiario.com.br/media/8f4d2b58-9c6a-412b-bfb3-ad2aa85b3443.webp",
-   "resumo": "Contratos devolveram parte da alta de até 1,90% da véspera; no físico de MT, a saca segue entre R$ 45 e R$ 49, a menor faixa do país, e a estimativa do Imea é 6,47% menor que a da temporada anterior",
-   "prev": 2
-  },
-  {
    "t": "Preço da soja hoje cai em Chicago com temor de corte da China",
    "fonte": "TV Sim Brasil",
    "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/22/preco-soja-cai-chicago-temor-corte-china",
@@ -359,6 +309,16 @@
    "tema": "Grãos",
    "img": "",
    "resumo": ""
+  },
+  {
+   "t": "Preço do boi gordo deve continuar em alta e pecuaristas ficam atentos aos custos",
+   "fonte": "bra1.com.br",
+   "link": "https://www.bra1.com.br/agronegocio/id-756916/preco_do_boi_gordo_deve_continuar_em_alta_e_pecuaristas_ficam_atentos_aos_custos",
+   "data": "2026-12-22T17:40:22.000Z",
+   "tema": "Boi gordo",
+   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/756916.webp",
+   "resumo": "O mercado brasileiro de boi gordo deve iniciar 2027 com preços favoráveis, impulsionados pela menor quantidade de animais disponíveis para...",
+   "prev": 2
   },
   {
    "t": "Boi gordo pode seguir valorizado",
@@ -439,23 +399,32 @@
    "prev": 2
   },
   {
+   "t": "Syngenta Seeds lança milho hiperprecoce NK301 VIP3 para grãos e silagem",
+   "fonte": "CONEXÃO MT",
+   "link": "https://conexaomt.com/agronegocio/syngenta-seeds-lanca-milho-hiperprecoce-nk301-vip3-para-graos-e-silagem/",
+   "data": "2026-12-22T11:04:01.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Senepol alcança R$ 410 por arroba na Bahia e amplia rentabilidade com carne bovina premium",
-   "fonte": "Portal do Agronegócio",
+   "fonte": "Estação Livre MT",
    "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/senepol-alcanca-r-410-por-arroba-na-bahia-e-amplia-rentabilidade-com-carne-bovina-premium",
-   "data": "2026-12-22T10:30:00.000Z",
+   "data": "2026-12-22T10:31:00.000Z",
    "tema": "Boi gordo",
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2429885e5fd.jpg",
    "resumo": "Fazenda no oeste baiano recebe bonificação de R$ 188,36 por animal e garante quase R$ 10 mil em receita adicional com o abate de 53 novilhas, reforçando o potencial econômico do cruzamento industrial.",
    "prev": 2
   },
   {
-   "t": "Preços da soja recuam no interior do Paraná, enquanto indicador de Paranaguá permanece praticamente estável",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/precos-da-soja-recuam-no-interior-do-parana-enquanto-indicador-de-paranagua-permanece-praticamente-estavel-pagr266727",
-   "data": "2026-12-22T00:45:00.000Z",
-   "tema": "Grãos",
-   "img": "https://cdn.brasil61.com/a3GTzU7KekyQwbm2wo37CdFj?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Saca da oleaginosa é negociada a R$ 165,56 no porto, com baixa de 0,02%. No mercado do trigo, indicadores do Paraná e do Rio Grande do Sul não apresentam variação diária.",
+   "t": "Preços da aveia sobem na CBOT; Europa estável, 22 dez 2026",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-da-aveia-sobem-levemente-na-cbot-enquanto-o-mercado-fisico-de-racao-permanece-estavel",
+   "data": "2026-12-22T08:57:34.000Z",
+   "tema": "Mercado",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/b35f0a77-120c-4caa-8e7b-923061488e00/og",
+   "resumo": "Futuros de aveia sobem levemente, enquanto a aveia para ração fica perto de EUR 0.225/kg EXW na Alemanha e EUR 0.20/kg FCA na Ucrânia, com estoques equilibrados e perspectiva de curto prazo estável.",
    "prev": 2
   },
   {
@@ -567,13 +536,14 @@
    "prev": 2
   },
   {
-   "t": "Produtor da Bahia conquista duas premiações nacionais com milho de 315 sacas por hectare e destaque no sorgo",
-   "fonte": "RADAR DIGITAL BRASÍLIA",
-   "link": "https://radardigitalbrasilia.com.br/agronegocio/produtor-da-bahia-conquista-duas-premiacoes-nacionais-com-milho-de-315-sacas-por-hectare-e-destaque-no-sorgo/",
-   "data": "2026-12-21T11:36:31.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
+   "t": "Volatilidade no mercado futuro boi gordo: o que os dados de dezembro mostram?",
+   "fonte": "Farmnews",
+   "link": "https://farmnews.com.br/mercado/volatilidade-no-mercado-futuro-boi-gordo-o-que-os-dados-de-dezembro-mostram/",
+   "data": "2026-12-21T11:44:59.000Z",
+   "tema": "Boi gordo",
+   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/modelo-52.jpg",
+   "resumo": "A volatilidade no mercado futuro do boi gordo mede o quanto o preço de um contrato futuro pode oscilar. Acesse e saiba mais!",
+   "prev": 2
   },
   {
    "t": "Enxofre cai 50% e ainda assim fertilizantes seguem caros no Brasil",
@@ -583,6 +553,36 @@
    "tema": "Insumos",
    "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/755099.webp",
    "resumo": "O preço do enxofre caiu cerca de 50% desde julho, mas essa queda não se refletiu em preços menores dos fertilizantes fosfatados no Brasil....",
+   "prev": 2
+  },
+  {
+   "t": "Queda no preço do leite e alta de insumos desafiam produtores do Paraná",
+   "fonte": "Agora Litoral",
+   "link": "https://agoralitoral.com.br/2026/12/21/leite-mais-barato-e-racao-mais-cara-cenario-desafia-produtores-do-parana/",
+   "data": "2026-12-21T09:00:53.000Z",
+   "tema": "Leite",
+   "img": "https://agoralitoral.com.br/wp-content/uploads/2026/12/leite-mais-barato-e-racao-mais-cara-cenario-desafia-produtores-do-parana-1797843637.jpg",
+   "resumo": "Pecuaristas enfrentam despesas acima da inflação enquanto o valor pago pelo litro do produto recua no estado paranaense.",
+   "prev": 2
+  },
+  {
+   "t": "El Niño: desastres causam prejuízo de R$ 11,8 bilhões à agropecuária em cinco meses",
+   "fonte": "Brasil 61",
+   "link": "https://brasil61.com/n/el-nino-desastres-causam-prejuizo-de-r-11-8-bilhoes-a-agropecuaria-em-cinco-meses-pagr266722",
+   "data": "2026-12-21T08:00:00.000Z",
+   "tema": "Mercado",
+   "img": "https://cdn.brasil61.com/1KUYBmhxzTUegePfrXCuHQaF?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Agricultura perdeu R$ 8,3 bilhões e pecuária, R$ 3,5 bilhões entre julho e novembro; juntas, respondem por cerca de 88% das perdas privadas contabilizadas pela CNM",
+   "prev": 2
+  },
+  {
+   "t": "Importação de Soja Brasileira Pela China Recua 35% em Novembro",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/importacao-de-soja-brasileira-pela-china-recua-35-em-novembro/",
+   "data": "2026-12-20T17:06:00.000Z",
+   "tema": "Grãos",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. No acumulado de janeiro a novembro, embarques brasileiros somam 76,27 milhões de toneladas, queda de 0,5% na comparação anual",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_soja_vagens_plantacao_REUTERS_21.12.2026-1200x675.jpg",
    "prev": 2
   }
  ],
