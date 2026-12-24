@@ -1,9 +1,28 @@
 {
- "atualizado": "2026-12-24T13:44:22.520Z",
+ "atualizado": "2026-12-24T19:57:32.545Z",
  "itens": [
   {
+   "t": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-3/",
+   "data": "2026-12-24T19:37:26.000Z",
+   "tema": "Mercado",
+   "resumo": "Relatório do USDA também mostra alta no volume transportado por barcaças e avanço nos embarques pelos terminais do Golfo.",
+   "img": ""
+  },
+  {
+   "t": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/",
+   "data": "2026-12-24T17:01:00.000Z",
+   "tema": "Mercado",
+   "resumo": "Novo valor foi publicado no Diário Oficial dessa quarta-feira (23)",
+   "img": "https://www.canalrural.com.br/agenciabrasil.ebc.com.br/ebc.png?id=1713319&o=node",
+   "prev": 2
+  },
+  {
    "t": "Preço da soja trava no Sul e calor ameaça lavouras no Centro-Oeste",
-   "fonte": "www.bra1.com.br",
+   "fonte": "bra1.com.br",
    "link": "https://www.bra1.com.br/agronegocio/id-758430/preco_da_soja_trava_no_sul_e_calor_ameaca_lavouras_no_centro_oeste",
    "data": "2026-12-24T10:33:00.000Z",
    "tema": "Grãos",
@@ -29,6 +48,16 @@
    "tema": "Grãos",
    "img": "https://images.boca.com.br/upload/imagens-resizes/42b5de2f33136061aa496a8a7e4e8a3f_858x483.jpg",
    "resumo": "Indicador Cepea/Esalq registra baixa de 1,48%, atingindo R$ 160,64 a saca.",
+   "prev": 2
+  },
+  {
+   "t": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
+   "fonte": "Scot Consultoria",
+   "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61227/fique-sabendo-cotacoes-de-bovinos-nelore-destinados-a-reposicao-no-tocantins.htm",
+   "data": "2026-12-24T09:00:00.000Z",
+   "tema": "Reposição",
+   "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1798056512_Card_Cotacoes_site_660x360.png",
+   "resumo": "Na comparação mês a mês, houve alta para o mercado de reposição.",
    "prev": 2
   },
   {
@@ -159,6 +188,15 @@
    "prev": 2
   },
   {
+   "t": "Soja ensaia recuperação em Chicago após cair 2,14%, enquanto preços chegam a R$ 167 por saca nos portos brasileiros",
+   "fonte": "Estação Livre MT",
+   "link": "https://estacaolivremt.com.br/soja-ensaia-recuperacao-em-chicago-apos-cair-214-enquanto-precos-chegam-a-r-167-por-saca-nos-portos-brasileiros/",
+   "data": "2026-12-23T14:38:00.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Ocupação dos confinamentos cai para 58% em dezembro e sinaliza menor oferta de boi gordo no início de 2027",
    "fonte": "Notícias Agrícolas",
    "link": "https://www.noticiasagricolas.com.br/noticias/boi/433528-ocupacao-dos-confinamentos-cai-para-58-em-dezembro-e-sinaliza-menor-oferta-de-boi-gordo-no-inicio-de-2027.html",
@@ -265,6 +303,16 @@
    "prev": 2
   },
   {
+   "t": "Preços do suíno vivo sobem em Minas Gerais; carcaça especial chega a R$ 8,62 por quilo",
+   "fonte": "Brasil 61",
+   "link": "https://brasil61.com/n/precos-do-suino-vivo-sobem-em-minas-gerais-carcaca-especial-chega-a-r-8-62-por-quilo-pagr266731",
+   "data": "2026-12-23T00:30:00.000Z",
+   "tema": "Mercado",
+   "img": "https://cdn.brasil61.com/w9yRGuEEKFerL3pzxVzSBNg3?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Indicador mineiro registra alta diária de 4,93%, enquanto a carcaça suína avança 0,58%. Boi gordo recua 0,15% e frango congelado permanece estável em São Paulo",
+   "prev": 2
+  },
+  {
    "t": "Preço da soja hoje cai em Chicago com temor de corte da China",
    "fonte": "TV Sim Brasil",
    "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/22/preco-soja-cai-chicago-temor-corte-china",
@@ -314,14 +362,23 @@
    "resumo": ""
   },
   {
-   "t": "Mercado do boi gordo: estabilidade em São Paulo",
-   "fonte": "Scot Consultoria",
-   "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61219/mercado-do-boi-gordo-estabilidade-em-sao-paulo.htm",
-   "data": "2026-12-22T18:17:00.000Z",
+   "t": "Preço do boi gordo deve continuar em alta e pecuaristas ficam atentos aos custos",
+   "fonte": "bra1.com.br",
+   "link": "https://www.bra1.com.br/agronegocio/id-756916/preco_do_boi_gordo_deve_continuar_em_alta_e_pecuaristas_ficam_atentos_aos_custos",
+   "data": "2026-12-22T17:40:22.000Z",
    "tema": "Boi gordo",
-   "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1797963459_220615_noticia44.jpg",
-   "resumo": "Semana curta com o feriado de Natal e poucas negociações.",
+   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/756916.webp",
+   "resumo": "O mercado brasileiro de boi gordo deve iniciar 2027 com preços favoráveis, impulsionados pela menor quantidade de animais disponíveis para...",
    "prev": 2
+  },
+  {
+   "t": "Pecuária de MT tem arroba recorde em 2026, mas reposição e custos mais elevados desafiam produtor em 2027",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433488-pecuaria-de-mt-tem-arroba-recorde-em-2026-mas-reposicao-e-custos-mais-elevados-desafiam-produtor-em-2027.amp.html",
+   "data": "2026-12-22T17:26:24.000Z",
+   "tema": "Reposição",
+   "img": "",
+   "resumo": ""
   },
   {
    "t": "Boi gordo pode seguir valorizado",
@@ -351,6 +408,16 @@
    "tema": "Reposição",
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2a8c34a1606.jpg",
    "resumo": "Preço do boi gordo acumula queda de 0,88% no mês, enquanto boi magro sobe 2,13% e pressiona margens da recria e engorda; mercado futuro registra desvalorização de 3,25% na B3",
+   "prev": 2
+  },
+  {
+   "t": "Como R$ 46 mil viraram R$ 4,7 bi: a operação que está na mira da CVM",
+   "fonte": "VEJA",
+   "link": "https://veja.abril.com.br/economia/como-r-46-mil-viraram-r-47-bi-a-operacao-que-esta-na-mira-da-cvm/",
+   "data": "2026-12-22T15:00:34.000Z",
+   "tema": "Insumos",
+   "img": "https://veja.abril.com.br/wp-content/uploads/2026/03/CVM-COMISSAO-DE-VALORES-MOBILIARIOS.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+   "resumo": "Documentos da autarquia detalham aumento de capital da Ybyrá Capital realizado com 1,6 milhão de toneladas de fertilizantes",
    "prev": 2
   },
   {
@@ -392,6 +459,15 @@
    "resumo": ""
   },
   {
+   "t": "Syngenta Seeds lança milho hiperprecoce NK301 VIP3 para grãos e silagem",
+   "fonte": "MINUTO MT",
+   "link": "https://minutomt.com.br/agro/syngenta-seeds-lanca-milho-hiperprecoce-nk301-vip3-para-graos-e-silagem/",
+   "data": "2026-12-22T13:04:38.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Preço do enxofre cai quase 50%, mas fertilizantes seguem caros e pressionam custos da safra 2027/28",
    "fonte": "Portal do Agronegócio",
    "link": "https://www.portaldoagronegocio.com.br/agroindustria/adubos-e-fertilizantes/noticias/preco-do-enxofre-cai-quase-50-mas-fertilizantes-seguem-caros-e-pressionam-custos-da-safra-2027-28",
@@ -400,15 +476,6 @@
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b29888977d4e.jpg",
    "resumo": "MAP permanece cotado a US$ 838 por tonelada nos portos brasileiros e supera R$ 6 mil em Mato Grosso; restrições na oferta mundial, redução das exportações chinesas e oscilações do dólar dificultam o barateamento dos insumos agrícolas.",
    "prev": 2
-  },
-  {
-   "t": "Syngenta Seeds lança milho hiperprecoce NK301 VIP3 para grãos e silagem",
-   "fonte": "CONEXÃO MT",
-   "link": "https://conexaomt.com/agronegocio/syngenta-seeds-lanca-milho-hiperprecoce-nk301-vip3-para-graos-e-silagem/",
-   "data": "2026-12-22T11:04:01.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Senepol alcança R$ 410 por arroba na Bahia e amplia rentabilidade com carne bovina premium",
@@ -428,6 +495,35 @@
    "tema": "Mercado",
    "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/b35f0a77-120c-4caa-8e7b-923061488e00/og",
    "resumo": "Futuros de aveia sobem levemente, enquanto a aveia para ração fica perto de EUR 0.225/kg EXW na Alemanha e EUR 0.20/kg FCA na Ucrânia, com estoques equilibrados e perspectiva de curto prazo estável.",
+   "prev": 2
+  },
+  {
+   "t": "Perspectivas para os preços da arroba do boi gordo em 2027",
+   "fonte": "SBA1",
+   "link": "https://sba1.com/noticias/noticia/87119/Perspectivas-para-os-precos-da-arroba-do-boi-gordo-em-2027",
+   "data": "2026-12-22T08:19:00.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Preços do milho firmes na Índia, 22 dez 2026: EUR 1.319/kg FOB",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milho-firmam-na-india-com-custos-da-materia-prima-pressionando-margens-do-etanol",
+   "data": "2026-12-22T05:36:21.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/a04eade3-8e9b-4ce3-76c2-e10690677700/og",
+   "resumo": "O milho na Índia é negociado a EUR 1.319/kg FOB, estável, mas sob pressão de alta à medida que os custos crescentes do milho reduzem as margens do etanol; a perspectiva de curto prazo é firme a ligeiramente mais alta.",
+   "prev": 2
+  },
+  {
+   "t": "Preço da soja recua no Brasil com pressão do mercado internacional",
+   "fonte": "Rádio Itatiaia",
+   "link": "https://www.itatiaia.com.br/agro/preco-da-soja-recua-no-brasil-com-pressao-do-mercado-internacional/",
+   "data": "2026-12-22T03:05:33.000Z",
+   "tema": "Grãos",
+   "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/1800px-X-1200px-14-1.png?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+   "resumo": "Queda das cotações externas, dos prêmios de exportação e do dólar frente ao real pressionou os valores no mercado brasileiro; expectativa de ampla oferta com a chegada da nova safra também reduziu o interesse dos compradores",
    "prev": 2
   },
   {
@@ -461,81 +557,13 @@
    "prev": 2
   },
   {
-   "t": "El Niño: desastres causam prejuízo de R$ 11,8 bilhões à agropecuária em cinco meses",
-   "fonte": "Rádio Tropical FM 99.1",
-   "link": "https://brasil61.com/n/el-nino-desastres-causam-prejuizo-de-r-11-8-bilhoes-a-agropecuaria-em-cinco-meses-pagr266722",
-   "data": "2026-12-21T18:20:00.000Z",
-   "tema": "Mercado",
-   "img": "https://cdn.brasil61.com/1KUYBmhxzTUegePfrXCuHQaF?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Agricultura perdeu R$ 8,3 bilhões e pecuária, R$ 3,5 bilhões entre julho e novembro; juntas, respondem por cerca de 88% das perdas privadas contabilizadas pela CNM",
-   "prev": 2
-  },
-  {
-   "t": "Crédito restrito e enxofre caro marcam mercado de fertilizantes em 2026 e deixam desafios para 2027",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/videos/agronegocio/433400-credito-restrito-e-enxofre-caro-marcam-mercado-de-fertilizantes-em-2026-e-deixam-desafios-para-2027.html",
-   "data": "2026-12-21T18:08:24.000Z",
+   "t": "Supermercados, reservas de petróleo e até ração: as 20 famílias de bilionários com R$ 14,3 trilhões de fortuna; valor é maior que o PIB do Brasil",
+   "fonte": "ND Mais",
+   "link": "https://ndmais.com.br/economia/20-familias-bilionarias-fortuna-14-3-trilhoes-maior-pib-brasil/",
+   "data": "2026-12-21T20:06:19.000Z",
    "tema": "Insumos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preço do leite cai ao produtor",
-   "fonte": "Jornal de Beltrão",
-   "link": "https://jornaldebeltrao.com.br/agro/leite/preco-do-leite-cai-ao-produtor/",
-   "data": "2026-12-21T17:55:15.000Z",
-   "tema": "Leite",
-   "img": "https://cdn.jornaldebeltrao.com.br/wp-content/uploads/2026/08/leite-marmeleiro-1.webp",
-   "resumo": "Preço do leite no Paraná caiu 4,2% em outubro e ficou em R$ 2,68 por litro, segundo levantamento da Embrapa Gado de Leite.",
-   "prev": 2
-  },
-  {
-   "t": "Preço da ureia recua, mas produtor perde poder de compra",
-   "fonte": "www.stonex.com",
-   "link": "https://www.stonex.com/pt-br/sala-de-imprensa/press-releases/preco-da-ureia-recua-mas-poder-de-compra-do-produtor-brasileiro-segue-pior-que-em-2025/",
-   "data": "2026-12-21T17:55:00.000Z",
-   "tema": "Mercado",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Curva futura do preço do milho para 2027 e a sazonalidade, no final de 2026",
-   "fonte": "Farmnews",
-   "link": "https://farmnews.com.br/mercado/curva-futura-do-preco-do-milho-para-2027-em-dezembro-18/",
-   "data": "2026-12-21T17:22:06.000Z",
-   "tema": "Grãos",
-   "img": "https://farmnews.com.br/wp-content/uploads/2026/11/agricultura-01092026.jpg",
-   "resumo": "A curva futura do preço do milho para 2027 precifica alta, mas o valor esperado para março segue abaixo da curva de sazonalidade.",
-   "prev": 2
-  },
-  {
-   "t": "Preço da ureia volta aos níveis pré-guerra no Irã, mas volume importado deve cair",
-   "fonte": "Globo Rural",
-   "link": "https://globorural.globo.com/noticia/2026/12/preco-da-ureia-volta-aos-niveis-pre-guerra-no-ira-mas-volume-importado-deve-cair.ghtml",
-   "data": "2026-12-21T16:40:49.000Z",
-   "tema": "Mercado",
-   "img": "https://s2-globorural.glbimg.com/yAigz48ysqVj45kd_rbwobb5GVE=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2023/6/S/FowNnqRYyhE9nAaqXPHg/ureia.png",
-   "resumo": "Preço caiu para US$ 425 a tonelada na última semana, segundo a consultoria StoneX",
-   "prev": 2
-  },
-  {
-   "t": "Adulteração de fertilizantes causa prejuízo total de R$35 milhões no período de 2021 até 2025",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433395-adulteracao-de-fertilizantes-causa-prejuizo-total-de-r-35-milhoes-no-periodo-de-2021-ate-2025.amp.html",
-   "data": "2026-12-21T16:26:35.000Z",
-   "tema": "Insumos",
-   "img": "https://cdn.noticiasagricolas.com.br/dbimagens/fertilizantes-npk-2C4pA.jpeg",
-   "resumo": "O levantamento setorial “Roubos, furtos e adulteração de fertilizantes”, realizado pelo Comitê Security da ANDA (Associação Nacional para Difusão de Adubos) com base em consulta a 122 associados, o pr",
-   "prev": 2
-  },
-  {
-   "t": "Preço do boi gordo sobe 4% em São Paulo com oferta restrita e retomada das compras da China",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/preco-do-boi-gordo-sobe-4-em-sao-paulo-com-oferta-restrita-e-retomada-das-compras-da-china",
-   "data": "2026-12-21T13:50:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2439141c33a.jpg",
-   "resumo": "Arroba teve média de R$ 394,50 em novembro de 2026, enquanto as exportações de carne bovina in natura cresceram 33% ante outubro. Itaú BBA vê sustentação para os preços no início de 2027 e alerta para o custo da reposição.",
+   "img": "https://static.ndmais.com.br/2026/12/familia-walmart-mais-rica-do-mundo-1200x675.jpg",
+   "resumo": "Grupo de parentes que ocupa o primeiro lugar do ranking acumula, de forma individual, R$ 3,17 trilhões",
    "prev": 2
   },
   {
@@ -546,16 +574,6 @@
    "tema": "Grãos",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. No acumulado de janeiro a novembro, embarques brasileiros somam 76,27 milhões de toneladas, queda de 0,5% na comparação anual",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_soja_vagens_plantacao_REUTERS_21.12.2026-1200x675.jpg",
-   "prev": 2
-  },
-  {
-   "t": "Suzano Reduz Investimento para R$10 Bi em 2027",
-   "fonte": "Forbes Agro",
-   "link": "https://forbes.com.br/forbes-agro/2026/12/suzano-reduz-investimento-para-r10-bi-em-2027/",
-   "data": "2026-12-18T14:22:46.000Z",
-   "tema": "Mercado",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. A companhia afirmou que a projeção de investimento se baseia em um câmbio médio de R$5,45 por dólar",
-   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_suzano_fachada_industria_16.12.2026-1200x675.jpg",
    "prev": 2
   }
  ],
