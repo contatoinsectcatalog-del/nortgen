@@ -1,14 +1,34 @@
 {
- "atualizado": "2026-12-24T05:57:34.646Z",
+ "atualizado": "2026-12-24T13:44:22.520Z",
  "itens": [
   {
-   "t": "Onda de calor no Brasil impulsiona preços da soja em Chicago; veja cotações",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/onda-de-calor-no-brasil-impulsiona-precos-da-soja-em-chicago-veja-cotacoes/",
-   "data": "2026-12-23T22:06:06.000Z",
+   "t": "Preço da soja trava no Sul e calor ameaça lavouras no Centro-Oeste",
+   "fonte": "www.bra1.com.br",
+   "link": "https://www.bra1.com.br/agronegocio/id-758430/preco_da_soja_trava_no_sul_e_calor_ameaca_lavouras_no_centro_oeste",
+   "data": "2026-12-24T10:33:00.000Z",
    "tema": "Grãos",
-   "resumo": "Previsão de tempo quente e seco em importantes regiões produtoras brasileiras e demanda pelo grão norte-americano sustentam as cotações",
-   "img": "https://imagens-cdn.canalrural.com.br/2025/08/cropped-SojaFotoEmbrapaSoja.png",
+   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/758430.webp",
+   "resumo": "Na véspera do Natal, o mercado de soja teve pouco movimento e mostrou realidades diferentes: preços parados no Sul, calor no Centro-Oeste e...",
+   "prev": 2
+  },
+  {
+   "t": "Arrobas de boi gordo por bezerro: maior custo da reposição do rebanho da história",
+   "fonte": "Farmnews",
+   "link": "https://farmnews.com.br/mercado/arrobas-de-boi-gordo-por-bezerro-maior-custo-da-reposicao-do-rebanho-da-historia/",
+   "data": "2026-12-24T10:10:34.000Z",
+   "tema": "Reposição",
+   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/template-155.jpg",
+   "resumo": "O indicador de arrobas de boi gordo por bezerro renovou a máxima em 2026, indicando o maior custo de reposição do rebanho da história.",
+   "prev": 2
+  },
+  {
+   "t": "Preço da soja cai em Paranaguá com tendência de queda em dezembro",
+   "fonte": "boca.com.br",
+   "link": "https://boca.com.br/agronegocio/preco-da-soja-cai-em-paranagua",
+   "data": "2026-12-24T10:08:12.000Z",
+   "tema": "Grãos",
+   "img": "https://images.boca.com.br/upload/imagens-resizes/42b5de2f33136061aa496a8a7e4e8a3f_858x483.jpg",
+   "resumo": "Indicador Cepea/Esalq registra baixa de 1,48%, atingindo R$ 160,64 a saca.",
    "prev": 2
   },
   {
@@ -19,16 +39,6 @@
    "tema": "Boi gordo",
    "img": "",
    "resumo": ""
-  },
-  {
-   "t": "Ibovespa fecha em alta de 0,63% e dólar comercial recua a R$ 5,6476",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-alta-de-063-e-dolar-comercial-recua-a-r-56476/",
-   "data": "2026-12-23T21:42:29.000Z",
-   "tema": "Mercado",
-   "resumo": "Índice encerrou aos 166.987,43 pontos, enquanto o CDI ficou em 13,65% ao ano e o ouro subiu 0,31%.",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/09/dolar-fecha-em-alta-de-0-10-e-acumula-ganho-de-0-37-na-semana.png",
-   "prev": 2
   },
   {
    "t": "Preço da soja tem alta na bolsa de Chicago com aproximação da safra",
@@ -71,6 +81,16 @@
    "prev": 2
   },
   {
+   "t": "Palavra que resume o ano de 2026 do mercado de fertilizantes é cautela",
+   "fonte": "SAFRAS & Mercado",
+   "link": "https://safras.com.br/palavra-que-resume-o-ano-de-2026-do-mercado-de-fertilizantes-e-cautela/",
+   "data": "2026-12-23T17:43:17.000Z",
+   "tema": "Insumos",
+   "img": "https://safras.com.br/wp-content/uploads/2023/02/fertilizantes.jpg",
+   "resumo": "O ano de 2026 foi marcado por um fator geopolítico que dominou o mercado de fertilizantes e impactou significativamente nos preços",
+   "prev": 2
+  },
+  {
    "t": "Adulteração de fertilizantes gera prejuízo de R$ 35 milhões no país",
    "fonte": "Sou Agro",
    "link": "https://souagro.net/noticia/2026/12/adulteracao-de-fertilizantes-gera-prejuizo-de-r-35-milhoes-no-pais/",
@@ -99,6 +119,16 @@
    "resumo": ""
   },
   {
+   "t": "Mercado do boi gordo firme em São Paulo",
+   "fonte": "Scot Consultoria",
+   "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61224/mercado-do-boi-gordo-firme-em-sao-paulo.htm",
+   "data": "2026-12-23T17:10:00.000Z",
+   "tema": "Boi gordo",
+   "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1798045679_181015-noticias-1.jpg",
+   "resumo": "Com menos boiadas disponíveis, frigoríficos de médio porte elevaram pontualmente as ofertas de compra em R$5,00/@ para recompor as escalas de abate, sem alteração nas cotações de referência.",
+   "prev": 2
+  },
+  {
    "t": "Pecuária brasileira registra valorização do boi gordo e do bezerro em 2026",
    "fonte": "Portal Agro2",
    "link": "https://agro2.com.br/pecuaria/pecuaria-brasileira-registra-valorizacao-do-boi-gordo-e-do-bezerro-em-2026/",
@@ -117,15 +147,6 @@
    "img": "https://safras.com.br/wp-content/uploads/2021/03/milho-espiga-graos-37.jpg",
    "resumo": "O desempenho do mercado de milho no Brasil ao longo de 2026 foi marcado por muitas expectativas para os preços.",
    "prev": 2
-  },
-  {
-   "t": "Boi gordo chega a R$ 385 por arroba em Três Lagoas e mantém estabilidade em MS",
-   "fonte": "Midiamax",
-   "link": "https://midiamax.com.br/cotidiano/agronegocio/2026/boi-gordo-chega-r-385-arroba-tres-lagoas-mantem-estabilidade-ms/",
-   "data": "2026-12-23T14:52:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Boi gordo recua para R$ 394 por arroba em São Paulo, e mercado perde força com a chegada do Natal",
@@ -194,15 +215,6 @@
    "resumo": ""
   },
   {
-   "t": "Com oferta restrita, preços do boi gordo atingem recordes em 2026",
-   "fonte": "CompreRural",
-   "link": "https://www.comprerural.com/com-oferta-restrita-precos-do-boi-gordo-atingem-recordes-em-2026/",
-   "data": "2026-12-23T11:50:05.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Preço do bezerro foi histórico em 2026 e o que esperar de 2027?",
    "fonte": "Farmnews",
    "link": "https://farmnews.com.br/mercado/preco-do-bezerro-foi-historico-em-2026-e-o-que-esperar-de-2027/",
@@ -221,15 +233,6 @@
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2ac53476ec2.jpg",
    "resumo": "Valorização cambial impulsiona comercialização da soja, com preço médio de R$ 156,80 por saca entre agosto e dezembro; prêmios negativos, demanda chinesa e oferta mundial de grãos desafiam produtores na safra 2026/27",
    "prev": 2
-  },
-  {
-   "t": "Boi gordo recua na semana do Natal, mas frigoríficos podem voltar a pagar mais pela arroba em janeiro",
-   "fonte": "CompreRural",
-   "link": "https://www.comprerural.com/boi-gordo-recua-na-semana-do-natal-mas-frigorificos-podem-voltar-a-pagar-mais-pela-arroba-em-janeiro/",
-   "data": "2026-12-23T10:24:02.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Preço da soja cai no Brasil após tombo na bolsa de Chicago",
@@ -311,13 +314,13 @@
    "resumo": ""
   },
   {
-   "t": "Preço do boi gordo deve continuar em alta e pecuaristas ficam atentos aos custos",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/agronegocio/id-756916/preco_do_boi_gordo_deve_continuar_em_alta_e_pecuaristas_ficam_atentos_aos_custos",
-   "data": "2026-12-22T17:40:22.000Z",
+   "t": "Mercado do boi gordo: estabilidade em São Paulo",
+   "fonte": "Scot Consultoria",
+   "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61219/mercado-do-boi-gordo-estabilidade-em-sao-paulo.htm",
+   "data": "2026-12-22T18:17:00.000Z",
    "tema": "Boi gordo",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/756916.webp",
-   "resumo": "O mercado brasileiro de boi gordo deve iniciar 2027 com preços favoráveis, impulsionados pela menor quantidade de animais disponíveis para...",
+   "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1797963459_220615_noticia44.jpg",
+   "resumo": "Semana curta com o feriado de Natal e poucas negociações.",
    "prev": 2
   },
   {
@@ -409,9 +412,9 @@
   },
   {
    "t": "Senepol alcança R$ 410 por arroba na Bahia e amplia rentabilidade com carne bovina premium",
-   "fonte": "Estação Livre MT",
+   "fonte": "Portal do Agronegócio",
    "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/senepol-alcanca-r-410-por-arroba-na-bahia-e-amplia-rentabilidade-com-carne-bovina-premium",
-   "data": "2026-12-22T10:31:00.000Z",
+   "data": "2026-12-22T10:30:00.000Z",
    "tema": "Boi gordo",
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2429885e5fd.jpg",
    "resumo": "Fazenda no oeste baiano recebe bonificação de R$ 188,36 por animal e garante quase R$ 10 mil em receita adicional com o abate de 53 novilhas, reforçando o potencial econômico do cruzamento industrial.",
@@ -458,6 +461,16 @@
    "prev": 2
   },
   {
+   "t": "El Niño: desastres causam prejuízo de R$ 11,8 bilhões à agropecuária em cinco meses",
+   "fonte": "Rádio Tropical FM 99.1",
+   "link": "https://brasil61.com/n/el-nino-desastres-causam-prejuizo-de-r-11-8-bilhoes-a-agropecuaria-em-cinco-meses-pagr266722",
+   "data": "2026-12-21T18:20:00.000Z",
+   "tema": "Mercado",
+   "img": "https://cdn.brasil61.com/1KUYBmhxzTUegePfrXCuHQaF?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Agricultura perdeu R$ 8,3 bilhões e pecuária, R$ 3,5 bilhões entre julho e novembro; juntas, respondem por cerca de 88% das perdas privadas contabilizadas pela CNM",
+   "prev": 2
+  },
+  {
    "t": "Crédito restrito e enxofre caro marcam mercado de fertilizantes em 2026 e deixam desafios para 2027",
    "fonte": "Notícias Agrícolas",
    "link": "https://www.noticiasagricolas.com.br/videos/agronegocio/433400-credito-restrito-e-enxofre-caro-marcam-mercado-de-fertilizantes-em-2026-e-deixam-desafios-para-2027.html",
@@ -465,16 +478,6 @@
    "tema": "Insumos",
    "img": "",
    "resumo": ""
-  },
-  {
-   "t": "Você sabe o custo da arroba produzida?",
-   "fonte": "Farmnews",
-   "link": "https://www.farmnews.com.br/gestao/voce-sabe-o-custo-da-arroba-produzida/",
-   "data": "2026-12-21T18:01:52.000Z",
-   "tema": "Boi gordo",
-   "resumo": "Quanto custa manter um animal por mês na sua propriedade? Qual o custo da arroba produzida? Qual atividade está consumindo a maior parte dos seus recursos financeiros? Se você não sabe responder essas perguntas, sua margem de lucro pode estar desaparecendo dentro da fazenda Controlar os custos…",
-   "img": "",
-   "prev": 2
   },
   {
    "t": "Preço do leite cai ao produtor",
@@ -536,46 +539,6 @@
    "prev": 2
   },
   {
-   "t": "Volatilidade no mercado futuro boi gordo: o que os dados de dezembro mostram?",
-   "fonte": "Farmnews",
-   "link": "https://farmnews.com.br/mercado/volatilidade-no-mercado-futuro-boi-gordo-o-que-os-dados-de-dezembro-mostram/",
-   "data": "2026-12-21T11:44:59.000Z",
-   "tema": "Boi gordo",
-   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/modelo-52.jpg",
-   "resumo": "A volatilidade no mercado futuro do boi gordo mede o quanto o preço de um contrato futuro pode oscilar. Acesse e saiba mais!",
-   "prev": 2
-  },
-  {
-   "t": "Enxofre cai 50% e ainda assim fertilizantes seguem caros no Brasil",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/economia/id-755099/enxofre_cai_50_e_ainda_assim_fertilizantes_seguem_caros_no_brasil",
-   "data": "2026-12-21T10:30:44.000Z",
-   "tema": "Insumos",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/755099.webp",
-   "resumo": "O preço do enxofre caiu cerca de 50% desde julho, mas essa queda não se refletiu em preços menores dos fertilizantes fosfatados no Brasil....",
-   "prev": 2
-  },
-  {
-   "t": "Queda no preço do leite e alta de insumos desafiam produtores do Paraná",
-   "fonte": "Agora Litoral",
-   "link": "https://agoralitoral.com.br/2026/12/21/leite-mais-barato-e-racao-mais-cara-cenario-desafia-produtores-do-parana/",
-   "data": "2026-12-21T09:00:53.000Z",
-   "tema": "Leite",
-   "img": "https://agoralitoral.com.br/wp-content/uploads/2026/12/leite-mais-barato-e-racao-mais-cara-cenario-desafia-produtores-do-parana-1797843637.jpg",
-   "resumo": "Pecuaristas enfrentam despesas acima da inflação enquanto o valor pago pelo litro do produto recua no estado paranaense.",
-   "prev": 2
-  },
-  {
-   "t": "El Niño: desastres causam prejuízo de R$ 11,8 bilhões à agropecuária em cinco meses",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/el-nino-desastres-causam-prejuizo-de-r-11-8-bilhoes-a-agropecuaria-em-cinco-meses-pagr266722",
-   "data": "2026-12-21T08:00:00.000Z",
-   "tema": "Mercado",
-   "img": "https://cdn.brasil61.com/1KUYBmhxzTUegePfrXCuHQaF?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Agricultura perdeu R$ 8,3 bilhões e pecuária, R$ 3,5 bilhões entre julho e novembro; juntas, respondem por cerca de 88% das perdas privadas contabilizadas pela CNM",
-   "prev": 2
-  },
-  {
    "t": "Importação de Soja Brasileira Pela China Recua 35% em Novembro",
    "fonte": "Forbes Agro",
    "link": "https://forbes.com.br/forbes-agro/2026/12/importacao-de-soja-brasileira-pela-china-recua-35-em-novembro/",
@@ -583,6 +546,16 @@
    "tema": "Grãos",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. No acumulado de janeiro a novembro, embarques brasileiros somam 76,27 milhões de toneladas, queda de 0,5% na comparação anual",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_soja_vagens_plantacao_REUTERS_21.12.2026-1200x675.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Suzano Reduz Investimento para R$10 Bi em 2027",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/suzano-reduz-investimento-para-r10-bi-em-2027/",
+   "data": "2026-12-18T14:22:46.000Z",
+   "tema": "Mercado",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. A companhia afirmou que a projeção de investimento se baseia em um câmbio médio de R$5,45 por dólar",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_suzano_fachada_industria_16.12.2026-1200x675.jpg",
    "prev": 2
   }
  ],

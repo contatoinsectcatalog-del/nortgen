@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T05:57:34.646Z",
+ "atualizado": "2026-12-24T13:44:22.520Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -9,7 +9,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcmbSgSpK0dQhw3IBaBGo-g"
+   "recentes": [
+    {
+     "v": "sD7kvy3fN3A",
+     "t": "| M&C – 24/12/26",
+     "d": "2026-12-24T12:33:22+00:00"
+    },
+    {
+     "v": "aKk87rarIUI",
+     "t": "Chuvas intensas no Sul e nova onda de calor marcam a previsão do tempo no Brasil",
+     "d": "2026-12-23T23:30:27+00:00"
+    },
+    {
+     "v": "nZdylDfLsSw",
+     "t": "Energia solar alcança 80 GW no Brasil; algodão e café também movimentam o mercado",
+     "d": "2026-12-23T23:22:39+00:00"
+    },
+    {
+     "v": "lg6Zevx2J-A",
+     "t": "Chuvas deixam dois mortos e 42 municípios em emergência em Mato Grosso do Sul",
+     "d": "2026-12-23T23:21:08+00:00"
+    },
+    {
+     "v": "It9LN4wdhTs",
+     "t": "Lula anuncia novos ministros e Daoud questiona tamanho do governo e desafios da nova gestão",
+     "d": "2026-12-23T23:20:31+00:00"
+    },
+    {
+     "v": "R-m_4kQCXEo",
+     "t": "Abrafrigo alerta que reforma tributária pode sufocar frigoríficos menores",
+     "d": "2026-12-23T23:20:04+00:00"
+    }
+   ]
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -19,7 +50,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCg7OGZm5onXJ-RDeGW6c7YQ"
+   "recentes": [
+    {
+     "v": "dgnsfupfgNI",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 24/12/2026",
+     "d": "2026-12-16T14:19:29+00:00"
+    },
+    {
+     "v": "KV_tQ9H5a-s",
+     "t": "Íntegra Jornal Terraviva 1ª edição - 23/12/2026",
+     "d": "2026-12-23T21:27:46+00:00"
+    },
+    {
+     "v": "B6zZlZ8NHSA",
+     "t": "EUDR: novas regras da União Europeia exigem rastreabilidade do agro brasileiro",
+     "d": "2026-12-23T21:27:12+00:00"
+    },
+    {
+     "v": "iqAKxiZECZs",
+     "t": "Mercadão de São Paulo: frutas da estação e compras de Natal movimentam o mercado",
+     "d": "2026-12-23T21:26:50+00:00"
+    },
+    {
+     "v": "VWj5i43ZZ7I",
+     "t": "Fazenda no interior de São Paulo se especializou na criação de touro simental",
+     "d": "2026-12-23T21:26:27+00:00"
+    },
+    {
+     "v": "YzZo2sSAox4",
+     "t": "Preparação para o Natal: Mercadão de São Paulo registra movimento intenso",
+     "d": "2026-12-23T21:24:35+00:00"
+    }
+   ]
   },
   {
    "id": "UCTQ3gFTy-6jTITsWXsYuMnA",
@@ -29,7 +91,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCTQ3gFTy-6jTITsWXsYuMnA"
+   "recentes": [
+    {
+     "v": "HTs0Ovfcsvg",
+     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
+     "d": "2026-12-23T04:01:33+00:00"
+    },
+    {
+     "v": "MFgrl0NPnu8",
+     "t": "22/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
+     "d": "2026-12-23T01:47:14+00:00"
+    },
+    {
+     "v": "2oj-u_m5OJQ",
+     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-22T06:02:45+00:00"
+    },
+    {
+     "v": "MG1va91eLo4",
+     "t": "21/12/2026 - MASSA LEILÕES AO VIVO em JOSÉ BONIFÁCIO/SP | LEILÃO DE GADO",
+     "d": "2026-12-22T01:46:33+00:00"
+    },
+    {
+     "v": "U3-slzQv0LI",
+     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-20T06:50:40+00:00"
+    },
+    {
+     "v": "lx56FgWXmKw",
+     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
+     "d": "2026-12-19T01:39:00+00:00"
+    }
+   ]
   },
   {
    "id": "UCumKvcgpO2MCQ45pi-fXf_g",
@@ -39,7 +132,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCumKvcgpO2MCQ45pi-fXf_g"
+   "recentes": [
+    {
+     "v": "QFjHU9sNh8o",
+     "t": "Agricultura BR 3ª Edição | 23/12/2026",
+     "d": "2026-12-24T07:28:43+00:00"
+    },
+    {
+     "v": "6qaZN8xol50",
+     "t": "Soja pressionada pelo seca no norte e chuvas em MS afetam áreas de produção | AGRBR2 23/12/2026",
+     "d": "2026-12-24T04:42:53+00:00"
+    },
+    {
+     "v": "IdcCk_DJZGo",
+     "t": "Temporais continuam no Sul, enquanto onda de calor eleva temperaturas pelo Brasil | 24/12/2026",
+     "d": "2026-12-24T04:00:37+00:00"
+    },
+    {
+     "v": "1uoP4pTUoqk",
+     "t": "Canal do Boi News | 23/12/2026",
+     "d": "2026-12-24T03:20:36+00:00"
+    },
+    {
+     "v": "xm60G0z5on8",
+     "t": "Bom Dia Produtor | 23/12/2026",
+     "d": "2026-12-24T00:50:35+00:00"
+    },
+    {
+     "v": "Rje9HUIbJrU",
+     "t": "Mais Pecuária | 23/12/2026",
+     "d": "2026-12-23T22:39:41+00:00"
+    }
+   ]
   }
  ]
 }
