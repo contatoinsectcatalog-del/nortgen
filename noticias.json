@@ -1,23 +1,24 @@
 {
- "atualizado": "2026-12-24T19:57:32.545Z",
+ "atualizado": "2026-12-25T00:10:37.985Z",
  "itens": [
+  {
+   "t": "Arroba do boi gordo permanece em R$ 400 em Feira de Santana com mercado interno retraído",
+   "fonte": "Grupo Lomes de Comunicação",
+   "link": "https://glomes.com.br/arroba-do-boi-gordo-permanece-em-r-400-em-feira-de-santana-com-mercado-interno-retraido/",
+   "data": "2026-12-24T21:16:00.000Z",
+   "tema": "Boi gordo",
+   "img": "https://glomes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-08.15.50.jpeg",
+   "resumo": "O preço da arroba do boi gordo permanece em R$ 400 nesta semana, em Feira de Santana, segundo levantamento da Cooperfeira.",
+   "prev": 2
+  },
   {
    "t": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
    "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-3/",
-   "data": "2026-12-24T19:37:26.000Z",
+   "link": "https://www.canalrural.com.br/economia/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-7/",
+   "data": "2026-12-24T21:12:32.000Z",
    "tema": "Mercado",
    "resumo": "Relatório do USDA também mostra alta no volume transportado por barcaças e avanço nos embarques pelos terminais do Golfo.",
-   "img": ""
-  },
-  {
-   "t": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/",
-   "data": "2026-12-24T17:01:00.000Z",
-   "tema": "Mercado",
-   "resumo": "Novo valor foi publicado no Diário Oficial dessa quarta-feira (23)",
-   "img": "https://www.canalrural.com.br/agenciabrasil.ebc.com.br/ebc.png?id=1713319&o=node",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/12/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro.png",
    "prev": 2
   },
   {
@@ -293,6 +294,26 @@
    "prev": 2
   },
   {
+   "t": "Preços do painço sobem na Índia, 23 dez 2026: EUR 0.565/kg FCA",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-painco-firmam-na-india-com-alta-da-demanda-para-racao",
+   "data": "2026-12-23T07:15:18.000Z",
+   "tema": "Mercado",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/a3298d83-48c6-4cd5-4112-466741118a00/og",
+   "resumo": "Preços do painço firmam com o salto do uso de bajra em rações na Índia; cotações da UE e do Mar Negro sustentadas; EUR 0.565/kg FCA atual apoia uma visão estável e levemente altista no curto prazo.",
+   "prev": 2
+  },
+  {
+   "t": "Preços do milho estáveis na Europa e Mar Negro, 23 Dec 2026",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milho-estaveis-enquanto-o-sri-lanka-avalia-intervencoes-no-mercado-de-racoes",
+   "data": "2026-12-23T06:46:08.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/aebbf4c6-d5c0-40a3-3d3e-fae19380e600/og",
+   "resumo": "O milho para ração permanece em EUR 0.272/kg EXW na Alemanha enquanto o Sri Lanka avalia medidas para aliviar a oferta apertada; o risco político domina as perspectivas de curto prazo.",
+   "prev": 2
+  },
+  {
    "t": "Preço do milho cai com demanda fraca e negociações devem parar até janeiro",
    "fonte": "Rádio Itatiaia",
    "link": "https://www.itatiaia.com.br/agro/preco-do-milho-cai-com-demanda-fraca-e-negociacoes-devem-parar-ate-janeiro/",
@@ -411,16 +432,6 @@
    "prev": 2
   },
   {
-   "t": "Como R$ 46 mil viraram R$ 4,7 bi: a operação que está na mira da CVM",
-   "fonte": "VEJA",
-   "link": "https://veja.abril.com.br/economia/como-r-46-mil-viraram-r-47-bi-a-operacao-que-esta-na-mira-da-cvm/",
-   "data": "2026-12-22T15:00:34.000Z",
-   "tema": "Insumos",
-   "img": "https://veja.abril.com.br/wp-content/uploads/2026/03/CVM-COMISSAO-DE-VALORES-MOBILIARIOS.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-   "resumo": "Documentos da autarquia detalham aumento de capital da Ybyrá Capital realizado com 1,6 milhão de toneladas de fertilizantes",
-   "prev": 2
-  },
-  {
    "t": "Soja sobe até R$ 1 por saca no Sul e no Centro-Oeste, e Chicago realiza lucros após alta de quase 2%",
    "fonte": "Portal do Agronegócio",
    "link": "https://www.portaldoagronegocio.com.br/agricultura/soja/noticias/soja-sobe-ate-r-1-por-saca-no-sul-e-no-centro-oeste-e-chicago-realiza-lucros-apos-alta-de-quase-2",
@@ -479,9 +490,9 @@
   },
   {
    "t": "Senepol alcança R$ 410 por arroba na Bahia e amplia rentabilidade com carne bovina premium",
-   "fonte": "Portal do Agronegócio",
+   "fonte": "notícia infoco",
    "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/senepol-alcanca-r-410-por-arroba-na-bahia-e-amplia-rentabilidade-com-carne-bovina-premium",
-   "data": "2026-12-22T10:30:00.000Z",
+   "data": "2026-12-22T11:33:37.000Z",
    "tema": "Boi gordo",
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2429885e5fd.jpg",
    "resumo": "Fazenda no oeste baiano recebe bonificação de R$ 188,36 por animal e garante quase R$ 10 mil em receita adicional com o abate de 53 novilhas, reforçando o potencial econômico do cruzamento industrial.",
@@ -496,15 +507,6 @@
    "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/b35f0a77-120c-4caa-8e7b-923061488e00/og",
    "resumo": "Futuros de aveia sobem levemente, enquanto a aveia para ração fica perto de EUR 0.225/kg EXW na Alemanha e EUR 0.20/kg FCA na Ucrânia, com estoques equilibrados e perspectiva de curto prazo estável.",
    "prev": 2
-  },
-  {
-   "t": "Perspectivas para os preços da arroba do boi gordo em 2027",
-   "fonte": "SBA1",
-   "link": "https://sba1.com/noticias/noticia/87119/Perspectivas-para-os-precos-da-arroba-do-boi-gordo-em-2027",
-   "data": "2026-12-22T08:19:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Preços do milho firmes na Índia, 22 dez 2026: EUR 1.319/kg FOB",
@@ -537,16 +539,6 @@
    "prev": 2
   },
   {
-   "t": "Preço da soja registra quarta alta consecutiva em Chicago",
-   "fonte": "Globo Rural",
-   "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/preco-da-soja-registra-quarta-alta-consecutiva-em-chicago.ghtml",
-   "data": "2026-12-21T20:45:35.000Z",
-   "tema": "Grãos",
-   "img": "https://s2-globorural.glbimg.com/xjuOeSW61NBdBCq-_V0hoQf_cRc=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2024/8/H/QZDxouQxOSXaXt0MsXDA/gettyimages-473293184.jpg",
-   "resumo": "Mercado monitora condições de clima no Brasil e possível aumento da demanda por farelo nos EUA",
-   "prev": 2
-  },
-  {
    "t": "Cacau em Londres Atinge Maior Cotação em Três Meses e Meio; Açúcar Recua",
    "fonte": "Forbes Agro",
    "link": "https://forbes.com.br/forbes-agro/2026/12/cacau-em-londres-atinge-maior-cotacao-em-tres-meses-e-meio-acucar-recua/",
@@ -557,16 +549,6 @@
    "prev": 2
   },
   {
-   "t": "Supermercados, reservas de petróleo e até ração: as 20 famílias de bilionários com R$ 14,3 trilhões de fortuna; valor é maior que o PIB do Brasil",
-   "fonte": "ND Mais",
-   "link": "https://ndmais.com.br/economia/20-familias-bilionarias-fortuna-14-3-trilhoes-maior-pib-brasil/",
-   "data": "2026-12-21T20:06:19.000Z",
-   "tema": "Insumos",
-   "img": "https://static.ndmais.com.br/2026/12/familia-walmart-mais-rica-do-mundo-1200x675.jpg",
-   "resumo": "Grupo de parentes que ocupa o primeiro lugar do ranking acumula, de forma individual, R$ 3,17 trilhões",
-   "prev": 2
-  },
-  {
    "t": "Importação de Soja Brasileira Pela China Recua 35% em Novembro",
    "fonte": "Forbes Agro",
    "link": "https://forbes.com.br/forbes-agro/2026/12/importacao-de-soja-brasileira-pela-china-recua-35-em-novembro/",
@@ -574,6 +556,16 @@
    "tema": "Grãos",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. No acumulado de janeiro a novembro, embarques brasileiros somam 76,27 milhões de toneladas, queda de 0,5% na comparação anual",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_soja_vagens_plantacao_REUTERS_21.12.2026-1200x675.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Suzano Reduz Investimento para R$10 Bi em 2027",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/suzano-reduz-investimento-para-r10-bi-em-2027/",
+   "data": "2026-12-18T14:22:46.000Z",
+   "tema": "Mercado",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. A companhia afirmou que a projeção de investimento se baseia em um câmbio médio de R$5,45 por dólar",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_suzano_fachada_industria_16.12.2026-1200x675.jpg",
    "prev": 2
   }
  ],
