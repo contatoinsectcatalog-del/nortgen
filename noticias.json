@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-25T05:53:46.333Z",
+ "atualizado": "2026-12-25T13:37:52.981Z",
  "itens": [
+  {
+   "t": "Agro Brasileiro Abre 212 Mercados para 62 Destinos em 2026",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/agro-brasileiro-abre-212-mercados-para-62-destinos-em-2026/",
+   "data": "2026-12-25T08:00:00.000Z",
+   "tema": "Insumos",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com exportações acumuladas até novembro de US$ 164,6 bilhões, a expansão comercial alcança cinco continentes e inclui genética bovina, carnes, frutas e insumos para alimentação animal",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_abertura_mercados_grafico1_25.12.2026-768x432.jpeg",
+   "prev": 2
+  },
   {
    "t": "Arroba do boi gordo permanece em R$ 400 em Feira de Santana com mercado interno retraído",
    "fonte": "Grupo Lomes de Comunicação",
@@ -12,13 +22,13 @@
    "prev": 2
   },
   {
-   "t": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-7/",
-   "data": "2026-12-24T21:12:32.000Z",
+   "t": "Preços da aveia estáveis na Ucrânia, 24 dez 2026: EUR 0.2/kg FCA",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-da-aveia-estaveis-na-ucrania-com-demanda-local-superando-exportacoes-fracas",
+   "data": "2026-12-24T10:50:18.000Z",
    "tema": "Mercado",
-   "resumo": "Relatório do USDA também mostra alta no volume transportado por barcaças e avanço nos embarques pelos terminais do Golfo.",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/12/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro.png",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/24e53c0b-4470-4f28-1782-7f4db2659100/og",
+   "resumo": "Preços da aveia na Ucrânia a EUR 0.2/kg FCA permanecem estáveis, com a forte demanda local e o processamento de flocos compensando o fraco interesse exportador; perspectiva lateral no curto prazo.",
    "prev": 2
   },
   {
@@ -52,13 +62,13 @@
    "prev": 2
   },
   {
-   "t": "Soja tem nova queda em Paranaguá e já é negociada a R$ 160 a saca",
-   "fonte": "Globo Rural",
-   "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-tem-nova-queda-em-paranagua-e-ja-e-negociada-a-r-160-a-saca.ghtml",
-   "data": "2026-12-24T09:46:00.000Z",
-   "tema": "Grãos",
-   "img": "https://s2-globorural.glbimg.com/x9SghNxeWsURMro1nAKFnCW_Feo=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2025/8/Y/jtpCKtRZak6DgIRkSFOw/globor-07-1-.jpg",
-   "resumo": "Após baixas recentes, indicador Cepea acumula recuo de quase 3% neste mês",
+   "t": "Preços da cevada caem na Jordânia, 24 dez 2026",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-da-cevada-recuam-apos-licitacao-da-jordania-reduzir-referencia-para-oferta-do-mar-negro",
+   "data": "2026-12-24T09:05:03.000Z",
+   "tema": "Mercado",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/c7ecce9c-3351-460f-1fe5-21686bf6d600/og",
+   "resumo": "Os preços da cevada caem na última licitação da Jordânia, enquanto a ampla oferta global para ração e as perspectivas de exportação do Mar Negro pressionam os valores, mantendo uma perspectiva baixista de curto prazo.",
    "prev": 2
   },
   {
@@ -69,6 +79,26 @@
    "tema": "Reposição",
    "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1798056512_Card_Cotacoes_site_660x360.png",
    "resumo": "Na comparação mês a mês, houve alta para o mercado de reposição.",
+   "prev": 2
+  },
+  {
+   "t": "Preços do milho estáveis na Índia, 24 Dec 2026: EUR 0.272/kg EXW",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milho-estaveis-na-india-com-sinais-de-demanda-de-possivel-recuperacao",
+   "data": "2026-12-24T07:22:04.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/80d293b7-b75a-4450-1e38-6d4357fa8b00/og",
+   "resumo": "O milho é negociado estável em torno de EUR 0.272/kg EXW na Alemanha, enquanto o milho indiano se mantém perto das máximas recentes, com oferta restrita e forte demanda de ração e etanol limitando a queda no curto prazo.",
+   "prev": 2
+  },
+  {
+   "t": "Preços do trigo recuam na Índia, 24 dez 2026: EUR 0.238/kg EXW",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-trigo-recuam-na-india-com-estoques-governamentais-limitando-altas",
+   "data": "2026-12-24T07:21:10.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/4f61bbd9-bcee-4e70-21f4-c7a6538cad00/og",
+   "resumo": "Os preços do trigo na Índia recuam ligeiramente, pois os moinhos compram apenas para necessidades próximas e os amplos estoques governamentais limitam as altas. EUR 0.238/kg EXW; perspectiva de curto prazo predominantemente lateralizada.",
    "prev": 2
   },
   {
@@ -118,6 +148,16 @@
    "tema": "Grãos",
    "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F0dfeb162-72a7-4c92-962e-bbdd423d8ffa.webp&w=1200&q=75",
    "resumo": "A saca de soja fechou 2026 no maior valor em reais desde 2023, puxada pelo dólar. O milho termina o ano abaixo do preço de janeiro.",
+   "prev": 2
+  },
+  {
+   "t": "Boi gordo bate recorde real em 2026 com restrição de oferta; reposição sobe mais de 16%",
+   "fonte": "Rádio Itatiaia",
+   "link": "https://www.itatiaia.com.br/agro/boi-gordo-bate-recorde-real-em-2026-com-restricao-de-oferta-reposicao-sobe-mais-de-16/",
+   "data": "2026-12-23T17:46:13.000Z",
+   "tema": "Reposição",
+   "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/IMAGENS-PORTAL-ITATIAIA-2026-10-22T154209.505.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+   "resumo": "Balanço do ano do Cepea mostra que média do indicador paulista atingiu R$ 394,55 a arroba em novembro, maior patamar desde 1994; nas exportações, queda nas compras da China foi compensada por avanço de mercados como EUA e Indonésia",
    "prev": 2
   },
   {
@@ -199,15 +239,6 @@
    "prev": 2
   },
   {
-   "t": "Soja ensaia recuperação em Chicago após cair 2,14%, enquanto preços chegam a R$ 167 por saca nos portos brasileiros",
-   "fonte": "Estação Livre MT",
-   "link": "https://estacaolivremt.com.br/soja-ensaia-recuperacao-em-chicago-apos-cair-214-enquanto-precos-chegam-a-r-167-por-saca-nos-portos-brasileiros/",
-   "data": "2026-12-23T14:38:00.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Ocupação dos confinamentos cai para 58% em dezembro e sinaliza menor oferta de boi gordo no início de 2027",
    "fonte": "Notícias Agrícolas",
    "link": "https://www.noticiasagricolas.com.br/noticias/boi/433528-ocupacao-dos-confinamentos-cai-para-58-em-dezembro-e-sinaliza-menor-oferta-de-boi-gordo-no-inicio-de-2027.html",
@@ -264,6 +295,15 @@
    "resumo": ""
   },
   {
+   "t": "Com oferta restrita, preços do boi gordo atingem recordes em 2026",
+   "fonte": "CompreRural",
+   "link": "https://www.comprerural.com/com-oferta-restrita-precos-do-boi-gordo-atingem-recordes-em-2026/",
+   "data": "2026-12-23T11:50:05.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Preço do bezerro foi histórico em 2026 e o que esperar de 2027?",
    "fonte": "Farmnews",
    "link": "https://farmnews.com.br/mercado/preco-do-bezerro-foi-historico-em-2026-e-o-que-esperar-de-2027/",
@@ -304,6 +344,16 @@
    "prev": 2
   },
   {
+   "t": "Preços do milho estáveis na Índia e UE, 23 Dec 2026",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milho-estaveis-apesar-da-menor-producao-indiana-de-kharif-e-das-perdas-por-seca-na-ue",
+   "data": "2026-12-23T07:16:57.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/61841754-99cc-47a0-602f-7c87967fa400/og",
+   "resumo": "Os preços do milho nos principais mercados permanecem estáveis, enquanto a menor safra kharif da Índia e a seca na UE apertam a oferta, mas o maior plantio de rabi e os estoques globais limitam a alta no curto prazo.",
+   "prev": 2
+  },
+  {
    "t": "Preços do painço sobem na Índia, 23 dez 2026: EUR 0.565/kg FCA",
    "fonte": "CMB News",
    "link": "https://commodity-board.com/precos-do-painco-firmam-na-india-com-alta-da-demanda-para-racao",
@@ -311,16 +361,6 @@
    "tema": "Mercado",
    "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/a3298d83-48c6-4cd5-4112-466741118a00/og",
    "resumo": "Preços do painço firmam com o salto do uso de bajra em rações na Índia; cotações da UE e do Mar Negro sustentadas; EUR 0.565/kg FCA atual apoia uma visão estável e levemente altista no curto prazo.",
-   "prev": 2
-  },
-  {
-   "t": "Preços do milho estáveis na Europa e Mar Negro, 23 Dec 2026",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milho-estaveis-enquanto-o-sri-lanka-avalia-intervencoes-no-mercado-de-racoes",
-   "data": "2026-12-23T06:46:08.000Z",
-   "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/aebbf4c6-d5c0-40a3-3d3e-fae19380e600/og",
-   "resumo": "O milho para ração permanece em EUR 0.272/kg EXW na Alemanha enquanto o Sri Lanka avalia medidas para aliviar a oferta apertada; o risco político domina as perspectivas de curto prazo.",
    "prev": 2
   },
   {
@@ -393,6 +433,15 @@
    "resumo": ""
   },
   {
+   "t": "Adulteração de fertilizantes causa prejuízo de R$ 35 milhões entre 2021 e 2025, aponta Anda",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/agronegocio/adulteracao-de-fertilizantes-causa-prejuizo-de-r-35-milhoes-entre-2021-e-2025-aponta-anda/",
+   "data": "2026-12-22T17:52:09.000Z",
+   "tema": "Insumos",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Preço do boi gordo deve continuar em alta e pecuaristas ficam atentos aos custos",
    "fonte": "bra1.com.br",
    "link": "https://www.bra1.com.br/agronegocio/id-756916/preco_do_boi_gordo_deve_continuar_em_alta_e_pecuaristas_ficam_atentos_aos_custos",
@@ -443,6 +492,25 @@
    "prev": 2
   },
   {
+   "t": "Preço do enxofre cai quase 50%, mas fertilizantes seguem caros e pressionam custos da safra 2027/28",
+   "fonte": "MINUTO MT",
+   "link": "https://www.portaldoagronegocio.com.br/agroindustria/adubos-e-fertilizantes/noticias/preco-do-enxofre-cai-quase-50-mas-fertilizantes-seguem-caros-e-pressionam-custos-da-safra-2027-28",
+   "data": "2026-12-22T14:35:02.000Z",
+   "tema": "Insumos",
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b29888977d4e.jpg",
+   "resumo": "MAP permanece cotado a US$ 838 por tonelada nos portos brasileiros e supera R$ 6 mil em Mato Grosso; restrições na oferta mundial, redução das exportações chinesas e oscilações do dólar dificultam o barateamento dos insumos agrícolas.",
+   "prev": 2
+  },
+  {
+   "t": "Calmaria prevalece no mercado do boi gordo em SP, informa a Scot",
+   "fonte": "Portal DBO",
+   "link": "https://portaldbo.com.br/calmaria-predomina-no-mercado-do-boi-gordo-em-sp-informa-a-scot/",
+   "data": "2026-12-22T14:31:09.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Soja sobe até R$ 1 por saca no Sul e no Centro-Oeste, e Chicago realiza lucros após alta de quase 2%",
    "fonte": "Portal do Agronegócio",
    "link": "https://www.portaldoagronegocio.com.br/agricultura/soja/noticias/soja-sobe-ate-r-1-por-saca-no-sul-e-no-centro-oeste-e-chicago-realiza-lucros-apos-alta-de-quase-2",
@@ -468,63 +536,6 @@
    "link": "https://www.noticiasagricolas.com.br/noticias/soja/433465-dolar-impulsiona-preco-da-soja-no-brasil-em-2026.html",
    "data": "2026-12-22T14:00:52.000Z",
    "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Peru brasileiro ocupa a 4ª posição no comércio mundial e rende R$ 1,21 bilhão",
-   "fonte": "MINUTO MT",
-   "link": "https://minutomt.com.br/agro/peru-brasileiro-ocupa-a-4a-posicao-no-comercio-mundial-e-rende-r-121-bilhao/",
-   "data": "2026-12-22T13:04:38.000Z",
-   "tema": "Mercado",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Syngenta Seeds lança milho hiperprecoce NK301 VIP3 para grãos e silagem",
-   "fonte": "MINUTO MT",
-   "link": "https://minutomt.com.br/agro/syngenta-seeds-lanca-milho-hiperprecoce-nk301-vip3-para-graos-e-silagem/",
-   "data": "2026-12-22T13:04:38.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preço do enxofre cai quase 50%, mas fertilizantes seguem caros e pressionam custos da safra 2027/28",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://www.portaldoagronegocio.com.br/agroindustria/adubos-e-fertilizantes/noticias/preco-do-enxofre-cai-quase-50-mas-fertilizantes-seguem-caros-e-pressionam-custos-da-safra-2027-28",
-   "data": "2026-12-22T11:40:00.000Z",
-   "tema": "Insumos",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b29888977d4e.jpg",
-   "resumo": "MAP permanece cotado a US$ 838 por tonelada nos portos brasileiros e supera R$ 6 mil em Mato Grosso; restrições na oferta mundial, redução das exportações chinesas e oscilações do dólar dificultam o barateamento dos insumos agrícolas.",
-   "prev": 2
-  },
-  {
-   "t": "Senepol alcança R$ 410 por arroba na Bahia e amplia rentabilidade com carne bovina premium",
-   "fonte": "notícia infoco",
-   "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/senepol-alcanca-r-410-por-arroba-na-bahia-e-amplia-rentabilidade-com-carne-bovina-premium",
-   "data": "2026-12-22T11:33:37.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2429885e5fd.jpg",
-   "resumo": "Fazenda no oeste baiano recebe bonificação de R$ 188,36 por animal e garante quase R$ 10 mil em receita adicional com o abate de 53 novilhas, reforçando o potencial econômico do cruzamento industrial.",
-   "prev": 2
-  },
-  {
-   "t": "Preços da aveia sobem na CBOT; Europa estável, 22 dez 2026",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-da-aveia-sobem-levemente-na-cbot-enquanto-o-mercado-fisico-de-racao-permanece-estavel",
-   "data": "2026-12-22T08:57:34.000Z",
-   "tema": "Mercado",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/b35f0a77-120c-4caa-8e7b-923061488e00/og",
-   "resumo": "Futuros de aveia sobem levemente, enquanto a aveia para ração fica perto de EUR 0.225/kg EXW na Alemanha e EUR 0.20/kg FCA na Ucrânia, com estoques equilibrados e perspectiva de curto prazo estável.",
-   "prev": 2
-  },
-  {
-   "t": "Perspectivas para os preços da arroba do boi gordo em 2027",
-   "fonte": "SBA1",
-   "link": "https://sba1.com/noticias/noticia/87119/Perspectivas-para-os-precos-da-arroba-do-boi-gordo-em-2027",
-   "data": "2026-12-22T08:19:00.000Z",
-   "tema": "Boi gordo",
    "img": "",
    "resumo": ""
   },
