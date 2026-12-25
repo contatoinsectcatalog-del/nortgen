@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T00:10:37.985Z",
+ "atualizado": "2026-12-25T05:53:46.333Z",
  "itens": [
   {
    "t": "Arroba do boi gordo permanece em R$ 400 em Feira de Santana com mercado interno retraído",
@@ -49,6 +49,16 @@
    "tema": "Grãos",
    "img": "https://images.boca.com.br/upload/imagens-resizes/42b5de2f33136061aa496a8a7e4e8a3f_858x483.jpg",
    "resumo": "Indicador Cepea/Esalq registra baixa de 1,48%, atingindo R$ 160,64 a saca.",
+   "prev": 2
+  },
+  {
+   "t": "Soja tem nova queda em Paranaguá e já é negociada a R$ 160 a saca",
+   "fonte": "Globo Rural",
+   "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-tem-nova-queda-em-paranagua-e-ja-e-negociada-a-r-160-a-saca.ghtml",
+   "data": "2026-12-24T09:46:00.000Z",
+   "tema": "Grãos",
+   "img": "https://s2-globorural.glbimg.com/x9SghNxeWsURMro1nAKFnCW_Feo=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2025/8/Y/jtpCKtRZak6DgIRkSFOw/globor-07-1-.jpg",
+   "resumo": "Após baixas recentes, indicador Cepea acumula recuo de quase 3% neste mês",
    "prev": 2
   },
   {
@@ -393,15 +403,6 @@
    "prev": 2
   },
   {
-   "t": "Pecuária de MT tem arroba recorde em 2026, mas reposição e custos mais elevados desafiam produtor em 2027",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433488-pecuaria-de-mt-tem-arroba-recorde-em-2026-mas-reposicao-e-custos-mais-elevados-desafiam-produtor-em-2027.amp.html",
-   "data": "2026-12-22T17:26:24.000Z",
-   "tema": "Reposição",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Boi gordo pode seguir valorizado",
    "fonte": "Agrolink",
    "link": "https://www.agrolink.com.br/noticias/boi-gordo-pode-seguir-valorizado_522707.html",
@@ -429,6 +430,16 @@
    "tema": "Reposição",
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2a8c34a1606.jpg",
    "resumo": "Preço do boi gordo acumula queda de 0,88% no mês, enquanto boi magro sobe 2,13% e pressiona margens da recria e engorda; mercado futuro registra desvalorização de 3,25% na B3",
+   "prev": 2
+  },
+  {
+   "t": "Como R$ 46 mil viraram R$ 4,7 bi: a operação que está na mira da CVM",
+   "fonte": "VEJA",
+   "link": "https://veja.abril.com.br/economia/como-r-46-mil-viraram-r-47-bi-a-operacao-que-esta-na-mira-da-cvm/",
+   "data": "2026-12-22T15:00:34.000Z",
+   "tema": "Insumos",
+   "img": "https://veja.abril.com.br/wp-content/uploads/2026/03/CVM-COMISSAO-DE-VALORES-MOBILIARIOS.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+   "resumo": "Documentos da autarquia detalham aumento de capital da Ybyrá Capital realizado com 1,6 milhão de toneladas de fertilizantes",
    "prev": 2
   },
   {
@@ -509,34 +520,13 @@
    "prev": 2
   },
   {
-   "t": "Preços do milho firmes na Índia, 22 dez 2026: EUR 1.319/kg FOB",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milho-firmam-na-india-com-custos-da-materia-prima-pressionando-margens-do-etanol",
-   "data": "2026-12-22T05:36:21.000Z",
-   "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/a04eade3-8e9b-4ce3-76c2-e10690677700/og",
-   "resumo": "O milho na Índia é negociado a EUR 1.319/kg FOB, estável, mas sob pressão de alta à medida que os custos crescentes do milho reduzem as margens do etanol; a perspectiva de curto prazo é firme a ligeiramente mais alta.",
-   "prev": 2
-  },
-  {
-   "t": "Preço da soja recua no Brasil com pressão do mercado internacional",
-   "fonte": "Rádio Itatiaia",
-   "link": "https://www.itatiaia.com.br/agro/preco-da-soja-recua-no-brasil-com-pressao-do-mercado-internacional/",
-   "data": "2026-12-22T03:05:33.000Z",
-   "tema": "Grãos",
-   "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/1800px-X-1200px-14-1.png?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-   "resumo": "Queda das cotações externas, dos prêmios de exportação e do dólar frente ao real pressionou os valores no mercado brasileiro; expectativa de ampla oferta com a chegada da nova safra também reduziu o interesse dos compradores",
-   "prev": 2
-  },
-  {
-   "t": "Preços do boi gordo e do suíno vivo sobem em algumas praças; carcaça suína avança 2,63%",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/precos-do-boi-gordo-e-do-suino-vivo-sobem-em-algumas-pracas-carcaca-suina-avanca-2-63-pagr266728",
-   "data": "2026-12-22T00:40:00.000Z",
+   "t": "Perspectivas para os preços da arroba do boi gordo em 2027",
+   "fonte": "SBA1",
+   "link": "https://sba1.com/noticias/noticia/87119/Perspectivas-para-os-precos-da-arroba-do-boi-gordo-em-2027",
+   "data": "2026-12-22T08:19:00.000Z",
    "tema": "Boi gordo",
-   "img": "https://cdn.brasil61.com/W7cC7eCpk9MRomogmAWJPSfw?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Indicador do boi gordo registra alta diária de 0,27%, enquanto a carcaça suína especial chega a R$ 8,57 por quilo. Frango congelado apresenta leve recuo em São Paulo",
-   "prev": 2
+   "img": "",
+   "resumo": ""
   },
   {
    "t": "Cacau em Londres Atinge Maior Cotação em Três Meses e Meio; Açúcar Recua",
