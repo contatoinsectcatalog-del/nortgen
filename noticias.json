@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-25T19:47:25.669Z",
+ "atualizado": "2026-12-25T23:56:34.148Z",
  "itens": [
+  {
+   "t": "Festas impulsionam mercado de flores; produção exige até três anos",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/natal-e-ano-novo-impulsionam-mercado-de-flores-producao-exige-ate-tres-anos/",
+   "data": "2026-12-25T20:01:00.000Z",
+   "tema": "Mercado",
+   "resumo": "Tuias, antúrios e orquídeas estão entre as espécies mais procuradas nesta época; produtores esperam crescimento de até 3% em 2026",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/12/yellow-phalaenopsis-orchid-flower.jpg",
+   "prev": 2
+  },
   {
    "t": "El Niño: desastres causam prejuízo de R$ 11,8 bilhões à agropecuária em cinco meses",
    "fonte": "Gazeta de Toledo",
@@ -19,26 +29,6 @@
    "tema": "Grãos",
    "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/759234.webp",
    "resumo": "Na semana do Natal, a soja teve queda de 1,41% em Chicago e de 2,97% em Paranaguá....",
-   "prev": 2
-  },
-  {
-   "t": "Milho tem semana mista: cai em Chicago e avança na B3",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/milho/milho-tem-semana-mista-cai-em-chicago-e-avanca-na-b3/",
-   "data": "2026-12-25T13:43:21.000Z",
-   "tema": "Grãos",
-   "resumo": "Contrato março/27 recua 0,61% na bolsa americana, enquanto futuro na B3 avança 0,82% e indicador físico sobe para R$ 65,92 por saca",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/12/milho-em-graos.jpg",
-   "prev": 2
-  },
-  {
-   "t": "Soja cai em Chicago e em Paranaguá na semana do Natal",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/soja/soja-cai-em-chicago-e-em-paranagua-na-semana-do-natal/",
-   "data": "2026-12-25T13:37:41.000Z",
-   "tema": "Grãos",
-   "resumo": "Contrato março/27 recua 1,41% na bolsa americana entre 21 e 24 de dezembro; indicador no porto paranaense perde 2,97% até quarta-feira (23)",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/07/soybean-seeds-wooden-floor-hemp-sacks-food-nutrition-concept.jpg",
    "prev": 2
   },
   {
@@ -139,6 +129,16 @@
    "tema": "Reposição",
    "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1798056512_Card_Cotacoes_site_660x360.png",
    "resumo": "Na comparação mês a mês, houve alta para o mercado de reposição.",
+   "prev": 2
+  },
+  {
+   "t": "Preços do milho estáveis na Índia, 24 Dec 2026: EUR 0.272/kg EXW",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milho-estaveis-na-india-com-sinais-de-demanda-de-possivel-recuperacao",
+   "data": "2026-12-24T07:22:04.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/80d293b7-b75a-4450-1e38-6d4357fa8b00/og",
+   "resumo": "O milho é negociado estável em torno de EUR 0.272/kg EXW na Alemanha, enquanto o milho indiano se mantém perto das máximas recentes, com oferta restrita e forte demanda de ração e etanol limitando a queda no curto prazo.",
    "prev": 2
   },
   {
@@ -452,6 +452,16 @@
    "prev": 2
   },
   {
+   "t": "Guardar milho por 12 meses exige alta de 32% no preço",
+   "fonte": "Agrolink",
+   "link": "https://www.agrolink.com.br/noticias/guardar-milho-por-12-meses-exige-alta-de-32--no-preco_522728.html",
+   "data": "2026-12-23T05:15:00.000Z",
+   "tema": "Grãos",
+   "img": "https://www.agrolink.com.br/upload/imagens-resizes/f0b749daba5a4fc1a60b1842c376bbac_1200x630.jpg",
+   "resumo": "Manter o milho no armazém à espera de preços melhores tem um custo que muitas vezes passa despercebido na hora de decidir a venda. Além da armazenagem em si, entram na conta os juros do capital parado, a taxa de recepção e a perda de peso do grão ao longo dos meses. Por isso, a valorização…",
+   "prev": 2
+  },
+  {
    "t": "Preços do suíno vivo sobem em Minas Gerais; carcaça especial chega a R$ 8,62 por quilo",
    "fonte": "Brasil 61",
    "link": "https://brasil61.com/n/precos-do-suino-vivo-sobem-em-minas-gerais-carcaca-especial-chega-a-r-8-62-por-quilo-pagr266731",
@@ -462,53 +472,13 @@
    "prev": 2
   },
   {
-   "t": "Milho recua em Chicago após forte alta; em MT, Imea projeta produção de 54,28 milhões de toneladas",
-   "fonte": "Canal Diário",
-   "link": "https://canaldiario.com.br/noticia/milho-recua-em-chicago-apos-forte-alta-em-mt-imea-projeta-producao-de-54-28-milhoes-de-toneladas",
-   "data": "2026-12-22T22:59:14.000Z",
+   "t": "Preços da soja recuam no Paraná; trigo registra estabilidade no Rio Grande do Sul",
+   "fonte": "Brasil 61",
+   "link": "https://brasil61.com/n/precos-da-soja-recuam-no-parana-trigo-registra-estabilidade-no-rio-grande-do-sul-pagr266730",
+   "data": "2026-12-23T00:25:00.000Z",
    "tema": "Grãos",
-   "img": "https://canaldiario.com.br/media/8f4d2b58-9c6a-412b-bfb3-ad2aa85b3443.webp",
-   "resumo": "Contratos devolveram parte da alta de até 1,90% da véspera; no físico de MT, a saca segue entre R$ 45 e R$ 49, a menor faixa do país, e a estimativa do Imea é 6,47% menor que a da temporada anterior",
-   "prev": 2
-  },
-  {
-   "t": "Preço da soja hoje cai em Chicago com temor de corte da China",
-   "fonte": "TV Sim Brasil",
-   "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/22/preco-soja-cai-chicago-temor-corte-china",
-   "data": "2026-12-22T22:36:40.000Z",
-   "tema": "Grãos",
-   "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F22022a42-0647-4fac-ac0b-5e18b3af46ec.webp&w=1200&q=75",
-   "resumo": "A soja caiu um dia depois de a Câmara dos EUA aprovar por 331 a 0 uma lei de controle a chips; analistas temem que a China cancele pedidos de soja americana.",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo recua em dezembro, arroba fica em R$ 394,60 e alta da reposição reduz poder de compra do pecuarista",
-   "fonte": "MINUTO MT",
-   "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/boi-gordo-recua-em-dezembro-arroba-fica-em-r-394-60-e-alta-da-reposicao-reduz-poder-de-compra-do-pecuarista",
-   "data": "2026-12-22T22:18:35.000Z",
-   "tema": "Reposição",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2a8c34a1606.jpg",
-   "resumo": "Preço do boi gordo acumula queda de 0,88% no mês, enquanto boi magro sobe 2,13% e pressiona margens da recria e engorda; mercado futuro registra desvalorização de 3,25% na B3",
-   "prev": 2
-  },
-  {
-   "t": "Menor oferta de bovinos e exportações aquecidas favorecem o mercado do boi gordo para 2027",
-   "fonte": "Scot Consultoria",
-   "link": "https://www.scotconsultoria.com.br/noticias/scot-na-midia/61221/menor-oferta-de-bovinos-e-exportacoes-aquecidas-favorecem-o-mercado-do-boi-gordo-para-2027.htm",
-   "data": "2026-12-22T20:11:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.scotconsultoria.com.br/bancoImagensUP/Logo_Scot_Horizontal.jpg",
-   "resumo": "Após um ano de valorização da arroba em todas as praças monitoradas pela Scot Consultoria, a oferta restrita de bovinos e a demanda internacional sustentam as perspectivas positivas para a pecuária de corte.",
-   "prev": 2
-  },
-  {
-   "t": "Realização de lucros derruba preço da soja na bolsa de Chicago",
-   "fonte": "Globo Rural",
-   "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/realizacao-de-lucros-derruba-preco-da-soja-na-bolsa-de-chicago.ghtml",
-   "data": "2026-12-22T20:10:00.000Z",
-   "tema": "Grãos",
-   "img": "https://s2-globorural.glbimg.com/G3OE8vEjda-IJhekJDouxiYHb3Y=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/P/X/zABjDwROmd3YcIHukERg/soja-especial-lavoura-produtor-paulo-bertolini-parana-foto-divulgacao-05-2-.jpg",
-   "resumo": "Oleaginosa recuou no mercado internacional após uma sequência de quatro altas consecutivas",
+   "img": "https://cdn.brasil61.com/h7o5zTpAvbQMdum16QhTxyfm?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Saca da oleaginosa cai 1,52% no porto paranaense e 0,45% no indicador estadual. No mercado do trigo, cotação do Paraná apresenta leve baixa, enquanto a do Rio Grande do Sul permanece estável",
    "prev": 2
   },
   {
