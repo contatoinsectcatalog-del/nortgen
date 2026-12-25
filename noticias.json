@@ -1,6 +1,56 @@
 {
- "atualizado": "2026-12-25T13:37:52.981Z",
+ "atualizado": "2026-12-25T19:47:25.669Z",
  "itens": [
+  {
+   "t": "El Niño: desastres causam prejuízo de R$ 11,8 bilhões à agropecuária em cinco meses",
+   "fonte": "Gazeta de Toledo",
+   "link": "https://gazetadetoledo.com.br/el-nino-desastres-causam-prejuizo-de-r-118-bilhoes-a-agropecuaria-em-cinco-meses/",
+   "data": "2026-12-25T16:56:57.000Z",
+   "tema": "Mercado",
+   "img": "https://pub-a1ff4eb730404ecd886c71cfc20eda33.r2.dev/2026/12/agro.jpg",
+   "resumo": "Agricultura perdeu R$ 8,3 bilhões e pecuária, R$ 3,5 bilhões entre julho e novembro; juntas, respondem por cerca de 88% das perdas privadas contabilizadas pela CNM A agricultura e a pecuária brasileiras acumularam R$ 11,8 bilhões em prejuízos com desastres associados ao El Niño entre 1º de julho…",
+   "prev": 2
+  },
+  {
+   "t": "Preço da soja cai em Chicago e em Paranaguá na semana do Natal",
+   "fonte": "MT HOJE",
+   "link": "https://www.mthoje.com.br/geral/id-759234/preco_da_soja_cai_em_chicago_e_em_paranagua_na_semana_do_natal",
+   "data": "2026-12-25T14:11:47.000Z",
+   "tema": "Grãos",
+   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/759234.webp",
+   "resumo": "Na semana do Natal, a soja teve queda de 1,41% em Chicago e de 2,97% em Paranaguá....",
+   "prev": 2
+  },
+  {
+   "t": "Milho tem semana mista: cai em Chicago e avança na B3",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/milho/milho-tem-semana-mista-cai-em-chicago-e-avanca-na-b3/",
+   "data": "2026-12-25T13:43:21.000Z",
+   "tema": "Grãos",
+   "resumo": "Contrato março/27 recua 0,61% na bolsa americana, enquanto futuro na B3 avança 0,82% e indicador físico sobe para R$ 65,92 por saca",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/12/milho-em-graos.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Soja cai em Chicago e em Paranaguá na semana do Natal",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/soja/soja-cai-em-chicago-e-em-paranagua-na-semana-do-natal/",
+   "data": "2026-12-25T13:37:41.000Z",
+   "tema": "Grãos",
+   "resumo": "Contrato março/27 recua 1,41% na bolsa americana entre 21 e 24 de dezembro; indicador no porto paranaense perde 2,97% até quarta-feira (23)",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/07/soybean-seeds-wooden-floor-hemp-sacks-food-nutrition-concept.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Cotação do agro 25 de dezembro: boi, soja, milho e dólar",
+   "fonte": "Canal Diário",
+   "link": "https://canaldiario.com.br/noticia/cotacao-do-agro-25-de-dezembro-boi-soja-milho-e-dolar",
+   "data": "2026-12-25T10:05:00.000Z",
+   "tema": "Grãos",
+   "img": "https://canaldiario.com.br/media/ee451467-0d56-4e1a-ae40-4b94b08ce726.webp",
+   "resumo": "No feriado de Natal, valem os últimos fechamentos: boi a R$ 371,50/@ no Sudoeste de MT, soja a R$ 132,00 em Tangará da Serra e dólar PTAX a R$ 5,6779",
+   "prev": 2
+  },
   {
    "t": "Agro Brasileiro Abre 212 Mercados para 62 Destinos em 2026",
    "fonte": "Forbes Agro",
@@ -62,6 +112,16 @@
    "prev": 2
   },
   {
+   "t": "Soja tem nova queda em Paranaguá e já é negociada a R$ 160 a saca",
+   "fonte": "Globo Rural",
+   "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-tem-nova-queda-em-paranagua-e-ja-e-negociada-a-r-160-a-saca.ghtml",
+   "data": "2026-12-24T09:46:00.000Z",
+   "tema": "Grãos",
+   "img": "https://s2-globorural.glbimg.com/x9SghNxeWsURMro1nAKFnCW_Feo=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2025/8/Y/jtpCKtRZak6DgIRkSFOw/globor-07-1-.jpg",
+   "resumo": "Após baixas recentes, indicador Cepea acumula recuo de quase 3% neste mês",
+   "prev": 2
+  },
+  {
    "t": "Preços da cevada caem na Jordânia, 24 dez 2026",
    "fonte": "CMB News",
    "link": "https://commodity-board.com/precos-da-cevada-recuam-apos-licitacao-da-jordania-reduzir-referencia-para-oferta-do-mar-negro",
@@ -79,16 +139,6 @@
    "tema": "Reposição",
    "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1798056512_Card_Cotacoes_site_660x360.png",
    "resumo": "Na comparação mês a mês, houve alta para o mercado de reposição.",
-   "prev": 2
-  },
-  {
-   "t": "Preços do milho estáveis na Índia, 24 Dec 2026: EUR 0.272/kg EXW",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milho-estaveis-na-india-com-sinais-de-demanda-de-possivel-recuperacao",
-   "data": "2026-12-24T07:22:04.000Z",
-   "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/80d293b7-b75a-4450-1e38-6d4357fa8b00/og",
-   "resumo": "O milho é negociado estável em torno de EUR 0.272/kg EXW na Alemanha, enquanto o milho indiano se mantém perto das máximas recentes, com oferta restrita e forte demanda de ração e etanol limitando a queda no curto prazo.",
    "prev": 2
   },
   {
@@ -239,6 +289,15 @@
    "prev": 2
   },
   {
+   "t": "Soja ensaia recuperação em Chicago após cair 2,14%, enquanto preços chegam a R$ 167 por saca nos portos brasileiros",
+   "fonte": "Estação Livre MT",
+   "link": "https://estacaolivremt.com.br/soja-ensaia-recuperacao-em-chicago-apos-cair-214-enquanto-precos-chegam-a-r-167-por-saca-nos-portos-brasileiros/",
+   "data": "2026-12-23T14:38:00.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Ocupação dos confinamentos cai para 58% em dezembro e sinaliza menor oferta de boi gordo no início de 2027",
    "fonte": "Notícias Agrícolas",
    "link": "https://www.noticiasagricolas.com.br/noticias/boi/433528-ocupacao-dos-confinamentos-cai-para-58-em-dezembro-e-sinaliza-menor-oferta-de-boi-gordo-no-inicio-de-2027.html",
@@ -324,6 +383,15 @@
    "prev": 2
   },
   {
+   "t": "Boi gordo recua na semana do Natal, mas frigoríficos podem voltar a pagar mais pela arroba em janeiro",
+   "fonte": "CompreRural",
+   "link": "https://www.comprerural.com/boi-gordo-recua-na-semana-do-natal-mas-frigorificos-podem-voltar-a-pagar-mais-pela-arroba-em-janeiro/",
+   "data": "2026-12-23T10:24:02.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Preço da soja cai no Brasil após tombo na bolsa de Chicago",
    "fonte": "Globo Rural",
    "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/preco-da-soja-cai-no-brasil-apos-tombo-na-bolsa-de-chicago.ghtml",
@@ -364,6 +432,16 @@
    "prev": 2
   },
   {
+   "t": "Preços do milho estáveis na Europa e Mar Negro, 23 Dec 2026",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milho-estaveis-enquanto-o-sri-lanka-avalia-intervencoes-no-mercado-de-racoes",
+   "data": "2026-12-23T06:46:08.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/aebbf4c6-d5c0-40a3-3d3e-fae19380e600/og",
+   "resumo": "O milho para ração permanece em EUR 0.272/kg EXW na Alemanha enquanto o Sri Lanka avalia medidas para aliviar a oferta apertada; o risco político domina as perspectivas de curto prazo.",
+   "prev": 2
+  },
+  {
    "t": "Preço do milho cai com demanda fraca e negociações devem parar até janeiro",
    "fonte": "Rádio Itatiaia",
    "link": "https://www.itatiaia.com.br/agro/preco-do-milho-cai-com-demanda-fraca-e-negociacoes-devem-parar-ate-janeiro/",
@@ -384,6 +462,16 @@
    "prev": 2
   },
   {
+   "t": "Milho recua em Chicago após forte alta; em MT, Imea projeta produção de 54,28 milhões de toneladas",
+   "fonte": "Canal Diário",
+   "link": "https://canaldiario.com.br/noticia/milho-recua-em-chicago-apos-forte-alta-em-mt-imea-projeta-producao-de-54-28-milhoes-de-toneladas",
+   "data": "2026-12-22T22:59:14.000Z",
+   "tema": "Grãos",
+   "img": "https://canaldiario.com.br/media/8f4d2b58-9c6a-412b-bfb3-ad2aa85b3443.webp",
+   "resumo": "Contratos devolveram parte da alta de até 1,90% da véspera; no físico de MT, a saca segue entre R$ 45 e R$ 49, a menor faixa do país, e a estimativa do Imea é 6,47% menor que a da temporada anterior",
+   "prev": 2
+  },
+  {
    "t": "Preço da soja hoje cai em Chicago com temor de corte da China",
    "fonte": "TV Sim Brasil",
    "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/22/preco-soja-cai-chicago-temor-corte-china",
@@ -391,6 +479,16 @@
    "tema": "Grãos",
    "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F22022a42-0647-4fac-ac0b-5e18b3af46ec.webp&w=1200&q=75",
    "resumo": "A soja caiu um dia depois de a Câmara dos EUA aprovar por 331 a 0 uma lei de controle a chips; analistas temem que a China cancele pedidos de soja americana.",
+   "prev": 2
+  },
+  {
+   "t": "Boi gordo recua em dezembro, arroba fica em R$ 394,60 e alta da reposição reduz poder de compra do pecuarista",
+   "fonte": "MINUTO MT",
+   "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/boi-gordo-recua-em-dezembro-arroba-fica-em-r-394-60-e-alta-da-reposicao-reduz-poder-de-compra-do-pecuarista",
+   "data": "2026-12-22T22:18:35.000Z",
+   "tema": "Reposição",
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2a8c34a1606.jpg",
+   "resumo": "Preço do boi gordo acumula queda de 0,88% no mês, enquanto boi magro sobe 2,13% e pressiona margens da recria e engorda; mercado futuro registra desvalorização de 3,25% na B3",
    "prev": 2
   },
   {
@@ -414,130 +512,14 @@
    "prev": 2
   },
   {
-   "t": "Adulteração de fertilizantes causa prejuízo de R$ 35 milhões no Brasil entre 2021 e 2025",
-   "fonte": "Portal Agro2",
-   "link": "https://agro2.com.br/agricultura/adulteracao-de-fertilizantes-causa-prejuizo-de-r-35-milhoes-no-brasil-entre-2021-e-2025/",
-   "data": "2026-12-22T19:45:13.000Z",
-   "tema": "Insumos",
-   "img": "https://agro2.com.br/wp-content/uploads/2026/12/Adulteracao-de-fertilizantes-causa-prejuizo-de-R-35-milhoe-no-Brasil-entre-2021-e-2025.jpg",
-   "resumo": "A adulteração de fertilizantes provocou um prejuízo estimado em R$ 35 milhões no Brasil entre 2021 e 2025.",
-   "prev": 2
-  },
-  {
-   "t": "Safras & Mercado vê soja até R$ 10 menor no início de 2027",
-   "fonte": "SpaceMoney",
-   "link": "https://www.spacemoney.com.br/commodities/soja-precos-2027-safras-mercado/",
-   "data": "2026-12-22T19:27:00.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Adulteração de fertilizantes causa prejuízo de R$ 35 milhões entre 2021 e 2025, aponta Anda",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/agronegocio/adulteracao-de-fertilizantes-causa-prejuizo-de-r-35-milhoes-entre-2021-e-2025-aponta-anda/",
-   "data": "2026-12-22T17:52:09.000Z",
-   "tema": "Insumos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preço do boi gordo deve continuar em alta e pecuaristas ficam atentos aos custos",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/agronegocio/id-756916/preco_do_boi_gordo_deve_continuar_em_alta_e_pecuaristas_ficam_atentos_aos_custos",
-   "data": "2026-12-22T17:40:22.000Z",
-   "tema": "Boi gordo",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/756916.webp",
-   "resumo": "O mercado brasileiro de boi gordo deve iniciar 2027 com preços favoráveis, impulsionados pela menor quantidade de animais disponíveis para...",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo pode seguir valorizado",
-   "fonte": "Agrolink",
-   "link": "https://www.agrolink.com.br/noticias/boi-gordo-pode-seguir-valorizado_522707.html",
-   "data": "2026-12-22T16:53:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.agrolink.com.br/upload/imagens-resizes/daa4fdea456f4cf1ba2149c76bc0d6ca_1200x630.jpg",
-   "resumo": "O mercado brasileiro de boi gordo deverá iniciar 2027 com perspectivas favoráveis aos preços, sustentadas pela menor disponibilidade de animais para abate e pela retomada das compras chinesas de carne bovina. O encarecimento da reposição, entretanto, exige atenção dos pecuaristas em relação à…",
-   "prev": 2
-  },
-  {
    "t": "Preço futuro do boi gordo: ágio para janeiro volta a subir no final de dezembro",
    "fonte": "Farmnews",
    "link": "https://farmnews.com.br/mercado/preco-futuro-do-boi-gordo-agio-para-janeiro-volta-a-subir-no-final-de-dezembro/",
-   "data": "2026-12-22T16:47:11.000Z",
+   "data": "2026-12-22T11:08:42.000Z",
    "tema": "Boi gordo",
-   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/boi-06082026.jpg",
    "resumo": "O preço futuro do boi gordo voltou a ficar mais firme no final de 2026 e o mercado físico, mais pressionado.",
+   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/boi-06082026.jpg",
    "prev": 2
-  },
-  {
-   "t": "Boi gordo recua em dezembro, arroba fica em R$ 394,60 e alta da reposição reduz poder de compra do pecuarista",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/boi-gordo-recua-em-dezembro-arroba-fica-em-r-394-60-e-alta-da-reposicao-reduz-poder-de-compra-do-pecuarista",
-   "data": "2026-12-22T16:00:00.000Z",
-   "tema": "Reposição",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2a8c34a1606.jpg",
-   "resumo": "Preço do boi gordo acumula queda de 0,88% no mês, enquanto boi magro sobe 2,13% e pressiona margens da recria e engorda; mercado futuro registra desvalorização de 3,25% na B3",
-   "prev": 2
-  },
-  {
-   "t": "Como R$ 46 mil viraram R$ 4,7 bi: a operação que está na mira da CVM",
-   "fonte": "VEJA",
-   "link": "https://veja.abril.com.br/economia/como-r-46-mil-viraram-r-47-bi-a-operacao-que-esta-na-mira-da-cvm/",
-   "data": "2026-12-22T15:00:34.000Z",
-   "tema": "Insumos",
-   "img": "https://veja.abril.com.br/wp-content/uploads/2026/03/CVM-COMISSAO-DE-VALORES-MOBILIARIOS.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
-   "resumo": "Documentos da autarquia detalham aumento de capital da Ybyrá Capital realizado com 1,6 milhão de toneladas de fertilizantes",
-   "prev": 2
-  },
-  {
-   "t": "Preço do enxofre cai quase 50%, mas fertilizantes seguem caros e pressionam custos da safra 2027/28",
-   "fonte": "MINUTO MT",
-   "link": "https://www.portaldoagronegocio.com.br/agroindustria/adubos-e-fertilizantes/noticias/preco-do-enxofre-cai-quase-50-mas-fertilizantes-seguem-caros-e-pressionam-custos-da-safra-2027-28",
-   "data": "2026-12-22T14:35:02.000Z",
-   "tema": "Insumos",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b29888977d4e.jpg",
-   "resumo": "MAP permanece cotado a US$ 838 por tonelada nos portos brasileiros e supera R$ 6 mil em Mato Grosso; restrições na oferta mundial, redução das exportações chinesas e oscilações do dólar dificultam o barateamento dos insumos agrícolas.",
-   "prev": 2
-  },
-  {
-   "t": "Calmaria prevalece no mercado do boi gordo em SP, informa a Scot",
-   "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/calmaria-predomina-no-mercado-do-boi-gordo-em-sp-informa-a-scot/",
-   "data": "2026-12-22T14:31:09.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Soja sobe até R$ 1 por saca no Sul e no Centro-Oeste, e Chicago realiza lucros após alta de quase 2%",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://www.portaldoagronegocio.com.br/agricultura/soja/noticias/soja-sobe-ate-r-1-por-saca-no-sul-e-no-centro-oeste-e-chicago-realiza-lucros-apos-alta-de-quase-2",
-   "data": "2026-12-22T14:20:00.000Z",
-   "tema": "Grãos",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2a866e1ca70.jpg",
-   "resumo": "Contratos da B3 avançaram até 1,99% na segunda-feira (21). Nesta terça (22), os futuros recuavam levemente em Chicago, enquanto chuvas, ferrugem-asiática e o avanço da safra brasileira seguem no radar.",
-   "prev": 2
-  },
-  {
-   "t": "Bezerro bate recorde de preço em SP e exige 9 arrobas de boi gordo para reposição; B3 sinaliza possibilidade de melhora",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://br.tradingview.com/news/noticiasagricolas:08cac6fa4bc81:0/",
-   "data": "2026-12-22T14:07:56.000Z",
-   "tema": "Reposição",
-   "img": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-   "resumo": "A valorização dos animais de reposição continua sendo um dos principais desafios para os pecuaristas que trabalham com recria e engorda. Em São Paulo, o preço do bezerro atingiu um novo recorde nominal, alcançando R$ 3.555,58 por cabeça nesta segunda-feira (21), segundo dados do Cepea/Esalq compila…",
-   "prev": 2
-  },
-  {
-   "t": "Dólar impulsiona preço da soja no Brasil em 2026",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/noticias/soja/433465-dolar-impulsiona-preco-da-soja-no-brasil-em-2026.html",
-   "data": "2026-12-22T14:00:52.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Cacau em Londres Atinge Maior Cotação em Três Meses e Meio; Açúcar Recua",
@@ -557,16 +539,6 @@
    "tema": "Grãos",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. No acumulado de janeiro a novembro, embarques brasileiros somam 76,27 milhões de toneladas, queda de 0,5% na comparação anual",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_soja_vagens_plantacao_REUTERS_21.12.2026-1200x675.jpg",
-   "prev": 2
-  },
-  {
-   "t": "Suzano Reduz Investimento para R$10 Bi em 2027",
-   "fonte": "Forbes Agro",
-   "link": "https://forbes.com.br/forbes-agro/2026/12/suzano-reduz-investimento-para-r10-bi-em-2027/",
-   "data": "2026-12-18T14:22:46.000Z",
-   "tema": "Mercado",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. A companhia afirmou que a projeção de investimento se baseia em um câmbio médio de R$5,45 por dólar",
-   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_suzano_fachada_industria_16.12.2026-1200x675.jpg",
    "prev": 2
   }
  ],
