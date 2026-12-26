@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T18:50:25.303Z",
+ "atualizado": "2026-12-26T23:38:28.779Z",
  "itens": [
   {
    "t": "Preço do milho pode cair em 2027? Veja o alerta da Conab",
@@ -24,9 +24,9 @@
    "fonte": "Farmnews",
    "link": "https://www.farmnews.com.br/mercado/venda-de-carne-bovina-sobe-no-final-de-dezembro-apos-periodo-mais-fraco/",
    "data": "2026-12-26T10:24:47.000Z",
-   "tema": "Insumos",
-   "resumo": "Venda de carne bovina entrou no clima natalino e mostrou recuperação. A expectativa segue otimista com o final do ano. Após semanas de vendas fracas, o setor voltou a se recuperar nas vésperas do Natal e do Ano Novo. A venda de carne bovina no varejo, que vinham fracas, ganhou força no fim da…",
+   "tema": "Mercado",
    "img": "",
+   "resumo": "Venda de carne bovina entrou no clima natalino e mostrou recuperação. A expectativa segue otimista com o final do ano. Após semanas de vendas fracas, o setor voltou a se recuperar nas vésperas do Natal e do Ano Novo. A venda de carne bovina no varejo, que vinham fracas, ganhou força no fim da…",
    "prev": 2
   },
   {
@@ -147,6 +147,26 @@
    "prev": 2
   },
   {
+   "t": "Preços do milheto firmes na Índia, 25 Dec 2026",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milheto-se-mantem-firmes-com-alta-da-demanda-industrial-e-oferta-restrita",
+   "data": "2026-12-25T05:22:01.000Z",
+   "tema": "Mercado",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/ef6493d8-e6d9-4d24-884f-875a0c7f8d00/og",
+   "resumo": "Preços do milheto firmes com apoio da demanda industrial e da oferta restrita; valores de referência estáveis a mais altos e perspectiva de curto prazo levemente altista.",
+   "prev": 2
+  },
+  {
+   "t": "Boletim Agropecuário aponta impactos do clima e variações nos preços agrícolas em Santa Catarina",
+   "fonte": "Rádio Clube de Canoinhas",
+   "link": "https://www.radioclubedecanoinhas.com.br/boletim-agropecuario-aponta-impactos-do-clima-e-variacoes-nos-precos-agricolas-em-santa-catarina",
+   "data": "2026-12-24T21:41:28.000Z",
+   "tema": "Mercado",
+   "img": "https://www.radioclubedecanoinhas.com.br/admin/uploads/media_1797619127_ed80db6a.jpg",
+   "resumo": "Levantamento da Epagri/Cepa apresenta dados sobre produção, comercialização e desempenho das principais cadeias produtivas catarinenses",
+   "prev": 2
+  },
+  {
    "t": "Arroba do boi gordo permanece em R$ 400 em Feira de Santana com mercado interno retraído",
    "fonte": "Grupo Lomes de Comunicação",
    "link": "https://glomes.com.br/arroba-do-boi-gordo-permanece-em-r-400-em-feira-de-santana-com-mercado-interno-retraido/",
@@ -166,18 +186,9 @@
    "resumo": ""
   },
   {
-   "t": "Arroba do boi gordo chega a R$ 380 e bate recorde histórico de mais de 30 anos, aponta Cepea",
+   "t": "Preços do boi gordo estreiam a semana com preços firmes e perspectivas de alta",
    "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/radar/arroba-do-boi-gordo-chega-a-r-380-e-bate-recorde-historico-de-mais-de-30-anos-aponta-cepea/",
-   "data": "2026-12-24T17:50:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Boi gordo: o que explica a arroba acima de R$ 400 no mercado futuro?",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/radar/boi-gordo-o-que-explica-a-arroba-acima-de-r-400-no-mercado-futuro/",
+   "link": "https://www.canalrural.com.br/radar/precos-do-boi-gordo-estreiam-a-semana-com-precos-firmes-e-perspectivas-de-alta/",
    "data": "2026-12-24T17:50:00.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -324,81 +335,13 @@
    "prev": 2
   },
   {
-   "t": "Mercado do boi gordo enfrenta lentidão e recuos nos preços",
-   "fonte": "boca.com.br",
-   "link": "https://boca.com.br/agronegocio/mercado-do-boi-gordo-enfrenta-lentidao-e-recuos-nos-precos",
-   "data": "2026-12-23T22:28:37.000Z",
-   "tema": "Boi gordo",
-   "img": "https://images.boca.com.br/upload/imagens-resizes/1df9c7afc4eac4241c79dce34199188c_858x483.jpg",
-   "resumo": "A expectativa é de maior demanda da indústria após o feriado de Natal.",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo recua para R$ 394 por arroba em São Paulo, e mercado perde força com a chegada do Natal",
-   "fonte": "MINUTO MT",
-   "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/boi-gordo-recua-para-r-394-por-arroba-em-sao-paulo-e-mercado-perde-forca-com-a-chegada-do-natal",
-   "data": "2026-12-23T21:07:25.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2bdca03a612.jpg",
-   "resumo": "Baixa liquidez reduz negociações no mercado pecuário, enquanto escalas de abate mais longas pressionam preços das fêmeas em Minas Gerais; reposição segue em alta e carne bovina se valoriza no atacado.",
-   "prev": 2
-  },
-  {
-   "t": "Sessão de quarta-feira na plataforma Agrobrazil apontou para recuo na cotação média de São Paulo, de Minas Gerais e do Pará",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/analises/boi-agrobrazil/433556-sessao-de-quarta-feira-na-plataforma-agrobrazil-apontou-para-recuo-na-cotacao-media-de-sao-paulo-de-minas-gerais-e-do-para.html",
-   "data": "2026-12-23T20:53:24.000Z",
+   "t": "Preço do dólar cai 0,10% e fecha a R$ 5,64; euro recua para R$ 6,03",
+   "fonte": "Brasil 61",
+   "link": "https://brasil61.com/n/preco-do-dolar-cai-0-10-e-fecha-a-r-5-64-euro-recua-para-r-6-03-bras2617686",
+   "data": "2026-12-23T23:40:00.000Z",
    "tema": "Mercado",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preço da soja tem alta na bolsa de Chicago com aproximação da safra",
-   "fonte": "boca.com.br",
-   "link": "https://boca.com.br/agronegocio/preco-da-soja-alta-bolsa-chicago",
-   "data": "2026-12-23T20:31:40.000Z",
-   "tema": "Grãos",
-   "img": "https://images.boca.com.br/upload/imagens-resizes/efef04964e05bf6554725f05eacb0abf_858x483.jpg",
-   "resumo": "Consultoria aponta ajustes técnicos e preocupa com safra do Brasil.",
-   "prev": 2
-  },
-  {
-   "t": "Escassez de bovinos para abate leva arroba do boi gordo ao maior valor em 32 anos",
-   "fonte": "VG Notícias",
-   "link": "https://www.vgnoticias.com.br/vgn-agro/escassez-de-bovinos-para-abate-leva-arroba-do-boi-gordo-ao-maior-valor-em-32-anos/156953",
-   "data": "2026-12-23T20:07:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://cdn.vgnoticias.com.br/storage/webdisco/2026/12/03/800x600/869473b4c6b52384ef53c028cfa32acf.png",
-   "resumo": "Arroba do boi gordo atinge recorde histórico em 2026, com menor oferta de bovinos, valorização dos bezerros e pressão sobre os custos dos frigoríficos.",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo: após recordes em 2026, ciclo de alta deve seguir em 2027",
-   "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/boi-gordo-apos-recordes-em-2026-ciclo-de-alta-deve-seguir-em-2027/",
-   "data": "2026-12-23T20:00:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Mercado Sem Rodeios - Episódio 568 - Boi gordo, milho e soja: cotações em alta em 2027?",
-   "fonte": "Scot Consultoria",
-   "link": "https://www.scotconsultoria.com.br/noticias/tv-scot/61225/mercado-sem-rodeios-episodio-568-boi-gordo-milho-e-soja-cotacoes-em-alta-em-2027.htm",
-   "data": "2026-12-23T19:00:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1798052272_261222_Lorenzo_Cracco_Felipe_Fabbri_Site.jpg",
-   "resumo": "Fundamentos de mercado ao fim de dezembro de 2026 indicam maior firmeza aos preços do boi gordo, do milho e da soja no próximo ano.",
-   "prev": 2
-  },
-  {
-   "t": "Dólar leva preço da soja ao maior patamar desde 2023, e milho sofre",
-   "fonte": "TV Sim Brasil",
-   "link": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/23/dolar-leva-soja-maior-preco-desde-2023-milho-pressao",
-   "data": "2026-12-23T18:54:40.000Z",
-   "tema": "Grãos",
-   "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F0dfeb162-72a7-4c92-962e-bbdd423d8ffa.webp&w=1200&q=75",
-   "resumo": "A saca de soja fechou 2026 no maior valor em reais desde 2023, puxada pelo dólar. O milho termina o ano abaixo do preço de janeiro.",
+   "img": "https://cdn.brasil61.com/ZwMAHYvcPSAxkqbfinJGAnUm?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Moeda norte-americana perdeu força diante do real em pregão de menor liquidez; investidores acompanharam dados de inflação e anúncio de integrantes da futura equipe econômica",
    "prev": 2
   },
   {
