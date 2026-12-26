@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-26T12:54:35.906Z",
+ "atualizado": "2026-12-26T18:50:25.303Z",
  "itens": [
+  {
+   "t": "Preço do milho pode cair em 2027? Veja o alerta da Conab",
+   "fonte": "Dinheiro Rural",
+   "link": "https://dinheirorural.com.br/preco-milho-2027-conab-pressao-produtores",
+   "data": "2026-12-26T14:20:58.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Agropecuária cearense projeta VBP de R$ 22,82 bilhões em 2026",
+   "fonte": "OpiniãoCE",
+   "link": "https://www.opiniaoce.com.br/colunas/agropecuaria-cearense-projeta-vbp-de-r-2282-bilhoes-em-2026/",
+   "data": "2026-12-26T13:30:10.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": ""
+  },
   {
    "t": "Venda de carne bovina sobe no final de dezembro, após período mais fraco!",
    "fonte": "Farmnews",
@@ -22,6 +40,15 @@
    "prev": 2
   },
   {
+   "t": "Preço do boi gordo fica estável no RS antes do Natal mesmo com maior oferta de gado",
+   "fonte": "Studio TV",
+   "link": "https://www.studio.tv.br/2026/12/preco-do-boi-gordo-fica-estavel-no-rs-antes-do-natal-mesmo-com-maior-oferta-de-gado/",
+   "data": "2026-12-26T09:27:57.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Preço pré-fixado é saída para crise no leite, diz Gadolando",
    "fonte": "Jornal Novo Tempo",
    "link": "https://jornalnovotempo.com.br/noticias/agricultura/preco-pre-fixado-e-saida-para-crise-no-leite-diz-gadolando",
@@ -29,6 +56,45 @@
    "tema": "Leite",
    "img": "",
    "resumo": ""
+  },
+  {
+   "t": "Preços das passas caem na UE, 26 dez. 2026: EUR 1.9/kg FCA",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-das-passas-recuam-com-a-safra-turca-pressionando-o-mercado",
+   "data": "2026-12-26T02:00:09.000Z",
+   "tema": "Mercado",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/0d2e3dfc-512e-401a-515d-5523d9e7fe00/og",
+   "resumo": "Os preços das passas recuam para EUR 1.9/kg FCA com oferta turca e afegã mais fraca, fortes importações da UE e demanda estável, apontando para níveis de curto prazo majoritariamente estáveis.",
+   "prev": 2
+  },
+  {
+   "t": "Etanol de milho ganha usina de R$ 2,4 bi em Goiás - BNT",
+   "fonte": "BNT - Boca no Trombone",
+   "link": "https://bntonline.com.br/etanol-de-milho-ganha-usina-de-2-4-bi-em-goias/",
+   "data": "2026-12-25T23:47:00.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Etanol de milho ganha usina de R$ 2,4 bilhões em Goiás; veja se o combustível pode ficar mais barato",
+   "fonte": "melhorinvestimento.net",
+   "link": "https://melhorinvestimento.net/noticias/etanol-de-milho-inpasa-rio-verde",
+   "data": "2026-12-25T21:03:25.000Z",
+   "tema": "Grãos",
+   "img": "https://melhorinvestimento.net/wp-content/uploads/2026/12/etanol-de-milho-inpasa-rio-verde.webp",
+   "resumo": "Etanol de milho ganha usina de R$ 2,4 bi em Rio Verde (GO), com 1 bilhão de litros por ano. Veja o efeito no preço do posto e nas ações do setor.",
+   "prev": 2
+  },
+  {
+   "t": "Mercado do boi gordo se prepara para ano de exportações à China",
+   "fonte": "boca.com.br",
+   "link": "https://boca.com.br/agronegocio/mercado-do-boi-gordo-2027",
+   "data": "2026-12-25T19:56:34.000Z",
+   "tema": "Boi gordo",
+   "img": "https://images.boca.com.br/upload/imagens-resizes/8f6dc816708af8eba59b609bd3591292_858x483.jpg",
+   "resumo": "Expectativa é que cota de exportação para a China se esgote entre maio e junho de 2027.",
+   "prev": 2
   },
   {
    "t": "El Niño: desastres causam prejuízo de R$ 11,8 bilhões à agropecuária em cinco meses",
@@ -71,6 +137,16 @@
    "prev": 2
   },
   {
+   "t": "Preços do milho mistos na UE, 25 dez 2026: EUR 0.266/kg FOB",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milho-mistos-com-aumento-das-importacoes-de-milho-da-ue-e-intensificacao-da-concorrencia-entre-brasil-e-eua",
+   "data": "2026-12-25T05:39:48.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/4a638f73-b621-4478-f305-b3c326993700/og",
+   "resumo": "Milho a EUR 0.266/kg FOB Paris sobe com a forte demanda de importação da UE do Brasil e dos EUA; a pressão do Mar Negro limita ganhos, com preços próximos ligeiramente mais firmes.",
+   "prev": 2
+  },
+  {
    "t": "Arroba do boi gordo permanece em R$ 400 em Feira de Santana com mercado interno retraído",
    "fonte": "Grupo Lomes de Comunicação",
    "link": "https://glomes.com.br/arroba-do-boi-gordo-permanece-em-r-400-em-feira-de-santana-com-mercado-interno-retraido/",
@@ -90,13 +166,42 @@
    "resumo": ""
   },
   {
-   "t": "Cotações diárias do Agro",
+   "t": "Arroba do boi gordo chega a R$ 380 e bate recorde histórico de mais de 30 anos, aponta Cepea",
    "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/cotacoes/",
+   "link": "https://www.canalrural.com.br/radar/arroba-do-boi-gordo-chega-a-r-380-e-bate-recorde-historico-de-mais-de-30-anos-aponta-cepea/",
    "data": "2026-12-24T17:50:00.000Z",
-   "tema": "Mercado",
+   "tema": "Boi gordo",
    "img": "",
    "resumo": ""
+  },
+  {
+   "t": "Boi gordo: o que explica a arroba acima de R$ 400 no mercado futuro?",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/radar/boi-gordo-o-que-explica-a-arroba-acima-de-r-400-no-mercado-futuro/",
+   "data": "2026-12-24T17:50:00.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Preço do suíno vivo sobe 14,5% em dezembro em Minas Gerais",
+   "fonte": "TV Sim Brasil",
+   "link": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/24/preco-suino-vivo-sobe-14-5-dezembro-minas-gerais",
+   "data": "2026-12-24T15:44:25.000Z",
+   "tema": "Mercado",
+   "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2Fdecd0e3b-5f3c-43c6-9f3f-7045341c963d.webp&w=1200&q=75",
+   "resumo": "O preço do suíno vivo em Minas Gerais chegou a R$ 5,85 por quilo na quarta-feira (23 de dezembro), alta de 14,48% em dezembro, puxada pelas festas de fim de",
+   "prev": 2
+  },
+  {
+   "t": "Boi gordo perde força às vésperas do Natal; veja as cotações",
+   "fonte": "Prensa Mercosur",
+   "link": "https://prensamercosur.org/2026/12/24/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/",
+   "data": "2026-12-24T14:13:59.000Z",
+   "tema": "Boi gordo",
+   "img": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
+   "resumo": "O mercado físico do boi gordo volta a se deparar com lentidão nos negócios nesta quarta-feira (23), às vésperas do feriado prolongado de Natal, com ajustes pontuais em ambas as direções e predominância de recuos…",
+   "prev": 2
   },
   {
    "t": "Suíno, boi gordo e frango sobem: cotações de 23/12",
@@ -146,6 +251,26 @@
    "tema": "Grãos",
    "img": "https://images.boca.com.br/upload/imagens-resizes/42b5de2f33136061aa496a8a7e4e8a3f_858x483.jpg",
    "resumo": "Indicador Cepea/Esalq registra baixa de 1,48%, atingindo R$ 160,64 a saca.",
+   "prev": 2
+  },
+  {
+   "t": "Cotação do agro 24 de dezembro: boi, soja, milho e dólar",
+   "fonte": "Canal Diário",
+   "link": "https://canaldiario.com.br/noticia/cotacao-do-agro-24-de-dezembro-boi-soja-milho-e-dolar",
+   "data": "2026-12-24T10:04:43.000Z",
+   "tema": "Grãos",
+   "img": "https://canaldiario.com.br/media/535e0d9a-958b-454f-95a3-8c47de749589.webp",
+   "resumo": "Boi gordo no Sudoeste de MT a R$ 371,50 a arroba à vista; soja a R$ 132,00 em Tangará da Serra; dólar PTAX a R$ 5,6568",
+   "prev": 2
+  },
+  {
+   "t": "Preços do agro em Rondônia: boi gordo chega a R$ 397, café alcança R$ 1.100 e cacau chega a R$ 352",
+   "fonte": "Portal P1",
+   "link": "https://portalp1.com.br/precos-do-agro-em-rondonia-boi-gordo-chega-a-r-397-cafe-alcanca-r-1-100-e-cacau-chega-a-r-352/",
+   "data": "2026-12-24T10:02:06.000Z",
+   "tema": "Boi gordo",
+   "img": "https://portalp1.com.br/wp-content/uploads/2026/12/Riquezas-da-Fazenda-ao-Por-do-Sol.jpg",
+   "resumo": "Confira os preços médios do boi gordo, vaca gorda, café, cacau, leite, tambaqui, pirarucu, açaí e mandioca em Rondônia.",
    "prev": 2
   },
   {
@@ -199,11 +324,31 @@
    "prev": 2
   },
   {
-   "t": "Boi gordo perde força às vésperas do Natal; veja as cotações",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/",
-   "data": "2026-12-23T21:53:41.000Z",
+   "t": "Mercado do boi gordo enfrenta lentidão e recuos nos preços",
+   "fonte": "boca.com.br",
+   "link": "https://boca.com.br/agronegocio/mercado-do-boi-gordo-enfrenta-lentidao-e-recuos-nos-precos",
+   "data": "2026-12-23T22:28:37.000Z",
    "tema": "Boi gordo",
+   "img": "https://images.boca.com.br/upload/imagens-resizes/1df9c7afc4eac4241c79dce34199188c_858x483.jpg",
+   "resumo": "A expectativa é de maior demanda da indústria após o feriado de Natal.",
+   "prev": 2
+  },
+  {
+   "t": "Boi gordo recua para R$ 394 por arroba em São Paulo, e mercado perde força com a chegada do Natal",
+   "fonte": "MINUTO MT",
+   "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/boi-gordo-recua-para-r-394-por-arroba-em-sao-paulo-e-mercado-perde-forca-com-a-chegada-do-natal",
+   "data": "2026-12-23T21:07:25.000Z",
+   "tema": "Boi gordo",
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2bdca03a612.jpg",
+   "resumo": "Baixa liquidez reduz negociações no mercado pecuário, enquanto escalas de abate mais longas pressionam preços das fêmeas em Minas Gerais; reposição segue em alta e carne bovina se valoriza no atacado.",
+   "prev": 2
+  },
+  {
+   "t": "Sessão de quarta-feira na plataforma Agrobrazil apontou para recuo na cotação média de São Paulo, de Minas Gerais e do Pará",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://www.noticiasagricolas.com.br/analises/boi-agrobrazil/433556-sessao-de-quarta-feira-na-plataforma-agrobrazil-apontou-para-recuo-na-cotacao-media-de-sao-paulo-de-minas-gerais-e-do-para.html",
+   "data": "2026-12-23T20:53:24.000Z",
+   "tema": "Mercado",
    "img": "",
    "resumo": ""
   },
@@ -228,6 +373,15 @@
    "prev": 2
   },
   {
+   "t": "Boi gordo: após recordes em 2026, ciclo de alta deve seguir em 2027",
+   "fonte": "Portal DBO",
+   "link": "https://portaldbo.com.br/boi-gordo-apos-recordes-em-2026-ciclo-de-alta-deve-seguir-em-2027/",
+   "data": "2026-12-23T20:00:00.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Mercado Sem Rodeios - Episódio 568 - Boi gordo, milho e soja: cotações em alta em 2027?",
    "fonte": "Scot Consultoria",
    "link": "https://www.scotconsultoria.com.br/noticias/tv-scot/61225/mercado-sem-rodeios-episodio-568-boi-gordo-milho-e-soja-cotacoes-em-alta-em-2027.htm",
@@ -246,176 +400,6 @@
    "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F0dfeb162-72a7-4c92-962e-bbdd423d8ffa.webp&w=1200&q=75",
    "resumo": "A saca de soja fechou 2026 no maior valor em reais desde 2023, puxada pelo dólar. O milho termina o ano abaixo do preço de janeiro.",
    "prev": 2
-  },
-  {
-   "t": "Boi gordo bate recorde real em 2026 com restrição de oferta; reposição sobe mais de 16%",
-   "fonte": "Rádio Itatiaia",
-   "link": "https://www.itatiaia.com.br/agro/boi-gordo-bate-recorde-real-em-2026-com-restricao-de-oferta-reposicao-sobe-mais-de-16/",
-   "data": "2026-12-23T17:46:13.000Z",
-   "tema": "Reposição",
-   "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/10/IMAGENS-PORTAL-ITATIAIA-2026-10-22T154209.505.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-   "resumo": "Balanço do ano do Cepea mostra que média do indicador paulista atingiu R$ 394,55 a arroba em novembro, maior patamar desde 1994; nas exportações, queda nas compras da China foi compensada por avanço de mercados como EUA e Indonésia",
-   "prev": 2
-  },
-  {
-   "t": "Palavra que resume o ano de 2026 do mercado de fertilizantes é cautela",
-   "fonte": "SAFRAS & Mercado",
-   "link": "https://safras.com.br/palavra-que-resume-o-ano-de-2026-do-mercado-de-fertilizantes-e-cautela/",
-   "data": "2026-12-23T17:43:17.000Z",
-   "tema": "Insumos",
-   "img": "https://safras.com.br/wp-content/uploads/2023/02/fertilizantes.jpg",
-   "resumo": "O ano de 2026 foi marcado por um fator geopolítico que dominou o mercado de fertilizantes e impactou significativamente nos preços",
-   "prev": 2
-  },
-  {
-   "t": "Abiec prevê ano desafiador para o setor e sem margens para altas fortes na arroba do boi",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/videos/boi/433543-abiec-preve-ano-desafiador-para-o-setor-e-sem-margens-para-altas-fortes-na-arroba-do-boi.html",
-   "data": "2026-12-23T17:40:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Adulteração de fertilizantes gera prejuízo de R$ 35 milhões no país",
-   "fonte": "Sou Agro",
-   "link": "https://souagro.net/noticia/2026/12/adulteracao-de-fertilizantes-gera-prejuizo-de-r-35-milhoes-no-pais/",
-   "data": "2026-12-23T17:31:07.000Z",
-   "tema": "Insumos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Custo estimado da soja sobe até 3% em MT, PR e RS",
-   "fonte": "Revista Cultivar",
-   "link": "https://revistacultivar.com.br/noticias/custo-estimado-da-soja-sobe-ate-3-em-mt-pr-e-rs",
-   "data": "2026-12-23T17:30:19.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": "Defensivos mais baratos compensam parcialmente o aumento dos preços dos fertilizantes na safra 26/27",
-   "prev": 2
-  },
-  {
-   "t": "Fim antecipado da cota chinesa acende alerta para os preços da arroba do boi em 2027",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433544-fim-antecipado-da-cota-chinesa-acende-alerta-para-os-precos-da-arroba-do-boi-em-2027.html",
-   "data": "2026-12-23T17:28:56.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Mercado do boi gordo firme em São Paulo",
-   "fonte": "Scot Consultoria",
-   "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61224/mercado-do-boi-gordo-firme-em-sao-paulo.htm",
-   "data": "2026-12-23T17:10:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1798045679_181015-noticias-1.jpg",
-   "resumo": "Com menos boiadas disponíveis, frigoríficos de médio porte elevaram pontualmente as ofertas de compra em R$5,00/@ para recompor as escalas de abate, sem alteração nas cotações de referência.",
-   "prev": 2
-  },
-  {
-   "t": "Pecuária brasileira registra valorização do boi gordo e do bezerro em 2026",
-   "fonte": "Portal Agro2",
-   "link": "https://agro2.com.br/pecuaria/pecuaria-brasileira-registra-valorizacao-do-boi-gordo-e-do-bezerro-em-2026/",
-   "data": "2026-12-23T16:51:36.000Z",
-   "tema": "Reposição",
-   "img": "https://agro2.com.br/wp-content/uploads/2026/12/Pecuaria-brasileira-registra-valorizacao-do-boi-gordo-e-do-bezerro-em-2026.jpg",
-   "resumo": "Em 2026, a pecuária brasileira teve aumento nos preços do boi gordo e dos animais utilizados para reposição",
-   "prev": 2
-  },
-  {
-   "t": "Milho chega a R$ 74 por saca no RS, mas negócios seguem travados no Brasil e Chicago tenta recuperação",
-   "fonte": "RADAR DIGITAL BRASÍLIA",
-   "link": "https://radardigitalbrasilia.com.br/agronegocio/milho-chega-a-r-74-por-saca-no-rs-mas-negocios-seguem-travados-no-brasil-e-chicago-tenta-recuperacao/",
-   "data": "2026-12-23T15:38:12.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Ano foi marcado por expectativa de alta no preço do milho, que não se confirmou",
-   "fonte": "SAFRAS & Mercado",
-   "link": "https://safras.com.br/ano-foi-marcado-por-expectativa-de-alta-no-preco-do-milho-que-nao-se-confirmou/",
-   "data": "2026-12-23T14:55:28.000Z",
-   "tema": "Grãos",
-   "img": "https://safras.com.br/wp-content/uploads/2021/03/milho-espiga-graos-37.jpg",
-   "resumo": "O desempenho do mercado de milho no Brasil ao longo de 2026 foi marcado por muitas expectativas para os preços.",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo chega a R$ 385 por arroba em Três Lagoas e mantém estabilidade em MS",
-   "fonte": "Midiamax",
-   "link": "https://midiamax.com.br/cotidiano/agronegocio/2026/boi-gordo-chega-r-385-arroba-tres-lagoas-mantem-estabilidade-ms/",
-   "data": "2026-12-23T14:52:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Boi gordo recua para R$ 394 por arroba em São Paulo, e mercado perde força com a chegada do Natal",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/boi-gordo-recua-para-r-394-por-arroba-em-sao-paulo-e-mercado-perde-forca-com-a-chegada-do-natal",
-   "data": "2026-12-23T14:45:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2bdca03a612.jpg",
-   "resumo": "Baixa liquidez reduz negociações no mercado pecuário, enquanto escalas de abate mais longas pressionam preços das fêmeas em Minas Gerais; reposição segue em alta e carne bovina se valoriza no atacado.",
-   "prev": 2
-  },
-  {
-   "t": "Soja ensaia recuperação em Chicago após cair 2,14%, enquanto preços chegam a R$ 167 por saca nos portos brasileiros",
-   "fonte": "Estação Livre MT",
-   "link": "https://estacaolivremt.com.br/soja-ensaia-recuperacao-em-chicago-apos-cair-214-enquanto-precos-chegam-a-r-167-por-saca-nos-portos-brasileiros/",
-   "data": "2026-12-23T14:38:00.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Mercado do boi gordo registra estabilidade em São Paulo, aponta a Scot Consultoria",
-   "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/mercado-do-boi-gordo-registra-estabilidade-em-sao-paulo-aponta-a-scot-consultoria/",
-   "data": "2026-12-23T14:35:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Ocupação dos confinamentos cai para 58% em dezembro e sinaliza menor oferta de boi gordo no início de 2027",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433528-ocupacao-dos-confinamentos-cai-para-58-em-dezembro-e-sinaliza-menor-oferta-de-boi-gordo-no-inicio-de-2027.html",
-   "data": "2026-12-23T14:09:39.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Boi gordo: mercado desacelera e negócios ficam para depois do Natal",
-   "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/boi-gordo-mercado-desacelera-e-negocios-ficam-para-depois-do-natal/",
-   "data": "2026-12-23T13:14:51.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Dólar leva preço da soja ao maior patamar desde 2023, enquanto milho encerra 2026 sob pressão",
-   "fonte": "JORNAL DO VALE",
-   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/analise-de-mercado/noticias/dolar-leva-preco-da-soja-ao-maior-patamar-desde-2023-enquanto-milho-encerra-2026-sob-pressao",
-   "data": "2026-12-23T13:08:18.000Z",
-   "tema": "Grãos",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b2ac53476ec2.jpg",
-   "resumo": "Valorização cambial impulsiona comercialização da soja, com preço médio de R$ 156,80 por saca entre agosto e dezembro; prêmios negativos, demanda chinesa e oferta mundial de grãos desafiam produtores na safra 2026/27",
-   "prev": 2
-  },
-  {
-   "t": "Natal esvazia mercado do boi gordo, e escalas mais longas pressionam preços das fêmeas em MG",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433522-natal-esvazia-mercado-do-boi-gordo-e-escalas-mais-longas-pressionam-precos-das-femeas-em-mg.html",
-   "data": "2026-12-23T13:08:10.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Preço futuro do boi gordo para março de 2027 cai, mas segue próximo da máxima",
