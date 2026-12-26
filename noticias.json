@@ -1,15 +1,14 @@
 {
- "atualizado": "2026-12-25T23:56:34.148Z",
+ "atualizado": "2026-12-26T05:45:35.939Z",
  "itens": [
   {
-   "t": "Festas impulsionam mercado de flores; produção exige até três anos",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/natal-e-ano-novo-impulsionam-mercado-de-flores-producao-exige-ate-tres-anos/",
-   "data": "2026-12-25T20:01:00.000Z",
-   "tema": "Mercado",
-   "resumo": "Tuias, antúrios e orquídeas estão entre as espécies mais procuradas nesta época; produtores esperam crescimento de até 3% em 2026",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/12/yellow-phalaenopsis-orchid-flower.jpg",
-   "prev": 2
+   "t": "Preço pré-fixado é saída para crise no leite, diz Gadolando",
+   "fonte": "www.jornalnovotempo.com.br",
+   "link": "http://www.jornalnovotempo.com.br/noticias/agricultura/preco-pre-fixado-e-saida-para-crise-no-leite-diz-gadolando",
+   "data": "2026-12-26T03:35:05.000Z",
+   "tema": "Leite",
+   "img": "",
+   "resumo": ""
   },
   {
    "t": "El Niño: desastres causam prejuízo de R$ 11,8 bilhões à agropecuária em cinco meses",
@@ -59,6 +58,16 @@
    "tema": "Boi gordo",
    "img": "https://glomes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-08.15.50.jpeg",
    "resumo": "O preço da arroba do boi gordo permanece em R$ 400 nesta semana, em Feira de Santana, segundo levantamento da Cooperfeira.",
+   "prev": 2
+  },
+  {
+   "t": "Suíno, boi gordo e frango sobem: cotações de 23/12",
+   "fonte": "www.guairanews.com",
+   "link": "https://www.guairanews.com/2026/12/24/suino-boi-gordo-frango-cotacoes-23-dezembro-2026/",
+   "data": "2026-12-24T12:59:34.000Z",
+   "tema": "Boi gordo",
+   "img": "https://www.guairanews.com/wp-content/uploads/2026/12/cotacoes-suinos-boi-frango-23-dez-2026.webp",
+   "resumo": "Suíno vivo sobe 1,74% em Minas Gerais; veja as cotações da carcaça suína, boi gordo e frango em São Paulo no pregão de 23 de dezembro.",
    "prev": 2
   },
   {
@@ -279,6 +288,15 @@
    "prev": 2
   },
   {
+   "t": "Boi gordo chega a R$ 385 por arroba em Três Lagoas e mantém estabilidade em MS",
+   "fonte": "Midiamax",
+   "link": "https://midiamax.com.br/cotidiano/agronegocio/2026/boi-gordo-chega-r-385-arroba-tres-lagoas-mantem-estabilidade-ms/",
+   "data": "2026-12-23T14:52:00.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Boi gordo recua para R$ 394 por arroba em São Paulo, e mercado perde força com a chegada do Natal",
    "fonte": "Portal do Agronegócio",
    "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/boi-gordo-recua-para-r-394-por-arroba-em-sao-paulo-e-mercado-perde-forca-com-a-chegada-do-natal",
@@ -449,36 +467,6 @@
    "tema": "Grãos",
    "img": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/1800px-X-1200px-13-2.png?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
    "resumo": "Compradores pretendem retomar as operações no mercado spot apenas no início de 2027; enquanto isso, semeadura da safra 2026/27 avança no país, mas excesso de chuvas e baixa luminosidade preocupam produtores do Sul",
-   "prev": 2
-  },
-  {
-   "t": "Guardar milho por 12 meses exige alta de 32% no preço",
-   "fonte": "Agrolink",
-   "link": "https://www.agrolink.com.br/noticias/guardar-milho-por-12-meses-exige-alta-de-32--no-preco_522728.html",
-   "data": "2026-12-23T05:15:00.000Z",
-   "tema": "Grãos",
-   "img": "https://www.agrolink.com.br/upload/imagens-resizes/f0b749daba5a4fc1a60b1842c376bbac_1200x630.jpg",
-   "resumo": "Manter o milho no armazém à espera de preços melhores tem um custo que muitas vezes passa despercebido na hora de decidir a venda. Além da armazenagem em si, entram na conta os juros do capital parado, a taxa de recepção e a perda de peso do grão ao longo dos meses. Por isso, a valorização…",
-   "prev": 2
-  },
-  {
-   "t": "Preços do suíno vivo sobem em Minas Gerais; carcaça especial chega a R$ 8,62 por quilo",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/precos-do-suino-vivo-sobem-em-minas-gerais-carcaca-especial-chega-a-r-8-62-por-quilo-pagr266731",
-   "data": "2026-12-23T00:30:00.000Z",
-   "tema": "Mercado",
-   "img": "https://cdn.brasil61.com/w9yRGuEEKFerL3pzxVzSBNg3?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Indicador mineiro registra alta diária de 4,93%, enquanto a carcaça suína avança 0,58%. Boi gordo recua 0,15% e frango congelado permanece estável em São Paulo",
-   "prev": 2
-  },
-  {
-   "t": "Preços da soja recuam no Paraná; trigo registra estabilidade no Rio Grande do Sul",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/precos-da-soja-recuam-no-parana-trigo-registra-estabilidade-no-rio-grande-do-sul-pagr266730",
-   "data": "2026-12-23T00:25:00.000Z",
-   "tema": "Grãos",
-   "img": "https://cdn.brasil61.com/h7o5zTpAvbQMdum16QhTxyfm?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Saca da oleaginosa cai 1,52% no porto paranaense e 0,45% no indicador estadual. No mercado do trigo, cotação do Paraná apresenta leve baixa, enquanto a do Rio Grande do Sul permanece estável",
    "prev": 2
   },
   {

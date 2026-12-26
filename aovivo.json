@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T23:56:34.148Z",
+ "atualizado": "2026-12-26T05:45:35.939Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -9,38 +9,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "pIZZniP3nPU",
-     "t": "2027: El Niño e mudanças climáticas trazem desafios para o agro",
-     "d": "2026-12-25T22:55:19+00:00"
-    },
-    {
-     "v": "13NzxqsAbuw",
-     "t": "O que esperar do El Niño para 2027? | PREVISÃO DO TEMPO",
-     "d": "2026-12-25T22:50:36+00:00"
-    },
-    {
-     "v": "d0a_4HVRsjU",
-     "t": "2027: Embargos, biocombustíveis e o desafio do Brasil no mercado global",
-     "d": "2026-12-25T22:45:00+00:00"
-    },
-    {
-     "v": "S3F28_BLjdw",
-     "t": "Nova composição do Congresso coloca em jogo as pautas do agro",
-     "d": "2026-12-25T22:40:25+00:00"
-    },
-    {
-     "v": "-bT86t4E5rE",
-     "t": "PERSPECTIVAS 2027 | Rentabilidade, crédito e investimentos: o que espera o produtor rural?",
-     "d": "2026-12-25T22:35:14+00:00"
-    },
-    {
-     "v": "kfTMAQL9jOc",
-     "t": "Os principais desafios do agro na economia, política e mudanças climáticas em 2027 | RN 25/12/2026",
-     "d": "2026-12-25T21:30:10+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcmbSgSpK0dQhw3IBaBGo-g"
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -50,38 +19,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "O5qv-vihuf4",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 25/12/2026",
-     "d": "2026-12-16T14:23:17+00:00"
-    },
-    {
-     "v": "KV_tQ9H5a-s",
-     "t": "Íntegra Jornal Terraviva 1ª edição - 23/12/2026",
-     "d": "2026-12-23T21:27:46+00:00"
-    },
-    {
-     "v": "B6zZlZ8NHSA",
-     "t": "EUDR: novas regras da União Europeia exigem rastreabilidade do agro brasileiro",
-     "d": "2026-12-23T21:27:12+00:00"
-    },
-    {
-     "v": "iqAKxiZECZs",
-     "t": "Mercadão de São Paulo: frutas da estação e compras de Natal movimentam o mercado",
-     "d": "2026-12-23T21:26:50+00:00"
-    },
-    {
-     "v": "VWj5i43ZZ7I",
-     "t": "Fazenda no interior de São Paulo se especializou na criação de touro simental",
-     "d": "2026-12-23T21:26:27+00:00"
-    },
-    {
-     "v": "YzZo2sSAox4",
-     "t": "Preparação para o Natal: Mercadão de São Paulo registra movimento intenso",
-     "d": "2026-12-23T21:24:35+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCg7OGZm5onXJ-RDeGW6c7YQ"
   },
   {
    "id": "UCTQ3gFTy-6jTITsWXsYuMnA",
@@ -91,38 +29,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "HTs0Ovfcsvg",
-     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
-     "d": "2026-12-23T04:01:33+00:00"
-    },
-    {
-     "v": "MFgrl0NPnu8",
-     "t": "22/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
-     "d": "2026-12-23T01:47:14+00:00"
-    },
-    {
-     "v": "2oj-u_m5OJQ",
-     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-22T06:02:45+00:00"
-    },
-    {
-     "v": "MG1va91eLo4",
-     "t": "21/12/2026 - MASSA LEILÕES AO VIVO em JOSÉ BONIFÁCIO/SP | LEILÃO DE GADO",
-     "d": "2026-12-22T01:46:33+00:00"
-    },
-    {
-     "v": "U3-slzQv0LI",
-     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-20T06:50:40+00:00"
-    },
-    {
-     "v": "lx56FgWXmKw",
-     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
-     "d": "2026-12-19T01:39:00+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCTQ3gFTy-6jTITsWXsYuMnA"
   },
   {
    "id": "UCumKvcgpO2MCQ45pi-fXf_g",
@@ -133,6 +40,11 @@
    "titulo": "",
    "erro": "sem status",
    "recentes": [
+    {
+     "v": "G1CCU_r6Djs",
+     "t": "Frente fria provoca temporais na Região Sul neste sábado | 26/12/2026",
+     "d": "2026-12-26T04:00:13+00:00"
+    },
     {
      "v": "2cUuh-bourE",
      "t": "Calor intenso e tempo firme predominam no Brasil nesta sexta-feira | 25/12/2026",
@@ -157,11 +69,6 @@
      "v": "1uoP4pTUoqk",
      "t": "Canal do Boi News | 23/12/2026",
      "d": "2026-12-24T03:20:36+00:00"
-    },
-    {
-     "v": "xm60G0z5on8",
-     "t": "Bom Dia Produtor | 23/12/2026",
-     "d": "2026-12-24T00:50:35+00:00"
     }
    ]
   }
