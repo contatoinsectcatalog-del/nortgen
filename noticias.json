@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T23:38:28.779Z",
+ "atualizado": "2026-12-27T05:37:14.985Z",
  "itens": [
   {
    "t": "Preço do milho pode cair em 2027? Veja o alerta da Conab",
@@ -107,6 +107,16 @@
    "prev": 2
   },
   {
+   "t": "Paraná: Valor Bruto Produção alcança R$ 216,7 bilhões em 2026",
+   "fonte": "NPDiário",
+   "link": "https://npdiario.com.br/economia/valor-bruto-de-producao-alcancar-r-2167-bilhoes-em-2026/",
+   "data": "2026-12-25T15:20:13.000Z",
+   "tema": "Mercado",
+   "img": "https://npdiario.com.br/wp-content/uploads/2026/12/054a0995.jpg-scaled.jpg",
+   "resumo": "Projeção é do Departamento de Economia Rural (Deral) O Valor Bruto da Produção (VBP) agropecuária do Paraná deve atingir R$ 216,7 bilhões em 2026, crescimento de 1,7% em relação ao ano anterior. A projeção foi divulgada nesta terça-feira (22) pelo Departamento de Economia Rural (Deral), da…",
+   "prev": 2
+  },
+  {
    "t": "Preço da soja cai em Chicago e em Paranaguá na semana do Natal",
    "fonte": "MT HOJE",
    "link": "https://www.mthoje.com.br/geral/id-759234/preco_da_soja_cai_em_chicago_e_em_paranagua_na_semana_do_natal",
@@ -167,16 +177,6 @@
    "prev": 2
   },
   {
-   "t": "Arroba do boi gordo permanece em R$ 400 em Feira de Santana com mercado interno retraído",
-   "fonte": "Grupo Lomes de Comunicação",
-   "link": "https://glomes.com.br/arroba-do-boi-gordo-permanece-em-r-400-em-feira-de-santana-com-mercado-interno-retraido/",
-   "data": "2026-12-24T21:16:00.000Z",
-   "tema": "Boi gordo",
-   "img": "https://glomes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-08.15.50.jpeg",
-   "resumo": "O preço da arroba do boi gordo permanece em R$ 400 nesta semana, em Feira de Santana, segundo levantamento da Cooperfeira.",
-   "prev": 2
-  },
-  {
    "t": "Mercado do boi gordo mantém firmeza em SP, relata a Scot Consultoria",
    "fonte": "Portal DBO",
    "link": "https://portaldbo.com.br/mercado-do-boi-gordo-mantem-firmeza-em-sp-relata-a-scot-consultoria/",
@@ -186,11 +186,21 @@
    "resumo": ""
   },
   {
-   "t": "Preços do boi gordo estreiam a semana com preços firmes e perspectivas de alta",
+   "t": "Variedades de cores, os melhores preços e aquele atendimento de primeira só aqui na Mundial Tintas.",
+   "fonte": "Patrocínio Online",
+   "link": "https://patrocinioonline.com.br/noticia/variedades-de-cores-os-melhores-precos-e-aquele-atendimento-de-primeira-so-aqui-na-mundial-tintas-84830.html",
+   "data": "2026-12-24T18:50:49.000Z",
+   "tema": "Mercado",
+   "img": "https://patrocinioonline.com.br/media/noticia/whatsapp-image-2026-03-24-at-105335-1_qSL2yrQ.jpg",
+   "resumo": "Fale conosco agora no: Whatsapp 34 9 9142-4725 ou ligue no nosso fixo 34 3831-5073 , não perca tempo e FAÇA SEU ORÇAMENTO CONOSCO;",
+   "prev": 2
+  },
+  {
+   "t": "Cotações diárias do Agro",
    "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/radar/precos-do-boi-gordo-estreiam-a-semana-com-precos-firmes-e-perspectivas-de-alta/",
+   "link": "https://www.canalrural.com.br/cotacoes/",
    "data": "2026-12-24T17:50:00.000Z",
-   "tema": "Boi gordo",
+   "tema": "Mercado",
    "img": "",
    "resumo": ""
   },
@@ -332,16 +342,6 @@
    "tema": "Grãos",
    "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/4f61bbd9-bcee-4e70-21f4-c7a6538cad00/og",
    "resumo": "Os preços do trigo na Índia recuam ligeiramente, pois os moinhos compram apenas para necessidades próximas e os amplos estoques governamentais limitam as altas. EUR 0.238/kg EXW; perspectiva de curto prazo predominantemente lateralizada.",
-   "prev": 2
-  },
-  {
-   "t": "Preço do dólar cai 0,10% e fecha a R$ 5,64; euro recua para R$ 6,03",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/preco-do-dolar-cai-0-10-e-fecha-a-r-5-64-euro-recua-para-r-6-03-bras2617686",
-   "data": "2026-12-23T23:40:00.000Z",
-   "tema": "Mercado",
-   "img": "https://cdn.brasil61.com/ZwMAHYvcPSAxkqbfinJGAnUm?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Moeda norte-americana perdeu força diante do real em pregão de menor liquidez; investidores acompanharam dados de inflação e anúncio de integrantes da futura equipe econômica",
    "prev": 2
   },
   {
