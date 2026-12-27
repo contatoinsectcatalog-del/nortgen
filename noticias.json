@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-27T18:51:47.219Z",
+ "atualizado": "2026-12-27T23:47:20.914Z",
  "itens": [
+  {
+   "t": "Etanol pode ganhar novos mercados em 2027, mas clima preocupa setor",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/etanol-acucar/etanol-pode-ganhar-novos-mercados-em-2027-mas-clima-preocupa-setor/",
+   "data": "2026-12-27T20:03:00.000Z",
+   "tema": "Mercado",
+   "resumo": "Diretor-executivo da Unica aponta oportunidades nos transportes marítimo e aéreo e na ampliação da mistura à gasolina, enquanto o El Niño desafia a produção de cana-de-açúcar",
+   "img": "https://www.youtube.com/embed/v9Fs_JPw8I4",
+   "prev": 2
+  },
   {
    "t": "Preço da soja em 2027 depende de três números que podem anular uma alta em Chicago",
    "fonte": "CompreRural",
@@ -214,6 +224,16 @@
    "prev": 2
   },
   {
+   "t": "Preços do milho recuam na Índia, 25 dez. 2026: EUR 0.266/kg FOB",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milho-recuam-na-india-com-realizacao-de-lucros-e-menor-compra-para-etanol",
+   "data": "2026-12-25T05:51:15.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/267a217c-2385-45e0-c730-1db323ead000/og",
+   "resumo": "Os preços do milho na Índia recuam das máximas, com EUR 0.266/kg FOB França e estoques apertados; a realização de lucros pesa agora, mas a forte demanda por etanol e ração sustenta uma perspectiva mais firme.",
+   "prev": 2
+  },
+  {
    "t": "Preços do milho mistos na UE, 25 dez 2026: EUR 0.266/kg FOB",
    "fonte": "CMB News",
    "link": "https://commodity-board.com/precos-do-milho-mistos-com-aumento-das-importacoes-de-milho-da-ue-e-intensificacao-da-concorrencia-entre-brasil-e-eua",
@@ -242,25 +262,6 @@
    "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/d780aae0-2a19-42a3-3507-447adfd9e800/og",
    "resumo": "O milho em Odesa é negociado a EUR 0.16/kg FCA, estável, enquanto pisos baixos de exportação, gargalos logísticos e prêmios firmes na UE moldam uma perspectiva de curto prazo lateral.",
    "prev": 2
-  },
-  {
-   "t": "Boletim Agropecuário aponta impactos do clima e variações nos preços agrícolas em Santa Catarina",
-   "fonte": "Rádio Clube de Canoinhas",
-   "link": "https://www.radioclubedecanoinhas.com.br/boletim-agropecuario-aponta-impactos-do-clima-e-variacoes-nos-precos-agricolas-em-santa-catarina",
-   "data": "2026-12-24T21:41:28.000Z",
-   "tema": "Mercado",
-   "img": "https://www.radioclubedecanoinhas.com.br/admin/uploads/media_1797619127_ed80db6a.jpg",
-   "resumo": "Levantamento da Epagri/Cepa apresenta dados sobre produção, comercialização e desempenho das principais cadeias produtivas catarinenses",
-   "prev": 2
-  },
-  {
-   "t": "Mercado do boi gordo mantém firmeza em SP, relata a Scot Consultoria",
-   "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/mercado-do-boi-gordo-mantem-firmeza-em-sp-relata-a-scot-consultoria/",
-   "data": "2026-12-24T18:54:46.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Arrobas de boi gordo por bezerro: maior custo da reposição do rebanho da história",
