@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-27T13:06:09.839Z",
+ "atualizado": "2026-12-27T18:51:47.219Z",
  "itens": [
+  {
+   "t": "Preço da soja em 2027 depende de três números que podem anular uma alta em Chicago",
+   "fonte": "CompreRural",
+   "link": "https://www.comprerural.com/preco-da-soja-2027-dolar-chicago/",
+   "data": "2026-12-27T16:12:58.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Preço do milho pode cair em 2027? Conab alerta para pressão sobre produtores",
+   "fonte": "Agro Noticia",
+   "link": "https://agronoticia.com.br/noticia/30001/preco-do-milho-pode-cair-em-2027-conab-alerta-para-pressao-sobre-produtores.html",
+   "data": "2026-12-27T12:43:50.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
+  },
   {
    "t": "Exportações de sorgo disparam com abertura do mercado chinês",
    "fonte": "Canal Rural",
@@ -14,7 +32,7 @@
   {
    "t": "Arroba a R$ 410 em 2027? Veja quanto muda a receita de um boi de 20 arrobas",
    "fonte": "CompreRural",
-   "link": "https://www.comprerural.com/arroba-a-r-410-em-2027-boi-gordo/",
+   "link": "https://www.comprerural.com/?p",
    "data": "2026-12-27T11:00:00.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -59,15 +77,6 @@
    "resumo": ""
   },
   {
-   "t": "Preço do milho pode cair em 2027? Veja o alerta da Conab",
-   "fonte": "Dinheiro Rural",
-   "link": "https://dinheirorural.com.br/preco-milho-2027-conab-pressao-produtores",
-   "data": "2026-12-26T14:20:58.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Agropecuária cearense projeta VBP de R$ 22,82 bilhões em 2026",
    "fonte": "OpiniãoCE",
    "link": "https://www.opiniaoce.com.br/colunas/agropecuaria-cearense-projeta-vbp-de-r-2282-bilhoes-em-2026/",
@@ -82,8 +91,9 @@
    "link": "https://gazetadetoledo.com.br/precos-do-suino-vivo-e-da-carcaca-suina-avancam-boi-gordo-sobe-030-e-frango-registra-alta/",
    "data": "2026-12-26T11:17:16.000Z",
    "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
+   "img": "https://pub-a1ff4eb730404ecd886c71cfc20eda33.r2.dev/2026/12/porco-1.jpg",
+   "resumo": "Suíno vivo em Minas Gerais chega a R$ 5,85 por quilo, com valorização diária de 1,74%. Carcaça suína especial atinge R$ 8,67, enquanto frango congelado e resfriado avançam em São Paulo. O preço do suíno vivo registrou alta em Minas Gerais nesta quarta-feira (23). Segundo os indicadores do Centro…",
+   "prev": 2
   },
   {
    "t": "Venda de carne bovina sobe no final de dezembro, após período mais fraco!",
@@ -132,15 +142,6 @@
    "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/0d2e3dfc-512e-401a-515d-5523d9e7fe00/og",
    "resumo": "Os preços das passas recuam para EUR 1.9/kg FCA com oferta turca e afegã mais fraca, fortes importações da UE e demanda estável, apontando para níveis de curto prazo majoritariamente estáveis.",
    "prev": 2
-  },
-  {
-   "t": "Etanol de milho ganha usina de R$ 2,4 bi em Goiás - BNT",
-   "fonte": "BNT - Boca no Trombone",
-   "link": "https://bntonline.com.br/etanol-de-milho-ganha-usina-de-2-4-bi-em-goias/",
-   "data": "2026-12-25T23:47:00.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Etanol de milho ganha usina de R$ 2,4 bilhões em Goiás; veja se o combustível pode ficar mais barato",
@@ -213,16 +214,6 @@
    "prev": 2
   },
   {
-   "t": "Preços do milho recuam na Índia, 25 dez. 2026: EUR 0.266/kg FOB",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milho-recuam-na-india-com-realizacao-de-lucros-e-menor-compra-para-etanol",
-   "data": "2026-12-25T05:51:15.000Z",
-   "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/267a217c-2385-45e0-c730-1db323ead000/og",
-   "resumo": "Os preços do milho na Índia recuam das máximas, com EUR 0.266/kg FOB França e estoques apertados; a realização de lucros pesa agora, mas a forte demanda por etanol e ração sustenta uma perspectiva mais firme.",
-   "prev": 2
-  },
-  {
    "t": "Preços do milho mistos na UE, 25 dez 2026: EUR 0.266/kg FOB",
    "fonte": "CMB News",
    "link": "https://commodity-board.com/precos-do-milho-mistos-com-aumento-das-importacoes-de-milho-da-ue-e-intensificacao-da-concorrencia-entre-brasil-e-eua",
@@ -272,42 +263,33 @@
    "resumo": ""
   },
   {
-   "t": "Variedades de cores, os melhores preços e aquele atendimento de primeira só aqui na Mundial Tintas.",
-   "fonte": "Patrocínio Online",
-   "link": "https://patrocinioonline.com.br/noticia/variedades-de-cores-os-melhores-precos-e-aquele-atendimento-de-primeira-so-aqui-na-mundial-tintas-84830.html",
-   "data": "2026-12-24T18:50:49.000Z",
-   "tema": "Mercado",
-   "img": "https://patrocinioonline.com.br/media/noticia/whatsapp-image-2026-03-24-at-105335-1_qSL2yrQ.jpg",
-   "resumo": "Fale conosco agora no: Whatsapp 34 9 9142-4725 ou ligue no nosso fixo 34 3831-5073 , não perca tempo e FAÇA SEU ORÇAMENTO CONOSCO;",
-   "prev": 2
-  },
-  {
-   "t": "Cotações diárias do Agro",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/cotacoes/",
-   "data": "2026-12-24T17:50:00.000Z",
-   "tema": "Mercado",
+   "t": "Arrobas de boi gordo por bezerro: maior custo da reposição do rebanho da história",
+   "fonte": "Farmnews",
+   "link": "https://www.farmnews.com.br/mercado/arrobas-de-boi-gordo-por-bezerro-maior-custo-da-reposicao-do-rebanho-da-historia/",
+   "data": "2026-12-24T10:10:34.000Z",
+   "tema": "Reposição",
+   "resumo": "O indicador de arrobas de boi gordo por bezerro renovou a máxima em 2026, indicando o maior custo de reposição do rebanho da história. O ano de 2026 foi marcado por preço recorde do bezerro, o que pressionou o poder de compra daqueles que dependem da reposição do rebanho no mercado. Em 2026.…",
    "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preço do suíno vivo sobe 14,5% em dezembro em Minas Gerais",
-   "fonte": "TV Sim Brasil",
-   "link": "https://tvsimbrasil.com.br/mg/minas-gerais/agro/noticia/2026/12/24/preco-suino-vivo-sobe-14-5-dezembro-minas-gerais",
-   "data": "2026-12-24T15:44:25.000Z",
-   "tema": "Mercado",
-   "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2Fdecd0e3b-5f3c-43c6-9f3f-7045341c963d.webp&w=1200&q=75",
-   "resumo": "O preço do suíno vivo em Minas Gerais chegou a R$ 5,85 por quilo na quarta-feira (23 de dezembro), alta de 14,48% em dezembro, puxada pelas festas de fim de",
    "prev": 2
   },
   {
-   "t": "Boi gordo perde força às vésperas do Natal; veja as cotações",
-   "fonte": "Prensa Mercosur",
-   "link": "https://prensamercosur.org/2026/12/24/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/",
-   "data": "2026-12-24T14:13:59.000Z",
+   "t": "Preço futuro do boi gordo para março de 2027 cai, mas segue próximo da máxima",
+   "fonte": "Farmnews",
+   "link": "https://www.farmnews.com.br/mercado/preco-futuro-do-boi-gordo-marco-de-2027-cai-mas-segue-proximo-da-maxima/",
+   "data": "2026-12-23T12:38:15.000Z",
    "tema": "Boi gordo",
-   "img": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/boi-gordo-mt.jpg",
-   "resumo": "O mercado físico do boi gordo volta a se deparar com lentidão nos negócios nesta quarta-feira (23), às vésperas do feriado prolongado de Natal, com ajustes pontuais em ambas as direções e predominância de recuos…",
+   "resumo": "O preço futuro do boi gordo para março de 2027 caiu na parcial de dezembro, mas se mantém próximo da máxima para o vencimento. O contrato de março de 2027 na B3 encerrou dezembro (22) ajustado a R$407,8 por arroba, queda de 0,7% em relação ao fim de novembro, quando estava em R$410,6. O movimento,…",
+   "img": "",
+   "prev": 2
+  },
+  {
+   "t": "Preço do bezerro foi histórico em 2026 e o que esperar de 2027?",
+   "fonte": "Farmnews",
+   "link": "https://www.farmnews.com.br/mercado/preco-do-bezerro-foi-historico-em-2026-e-o-que-esperar-de-2027/",
+   "data": "2026-12-23T11:35:03.000Z",
+   "tema": "Reposição",
+   "resumo": "O preço do bezerro em 2026 superou em todos os meses do ano os valores de 2025 e o que esperar para 2027? O ano de 2026 foi recorde de preço do bezerro, com os valores nominais em patamares muito acima do praticado no mesmo período do ano anterior (primeira Figura). Em geral o preço do…",
+   "img": "",
    "prev": 2
   },
   {
@@ -329,20 +311,9 @@
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Matéria-prima do chocolate fecha com alta de £72, a £4.738 por tonelada, após atingirem uma máxima de 3 meses e meio de £4.769",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/Larissa-tamanho-site-2026-12-21T171738.630-1200x675.png",
    "prev": 2
-  },
-  {
-   "t": "Importação de Soja Brasileira Pela China Recua 35% em Novembro",
-   "fonte": "Forbes Agro",
-   "link": "https://forbes.com.br/forbes-agro/2026/12/importacao-de-soja-brasileira-pela-china-recua-35-em-novembro/",
-   "data": "2026-12-20T17:06:00.000Z",
-   "tema": "Grãos",
-   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. No acumulado de janeiro a novembro, embarques brasileiros somam 76,27 milhões de toneladas, queda de 0,5% na comparação anual",
-   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_soja_vagens_plantacao_REUTERS_21.12.2026-1200x675.jpg",
-   "prev": 2
   }
  ],
  "erros": [
-  "Compre Rural: 403 https://www.comprerural.com/feed/",
-  "Farmnews: fetch failed"
+  "Compre Rural: 403 https://www.comprerural.com/feed/"
  ]
 }
