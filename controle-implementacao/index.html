@@ -44,9 +44,11 @@ section h2{font-size:18px;display:flex;justify-content:space-between;gap:10px;al
   <div class="res"><div class="card big" id="big"></div><div class="card" id="areas"></div></div>
   <div class="fl" id="fl"></div>
   <div id="lista" style="display:flex;flex-direction:column;gap:18px"></div>
-  <div class="fl ft"><span>As mudanças ficam gravadas neste navegador.</span><button class="b" id="bk">Salvar cópia</button><button class="b" id="ab">Abrir cópia</button><button class="b" id="im">Imprimir</button><input type="file" id="arq" accept=".json" hidden></div>
+  <div class="fl ft"><span id="sit">As mudanças ficam gravadas neste navegador.</span><button class="b" id="sai" hidden>Sair</button><button class="b" id="bk">Salvar cópia</button><button class="b" id="ab">Abrir cópia</button><button class="b" id="im">Imprimir</button><input type="file" id="arq" accept=".json" hidden></div>
 </main>
 <div id="toast" role="status" hidden></div>
+<script src="../banco-config.js?v=202612282200"></script>
+<script src="../banco.js?v=202612282200"></script>
 <script>
 'use strict';
 // Situações: feito | and (em andamento) | espera (depende de alguém) | afazer
@@ -64,16 +66,16 @@ const BASE = [
   ['j3','João','Ligar o João a uma IA de verdade','afazer','Edimilson','','Precisa de um servidor e tem custo por uso.'],
   ['c1','Clientes','Painel de Clientes com mapa de satélite','feito','Edimilson','2026-12-28','Liga compradores e vendedores por etiqueta de produto.'],
   ['c2','Clientes','Cadastrar os primeiros clientes reais','espera','Você e sócios','','Apagar os exemplos antes de começar.'],
-  ['c3','Clientes','Receber o pré-cadastro do site direto no painel','afazer','Edimilson','','Depende do banco de dados.'],
+  ['c3','Clientes','Receber o pré-cadastro do site direto no painel','and','Edimilson','','Pronto e testado. Começa a valer quando a conta do banco for ligada.'],
   ['f1','Teste com usuários','Acesso de usuário comum para a Flora','feito','Edimilson','2026-12-28','Sem painel administrativo.'],
-  ['f2','Teste com usuários','Pontos, níveis, missões, selos e ranking','feito','Edimilson','2026-12-28','Os outros participantes do ranking são exemplos.'],
+  ['f2','Teste com usuários','Pontos, níveis, missões, selos e ranking','feito','Edimilson','2026-12-28','Aprovado. Sem participantes de exemplo: começa com a Flora.'],
   ['f3','Teste com usuários','Flora testar e mandar a opinião','espera','Flora','','O envio é pela aba Minha jornada.'],
   ['f4','Teste com usuários','Ajustar o app com o que a Flora apontar','afazer','Edimilson','',''],
-  ['f5','Teste com usuários','Ranking de verdade entre usuários','afazer','Edimilson','','Depende do banco de dados.'],
+  ['f5','Teste com usuários','Ranking de verdade entre usuários','and','Edimilson','','Pronto e testado. Começa a valer quando a conta do banco for ligada.'],
   ['b1','Banco de dados e segurança','Estrutura do banco pronta','feito','Edimilson','2026-12-19','Falta só criar a conta e ligar.'],
-  ['b2','Banco de dados e segurança','Criar a conta no Supabase','espera','Você','','Passar o endereço e a chave "anon". A chave "service_role" não se manda para ninguém.'],
-  ['b3','Banco de dados e segurança','Ligar pré-cadastro, pedidos e avisos ao banco','afazer','Edimilson','',''],
-  ['b4','Banco de dados e segurança','Login seguro para cada pessoa','afazer','Edimilson','','O login de hoje só trava a tela. Resolver antes de guardar dados reais no site.'],
+  ['b2','Banco de dados e segurança','Criar a conta no Supabase','espera','Você','','Seguir o LEIA-ME da pasta banco-de-dados. Passar o endereço e a Publishable key. A chave secreta não se manda para ninguém.'],
+  ['b3','Banco de dados e segurança','Ligar pré-cadastro, pedidos e avisos ao banco','and','Edimilson','','Pré-cadastro e pedidos prontos e testados; valem quando a conta for ligada. Falta o aviso do Ao vivo.'],
+  ['b4','Banco de dados e segurança','Login seguro para cada pessoa','and','Edimilson','','Pronto e testado. Começa a valer quando a conta do banco for ligada.'],
   ['l1','Loja e empresa','Decidir domínio próprio','espera','Você e sócios','',''],
   ['l2','Loja e empresa','Conta da Play Store: pessoal ou CNPJ','espera','Você e sócios','',''],
   ['l3','Loja e empresa','Escolher a forma de receber pagamentos','espera','Você e sócios','','Hoje o pedido vai para o WhatsApp, sem cobrança no site.'],
@@ -87,13 +89,16 @@ let D = null; try { D = JSON.parse(localStorage.getItem(K)); } catch (e) {} if (
 const junta = () => BASE.forEach(([id, a, n, s, r, p, o]) => { if (!D.vistos.includes(id)) { D.vistos.push(id); D.t.push({ id, a, n, s, r, p, o }); } });
 // Ajuste de 28/12: responsável Edimilson e data de conclusão no que já estava gravado no navegador
 function ajusta() {
-  if (D.m >= 1) return; D.m = 1;
+  // 28/12, noite: banco preparado. Só muda o que ninguém mexeu.
+  if (!(D.m >= 2)) ['c3', 'f2', 'f5', 'b2', 'b3', 'b4'].forEach(id => { const x = D.t.find(y => y.id === id), b = BASE.find(y => y[0] === id); if (x && ['afazer', b[3]].includes(x.s)) { x.s = b[3]; x.o = b[6]; } });
+  const antes = D.m || 0; D.m = 2; if (antes >= 1) return;
   D.t.forEach(x => { x.r = String(x.r || '').replace(/Claude/g, 'Edimilson'); if (x.s === 'feito' && !x.p) x.p = (BASE.find(b => b[0] === x.id && b[3] === 'feito') || [])[5] || hoje(); });
 }
 const hoje = () => new Date().toLocaleDateString('sv-SE');
+const NB = window.NGB && window.NGB.ligado ? window.NGB : null; // banco de dados ligado
 junta(); ajusta();
 let F = '';
-const grava = () => { try { localStorage.setItem(K, JSON.stringify(D)); } catch (e) { toast('Não consegui gravar. Use Salvar cópia.'); } };
+const grava = () => { if (NB) return espelho.salva(); try { localStorage.setItem(K, JSON.stringify(D)); } catch (e) { toast('Não consegui gravar. Use Salvar cópia.'); } };
 let tt; const toast = (t) => { const e = $('#toast'); e.textContent = t; e.hidden = false; clearTimeout(tt); tt = setTimeout(() => e.hidden = true, 3200); };
 const areas = () => [...new Set(D.t.map(x => x.a))];
 function topo() {
@@ -114,14 +119,32 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if ('f' in b.dataset) { F = b.dataset.f; tudo(); }
   else if (b.className === 'x') { b.className = 'x ok'; b.textContent = 'Apagar?'; setTimeout(() => { if (b.isConnected) { b.className = 'x'; b.textContent = '×'; } }, 4000); }
-  else if (b.className === 'x ok') { const id = tarefa(b).id; D.t = D.t.filter(x => x.id !== id); grava(); tudo(); }
+  else if (b.className === 'x ok') { const x = tarefa(b), id = x.id; if (NB) (D.fora = D.fora || []).push({ id, a: x.a, n: x.n, s: x.s, r: x.r || '', p: x.p || null, o: x.o || '', ordem: x.k ?? 0, apagada: true }); D.t = D.t.filter(x => x.id !== id); grava(); tudo(); }
   else if (b.id === 'nova') { F = ''; const t = { id: 'n' + Date.now(), a: 'Novas tarefas', n: 'Nova tarefa', s: 'afazer', r: '', p: '', o: '' }; D.t.push(t); grava(); tudo(); const i = $(`[data-id="${t.id}"] .nm`); i.scrollIntoView({ block: 'center' }); i.focus(); i.select(); }
   else if (b.id === 'im') print();
+  else if (b.id === 'sai') { NB.sair(); location.reload(); }
   else if (b.id === 'bk') { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(D, null, 1)], { type: 'application/json' })); a.download = `controle-nortgen-${hoje()}.json`; a.click(); }
   else if (b.id === 'ab') $('#arq').click();
 });
-$('#arq').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return; let d = null; try { d = JSON.parse(await f.text()); } catch (x) {} e.target.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do controle.'); D = d; junta(); ajusta(); grava(); tudo(); toast('Cópia aberta.'); });
-grava(); tudo();
+$('#arq').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return; let d = null; try { d = JSON.parse(await f.text()); } catch (x) {} e.target.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do controle.'); if (NB) { const ids = new Set(d.t.map(x => x.id)); d.t.forEach(x => delete x.k); d.t.push(...D.t.filter(x => !ids.has(x.id))); d.vistos = [...new Set([...d.vistos, ...D.vistos])]; d.fora = (D.fora || []).filter(x => !ids.has(x.id)); } D = d; junta(); ajusta(); grava(); tudo(); toast('Cópia aberta.'); });
+const espelho = NB && NB.espelho({
+  tabelas: ['controle_tarefas'], ordem: { controle_tarefas: 'ordem,id' }, apagar: false,
+  // tarefa apagada continua no banco marcada como apagada, para a lista inicial não trazer de volta
+  linhas: () => { let k = Math.max(-1, ...D.t.map(x => x.k ?? -1)); const l = D.t.map(x => ({ id: x.id, a: x.a, n: x.n, s: x.s, r: x.r || '', p: x.p || null, o: x.o || '', ordem: x.k ?? (x.k = ++k), apagada: false })), tem = new Set(l.map(x => x.id));
+    return { controle_tarefas: [...l, ...(D.fora || []).filter(x => !tem.has(x.id))] }; },
+  mostra: (b) => {
+    const ls = b.controle_tarefas.map(({ atualizado_em, ...x }) => x); if (!ls.length) return;
+    D = { m: 2, t: ls.filter(x => !x.apagada).map(x => ({ id: x.id, a: x.a, n: x.n, s: x.s, r: x.r, p: x.p || '', o: x.o, k: x.ordem })), vistos: ls.map(x => x.id), fora: ls.filter(x => x.apagada) }; tudo();
+  },
+  pode: () => !document.activeElement.matches('input,textarea,select'), avisa: toast, situacao: (t) => { $('#sit').textContent = t; }
+});
+if (!NB) grava();
+tudo();
+if (NB) (async function liga() {
+  $('#sai').hidden = false; await NB.portao();
+  try { const d = await espelho.inicia(), vazio = !d.controle_tarefas.length, n = D.t.length; junta(); if (vazio || D.t.length !== n) espelho.salva(vazio); else $('#sit').textContent = 'Tudo gravado no banco.'; tudo(); }
+  catch (e) { $('#sit').textContent = 'Sem conexão com o banco. Tentando de novo…'; setTimeout(liga, 8000); }
+})();
 </script>
 </body>
 </html>

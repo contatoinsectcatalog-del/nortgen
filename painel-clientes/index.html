@@ -148,6 +148,7 @@ main{padding-top:14px;gap:12px}.filt{padding:10px 14px}.fr{flex-wrap:nowrap}.fr>
   <img src="marca-ng.png" alt="Nortgen">
   <div><h1>Painel de Clientes</h1><p id="agora"></p></div>
   <span class="sp"></span>
+  <button class="b g" data-a="chegou" hidden></button>
   <button class="b d" data-a="novo-v">Novo vendedor</button>
   <button class="b g" data-a="novo-c">Novo cliente</button>
 </header>
@@ -188,18 +189,22 @@ main{padding-top:14px;gap:12px}.filt{padding:10px 14px}.fr{flex-wrap:nowrap}.fr>
   </section>
   <footer class="ft">
     <span id="aviso"></span>
+    <button class="b s g" data-a="levar" hidden>Enviar os dados deste navegador para o banco</button>
     <button class="b s" data-a="backup">Salvar cópia dos dados</button>
     <button class="b s" data-a="abrir">Abrir cópia</button>
     <button class="b s r" data-a="semex" id="semex">Apagar clientes de exemplo</button>
+    <button class="b s" data-a="sair" hidden>Sair</button>
     <input type="file" id="arq" accept=".json,application/json" hidden>
   </footer>
 </main>
 <dialog id="dlg"><form id="frm" novalidate></form></dialog>
 <datalist id="dl-cid"></datalist><datalist id="dl-tag"></datalist>
 <div id="toast" role="status" hidden></div>
+<script src="../banco-config.js?v=202612282200"></script>
+<script src="../banco.js?v=202612282200"></script>
 <script src="leaflet.js"></script>
 <script src="cidades.js"></script>
-<script src="dados.js?v=202612282000"></script>
-<script src="painel.js?v=202612282000"></script>
+<script src="dados.js?v=202612282200"></script>
+<script src="painel.js?v=202612282200"></script>
 </body>
 </html>

@@ -33,13 +33,16 @@ function inicial() {
 }
 const valido = (d) => d && d.v === 1 && ['pessoas', 'dem', 'of'].every(k => Array.isArray(d[k])) && d.pessoas.every(p => p && p.id && p.nome && isFinite(p.lat) && isFinite(p.lng) && Array.isArray(p.log));
 let DB, semGravar = false;
+// NB = banco de dados ligado (../banco-config.js preenchido). null = os dados ficam neste navegador.
+const NB = window.NGB && window.NGB.ligado ? window.NGB : null;
 function ler() { try { const d = JSON.parse(localStorage.getItem(CHAVE)); return valido(d) ? d : null; } catch (e) { return null; } }
-DB = ler() || inicial();
+DB = NB ? { v: 1, pessoas: [], dem: [], of: [] } : ler() || inicial();
 // guarda o dia em que cada procura entrou na situação atual (dst); stA = última situação vista
 function marcaDatas() { DB.dem.forEach(d => { if (d.stA !== d.st) { d.dst = d.stA === undefined ? d.dst || d.data || dia() : dia(); d.stA = d.st; } }); }
 marcaDatas();
 function salvar() {
   marcaDatas();
+  if (NB) { espelho.salva(); tudo(); return; }
   try { localStorage.setItem(CHAVE, JSON.stringify(DB)); semGravar = false; } catch (e) { semGravar = true; toast('Não consegui gravar neste navegador. Use "Salvar cópia dos dados".'); }
   tudo();
 }
@@ -278,21 +281,22 @@ function tabela() {
 function tudo() {
   resumo(); filtros(); barras(); tabela(); lateral(); desenhar();
   const ex = DB.pessoas.some(p => p.tipo === 'c' && p.demo); $('#semex').hidden = !ex;
-  $('#aviso').textContent = (ex ? 'Os clientes "exemplo" são inventados e os anúncios são demonstrativos. ' : '') + 'Os dados ficam só neste navegador; salve uma cópia de vez em quando.';
+  $('#aviso').textContent = (ex ? 'Os clientes "exemplo" são inventados e os anúncios são demonstrativos. ' : '') + (NB ? situacaoBanco : 'Os dados ficam só neste navegador; salve uma cópia de vez em quando.');
+  if (NB) botoesBanco();
 }
 
 /* ---------- cadastro ---------- */
 let edt = null;
 const linha = (v, x = {}) => `<div class="li ${v ? 'v' : ''}" data-id="${esc(x.id || '')}"><input data-k="tag" list="dl-tag" placeholder="Produto" aria-label="Produto" value="${esc(x.tag || '')}" maxlength="40"><input data-k="qtd" type="number" min="0" step="any" placeholder="Qtd." aria-label="Quantidade" value="${x.qtd ?? ''}"><input data-k="un" placeholder="Unidade" aria-label="Unidade" value="${esc(x.un || '')}" maxlength="20">${v ? `<input data-k="preco" type="number" min="0" step="any" placeholder="Preço R$" aria-label="Preço" value="${x.preco || ''}">` : ''}<button type="button" data-tira aria-label="Tirar produto">×</button></div>`;
 function formulario(tipo, p, loc) {
-  edt = { tipo, id: p ? p.id : null, loc }; const v = tipo === 'v', its = p ? (v ? ofDe(p.id) : demDe(p.id)) : [];
-  $('#frm').innerHTML = `<h2>${p ? 'Editar' : 'Novo'} ${v ? 'vendedor' : 'cliente'}</h2>
+  edt = { tipo, id: p ? p.id || null : null, loc, site: p && p.site }; const v = tipo === 'v', its = p && p.id ? (v ? ofDe(p.id) : demDe(p.id)) : [];
+  $('#frm').innerHTML = `<h2>${p && p.id ? 'Editar' : 'Novo'} ${v ? 'vendedor' : 'cliente'}</h2>
   <div class="f2"><label class="fld">Nome<input name="nome" value="${esc(p ? p.nome : '')}" maxlength="80"></label><label class="fld">WhatsApp com DDD<input name="fone" inputmode="tel" value="${esc(p ? p.fone : '')}" maxlength="20"></label></div>
-  <label class="fld">Cidade<input name="cidade" list="dl-cid" autocomplete="off" placeholder="Comece a digitar e escolha na lista" value="${p ? esc(p.cidade + ', ' + p.uf) : loc ? esc(loc.cid) : ''}"></label>${loc && loc.ponto ? '<p class="mu">O local fica marcado no ponto exato do mapa.</p>' : ''}
+  <label class="fld">Cidade<input name="cidade" list="dl-cid" autocomplete="off" placeholder="Comece a digitar e escolha na lista" value="${p ? esc([p.cidade, p.uf].filter(Boolean).join(', ')) : loc ? esc(loc.cid) : ''}"></label>${loc && loc.ponto ? '<p class="mu">O local fica marcado no ponto exato do mapa.</p>' : ''}
   <div><h3 style="font-size:14px;margin-bottom:8px">${v ? 'Produtos que vende' : 'Produtos que procura'}</h3><div id="lis">${its.map(x => linha(v, x)).join('') || linha(v)}</div><button type="button" class="b s" id="mais">Incluir outro produto</button></div>
   <label class="fld">Observações<textarea name="obs" maxlength="600">${esc(p ? p.obs : '')}</textarea></label>
   <p class="err" id="ferr" role="alert" hidden></p>
-  <div class="ac">${p ? '<button type="button" class="b r" id="apaga">Apagar</button>' : ''}<span style="flex:1"></span><button type="button" class="b" id="fecha">Cancelar</button><button class="b g">Salvar</button></div>`;
+  <div class="ac">${p && p.id ? '<button type="button" class="b r" id="apaga">Apagar</button>' : ''}<span style="flex:1"></span><button type="button" class="b" id="fecha">Cancelar</button><button class="b g">Salvar</button></div>`;
   $('#dlg').showModal();
 }
 const CIDX = CIDADES.map(c => ({ c, k: norm(c.n), l: c.n + ', ' + c.uf }));
@@ -324,7 +328,7 @@ $('#frm').addEventListener('submit', e => {
   if (linhas.some(x => !(x.qtd > 0))) return erro('Informe a quantidade de cada produto.');
   linhas.forEach(x => { const conhecidas = [...Object.keys(TAGS), ...DB.of.map(o => o.tag), ...DB.dem.map(d => d.tag)]; x.tag = conhecidas.find(k => norm(k) === norm(x.tag)) || x.tag; x.un = x.un || (TAGS[x.tag] || ['unidade'])[0]; });
   const c = iguais[0].c; let p = edt.id && P(edt.id);
-  if (!p) { p = { id: uid(), tipo: edt.tipo, exato: false, demo: false, prox: v ? '' : dia(1), log: [{ d: dia(), t: 'Cadastro feito no painel' }] }; DB.pessoas.push(p); }
+  if (!p) { p = { id: uid(), tipo: edt.tipo, exato: false, demo: false, prox: v ? '' : dia(1), log: [{ d: dia(), t: edt.site ? 'Veio do pré-cadastro do site' : 'Cadastro feito no painel' }] }; DB.pessoas.push(p); }
   if (p.cidade !== c.n || p.uf !== c.uf) Object.assign(p, { cidade: c.n, uf: c.uf, lat: c.lat, lng: c.lng, exato: false });
   if (edt.loc && edt.loc.ponto && edt.loc.cid === iguais[0].l) Object.assign(p, { lat: +edt.loc.lat.toFixed(6), lng: +edt.loc.lng.toFixed(6), exato: true });
   Object.assign(p, { nome, fone, obs: f.elements.obs.value.trim() });
@@ -336,6 +340,7 @@ $('#frm').addEventListener('submit', e => {
     const antes = demDe(p.id), novas = linhas.map(x => { const a = antes.find(d => d.id === x.id); return a && a.tag === x.tag ? { ...a, qtd: x.qtd, un: x.un } : { id: uid(), cli: p.id, tag: x.tag, qtd: x.qtd, un: x.un, st: 'Nova', of: '', data: dia() }; });
     DB.dem = DB.dem.filter(d => d.cli !== p.id).concat(novas);
   }
+  if (NB && edt.site) vistoSite(edt.site);
   $('#dlg').close(); sel = p.id; aba = p.tipo; salvar(); abrir(p.id, true); toast(`${v ? 'Vendedor' : 'Cliente'} salvo.`);
 });
 
@@ -478,6 +483,9 @@ document.addEventListener('click', e => {
   else if (s.a === 'perto') { const p = P(sel); map.setView([p.lat, p.lng], p.exato ? 16 : 13); }
   else if (s.a === 'tudo') { verTodos(); }
   else if (s.a === 'limpar') { limpaTudo(); redesenha(); }
+  else if (s.a === 'levar') { DB = ler() || DB; marcaDatas(); salvar(); verTodos(); toast('Enviando os dados deste navegador para o banco.'); }
+  else if (s.a === 'chegou') telaChegou();
+  else if (s.a === 'sair') { NB.sair(); location.reload(); }
   else if (s.a === 'semex') { if (!s.ok) { s.ok = 1; b.textContent = 'Toque de novo para apagar os exemplos'; setTimeout(() => { delete s.ok; b.textContent = 'Apagar clientes de exemplo'; }, 5000); return; } DB.pessoas.filter(p => p.tipo === 'c' && p.demo).forEach(p => removerPessoa(p.id)); sel = null; salvar(); toast('Exemplos apagados.'); }
   else if (s.a === 'backup') { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(DB, null, 1)], { type: 'application/json' })); a.download = `clientes-nortgen-${dia()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
   else if (s.a === 'abrir') $('#arq').click();
@@ -487,14 +495,61 @@ document.addEventListener('change', e => {
   if (t.id === 'fst') { F.st = t.value; redesenha(); } else if (t.id === 'fuf') { F.uf = t.value; redesenha(); }
   else if (t.dataset.st) { const d = DB.dem.find(x => x.id === t.dataset.st), m = !d.of && opcoes(d)[0], c = P(d.cli); if (['Conectada', 'Negociando', 'Fechada'].includes(t.value) && m) d.of = m.o.id; if (['Nova', 'Procurando'].includes(t.value)) d.of = ''; d.st = t.value; anota(c, `${d.tag}: ${t.value}`); salvar(); }
   else if (t.id === 'prox') { P(sel).prox = t.value; salvar(); }
-  else if (t.id === 'arq' && t.files[0]) { t.files[0].text().then(x => { let d = null; try { d = JSON.parse(x); } catch (er) {} t.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do painel.'); DB = d; sel = null; marcaDatas(); salvar(); toast('Cópia aberta: os dados do painel foram trocados.'); }); }
+  else if (t.id === 'arq' && t.files[0]) { t.files[0].text().then(x => { let d = null; try { d = JSON.parse(x); } catch (er) {} t.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do painel.'); if (NB) ['pessoas', 'of', 'dem'].forEach(k => { const ids = new Set(d[k].map(x => x.id)); d[k].push(...DB[k].filter(x => !ids.has(x.id))); }); DB = d; sel = null; marcaDatas(); salvar(); toast(NB ? 'Cópia aberta e somada ao que está no banco.' : 'Cópia aberta: os dados do painel foram trocados.'); }); }
 });
 document.addEventListener('submit', e => { if (e.target.id !== 'addlog') return; e.preventDefault(); const t = $('#nota').value.trim(); if (!t) return; anota(P(sel), t); salvar(); });
 document.addEventListener('fullscreenchange', () => { $('[data-a=cheia]').textContent = document.fullscreenElement ? 'Sair da tela cheia' : 'Tela cheia'; map.invalidateSize(); });
 new ResizeObserver(() => map.invalidateSize()).observe($('#map'));
-addEventListener('storage', e => { if (e.key === CHAVE && !$('#dlg').open) { DB = ler() || DB; marcaDatas(); tudo(); } }); // outra janela mudou os dados
+addEventListener('storage', e => { if (!NB && e.key === CHAVE && !$('#dlg').open) { DB = ler() || DB; marcaDatas(); tudo(); } }); // outra janela mudou os dados
 const relogio = () => { $('#agora').textContent = new Date().toLocaleString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); };
 relogio(); setInterval(relogio, 3e4);
 $('#dl-tag').innerHTML = Object.keys(TAGS).map(t => `<option value="${esc(t)}">`).join('');
+/* ---------- banco de dados ---------- */
+let situacaoBanco = 'Ligando ao banco…', chegou = [], bancoPronto = false;
+const nada = (s) => s || '';
+const espelho = NB && NB.espelho({
+  tabelas: ['crm_pessoas', 'crm_ofertas', 'crm_procuras', 'crm_historico'], ordem: { crm_historico: 'ordem' },
+  linhas: () => ({
+    crm_pessoas: DB.pessoas.map(p => ({ id: p.id, tipo: p.tipo, nome: p.nome, cidade: p.cidade, uf: p.uf, lat: p.lat, lng: p.lng, exato: !!p.exato, fone: p.fone || '', obs: p.obs || '', prox: p.prox || null, demo: !!p.demo })),
+    crm_ofertas: DB.of.map(o => ({ id: o.id, vend: o.vend, tag: o.tag, t: o.t, preco: o.preco || 0, qtd: o.qtd, un: o.un })),
+    crm_procuras: DB.dem.map(d => ({ id: d.id, cli: d.cli, tag: d.tag, qtd: d.qtd, un: d.un, st: d.st, of_id: O(d.of) ? d.of : null, data: d.data || null, dst: d.dst || null })),
+    crm_historico: DB.pessoas.flatMap(p => p.log.map(l => ({ id: l.id = l.id || uid(), pessoa: p.id, d: l.d, t: l.t })))
+  }),
+  mostra: (b) => {
+    DB = { v: 1, pessoas: b.crm_pessoas.map(p => ({ id: p.id, tipo: p.tipo, nome: p.nome, cidade: p.cidade, uf: p.uf, lat: p.lat, lng: p.lng, exato: p.exato, fone: p.fone, obs: p.obs, demo: p.demo, prox: nada(p.prox), log: [] })),
+      of: b.crm_ofertas.map(o => ({ id: o.id, vend: o.vend, tag: o.tag, t: o.t, preco: o.preco, qtd: o.qtd, un: o.un })),
+      dem: b.crm_procuras.map(d => ({ id: d.id, cli: d.cli, tag: d.tag, qtd: d.qtd, un: d.un, st: d.st, of: nada(d.of_id), data: nada(d.data), dst: nada(d.dst), stA: d.st })) };
+    const m = new Map(DB.pessoas.map(p => [p.id, p])); b.crm_historico.forEach(h => m.get(h.pessoa) && m.get(h.pessoa).log.push({ id: h.id, d: h.d, t: h.t }));
+    bancoPronto = true; tudo(); buscaChegou();
+  },
+  pode: () => !$('#dlg').open && !movendo && !document.activeElement.matches('input:not(#q),textarea,select'),
+  avisa: toast, situacao: (t) => { situacaoBanco = t; const ex = DB.pessoas.some(p => p.tipo === 'c' && p.demo); $('#aviso').textContent = (ex ? 'Os clientes "exemplo" são inventados e os anúncios são demonstrativos. ' : '') + t; }
+});
+function botoesBanco() {
+  $('[data-a=sair]').hidden = false; $('[data-a=levar]').hidden = !(bancoPronto && !DB.pessoas.length && ler());
+  const b = $('[data-a=chegou]'); b.hidden = !chegou.length; b.textContent = `Novos cadastros do site (${chegou.length})`;
+}
+async function buscaChegou() { try { chegou = await NB.ler('pessoas', 'no_painel=eq.false', 'criado_em.desc,id'); botoesBanco(); } catch (e) {} }
+async function vistoSite(id) { chegou = chegou.filter(x => x.id !== id); botoesBanco(); try { await NB.muda('pessoas', 'id=eq.' + id, { no_painel: true }); } catch (e) { toast('Não consegui marcar o cadastro do site como visto.'); } }
+function telaChegou() {
+  $('#frm').innerHTML = `<h2>Novos cadastros do site</h2><p class="mu">Leve para o painel quem interessa. Os produtos você confirma na tela seguinte.</p>${chegou.map(r => `<div style="border-top:1px solid var(--line);padding:12px 0"><b>${esc(r.nome)}</b> <span class="mu">${esc([r.cidade, r.uf].filter(Boolean).join(', '))} · ${{ comprador: 'quer comprar', vendedor: 'quer vender', ambos: 'compra e vende' }[r.perfil]} · ${new Date(r.criado_em).toLocaleDateString('pt-BR')}</span><p class="mu">${esc(r.interesses.join(', '))}</p>
+    <div class="ac" style="margin-top:8px"><button type="button" class="b s" data-dispensa="${esc(r.id)}">Dispensar</button>${r.perfil !== 'vendedor' ? `<button type="button" class="b s" data-leva="${esc(r.id)}" data-t="c">Levar como cliente</button>` : ''}${r.perfil !== 'comprador' ? `<button type="button" class="b s" data-leva="${esc(r.id)}" data-t="v">Levar como vendedor</button>` : ''}</div></div>`).join('')}<div class="ac"><span style="flex:1"></span><button type="button" class="b" id="fecha">Fechar</button></div>`;
+  if (!$('#dlg').open) $('#dlg').showModal();
+}
+$('#frm').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.dispensa) { await vistoSite(b.dataset.dispensa); chegou.length ? telaChegou() : $('#dlg').close(); }
+  if (b.dataset.leva) {
+    const r = chegou.find(x => x.id === b.dataset.leva), k = norm(r.cidade), c = CIDX.find(x => x.k === k && x.c.uf === r.uf);
+    $('#dlg').close();
+    formulario(b.dataset.t, { site: r.id, nome: r.nome, fone: r.whatsapp, cidade: c ? c.c.n : r.cidade || '', uf: r.uf || '', obs: [r.fazenda_empresa && 'Fazenda ou empresa: ' + r.fazenda_empresa, r.interesses.length && 'Interesses: ' + r.interesses.join(', '), r.tamanho_rebanho && 'Rebanho: ' + r.tamanho_rebanho, r.observacoes].filter(Boolean).join('\n').slice(0, 600) });
+  }
+});
 trocaFundo('sat'); tudo();
+if (NB) (async function liga() {
+  await NB.portao();
+  try { await espelho.inicia(); situacaoBanco = 'Tudo gravado no banco.'; tudo(); verTodos(); setInterval(() => { if (!document.hidden && !$('#dlg').open) buscaChegou(); }, 60000); }
+  catch (e) { situacaoBanco = 'Sem conexão com o banco. Tentando de novo…'; tudo(); setTimeout(liga, 8000); }
+})();
+
 document.fonts && document.fonts.ready.then(desenhar);

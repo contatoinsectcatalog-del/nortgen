@@ -412,6 +412,8 @@ nav.tabs a span{position:relative}
 <main id="view"><div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div></div></div><p class="pad">Carregando…</p></main>
 <nav class="tabs" id="tabs" aria-label="Navegação principal"></nav>
 </div>
+<script src="banco-config.js?v=202612282200"></script>
+<script src="banco.js?v=202612282200"></script>
 <script src="joao-base.js?v=202612201239"></script>
 <script src="joao-testes.js?v=202612201239"></script>
 <script>
@@ -516,6 +518,8 @@ const cardHTML = (it) => `<a class="card" href="#anuncio-${it.id}" style="text-d
 
 const S = { tab:'todos', cat:'Todos', raca:'Todas', reg:'brasil', pmax:0, q:'', favs:{}, form:{ perfil:'', interesses:[] }, err:'', sent:null, recs:[], dbState:'loading', adm:false, af:'todos', aq:'' };
 try { S.adm = localStorage.getItem('ng-adm') === '1' || sessionStorage.getItem('ng-adm') === '1'; } catch (e) {}
+// NB = banco de dados ligado (banco-config.js preenchido). null = protótipo, como antes.
+const NB = window.NGB && window.NGB.ligado ? window.NGB : null;
 let db = null, unsub = null;
 Object.assign(S, { cart: [], dq: {}, ship: 'entrega', pay: 'pix', addr: { nome: '', whats: '', local: '', cidade: 'Quixadá, CE' }, order: null, oerr: '' });
 try { S.cart = JSON.parse(localStorage.getItem('ng-cart') || '[]').filter(c => L.some(x => x.id === c.id)); } catch (e) {}
@@ -826,9 +830,9 @@ const V = {
     const wa = `https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent(orderText(o))}`;
     const steps = [['Pedido criado no app', 1], ['Central confirma estoque e frete', 0], ['Pagamento: ' + o.payL, 0], [o.ship === 'entrega' ? 'Entrega na sua fazenda' : 'Retirada no vendedor', 0]];
     return `<div class="pad" style="padding-top:30px"><div style="width:64px;height:64px;border-radius:99px;background:var(--okbg);display:flex;align-items:center;justify-content:center">${ic('check','#1E5C38',32)}</div>
-      <h1 class="ttl">Pedido ${o.num} criado</h1>
-      <p style="color:#46505F">Envie o pedido para a Central pelo WhatsApp. A equipe confirma a disponibilidade, o frete e a forma de pagamento.</p>
-      <a class="btn wa" href="${wa}" target="_blank" rel="noopener">${ic('chat','#fff')} Enviar pedido para a Central</a>
+      <h1 class="ttl">Pedido ${o.num} ${o.salvo ? 'recebido' : 'criado'}</h1>
+      <p style="color:#46505F">${o.salvo ? 'A Central já recebeu o seu pedido. Se quiser, avise também pelo WhatsApp.' : 'Envie o pedido para a Central pelo WhatsApp.'} A equipe confirma a disponibilidade, o frete e a forma de pagamento.</p>
+      <a class="btn wa" href="${wa}" target="_blank" rel="noopener">${ic('chat','#fff')} ${o.salvo ? 'Avisar pelo WhatsApp' : 'Enviar pedido para a Central'}</a>
       <div class="tl">${steps.map(([t, d], i) => `<div class="${d ? 'd' : ''}"><i>${d ? '✓' : i + 1}</i><span>${esc(t)}</span></div>`).join('')}</div>
       <div class="sum">${o.lines.map(l => `<div><span>${l.q.toLocaleString('pt-BR')} × ${esc(l.t)}</span><b>${brl(l.v)}</b></div>`).join('')}<div><span>Frete</span><b>${o.fr ? brl(o.fr) : 'Grátis'}</b></div><div class="t"><span>Total</span><b>${brl(o.tot)}</b></div></div>
       <a class="btn ghost" href="#inicio">Continuar comprando</a></div>`;
@@ -884,21 +888,22 @@ const V = {
     const mx = (a) => Math.max(1, ...a.map(x => x[1]));
     const aq = S.aq.trim().toLowerCase();
     const list = R.filter(r => (S.af === 'todos' || r.perfil === S.af) && (!aq || ((r.nome || '') + ' ' + (r.cidade || '') + ' ' + (r.uf || '')).toLowerCase().includes(aq)));
-    const status = S.dbState === 'ok' ? '' : S.dbState === 'loading' ? '<p class="note">Carregando pré-cadastros…</p>' :
+    const status = S.dbState === 'ok' ? '' : S.dbState === 'loading' ? '<p class="note">Carregando pré-cadastros…</p>' : NB ? '<p class="note">Não consegui buscar os dados no banco. Confira a internet e abra esta tela de novo.</p>' :
       '<p class="note">Os pré-cadastros salvos no app aparecem aqui quando você abre este link logado na conta Claude dona do app. Quem se cadastra sem conta envia pelo WhatsApp da Central.</p>';
-    return `<div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div><div class="reg">Administrador<br><b>Edmilson</b></div></div><h1 style="font-size:24px">Painel de pré-cadastros</h1></div>
+    return `<div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div><div class="reg">Administrador<br><b>${NB && NB.sessao ? esc(NB.sessao.nome) : 'Edmilson'}</b></div></div><h1 style="font-size:24px">Painel de pré-cadastros</h1></div>
       <div class="pad">${status}
       <div class="kpis"><div class="kpi n"><b>${R.length}</b><span>Pré-cadastros</span></div><div class="kpi g"><b>${week}</b><span>Nos últimos 7 dias</span></div>
       <div class="kpi"><b>${cnt('comprador') + cnt('ambos')}</b><span>Querem comprar</span></div><div class="kpi"><b>${cnt('vendedor') + cnt('ambos')}</b><span>Querem vender</span></div></div>
       ${R.length ? `<b style="font-size:15px">Por estado</b>${ufs.map(([k, v]) => `<div class="hb"><span>${esc(k)}</span><div><i style="width:${v / mx(ufs) * 100}%"></i></div><span>${v}</span></div>`).join('')}
       <b style="font-size:15px">Interesses</b>${ints.map(([k, v]) => `<div class="hb"><span>${esc(k)}</span><div><i style="width:${v / mx(ints) * 100}%;background:var(--gold)"></i></div><span>${v}</span></div>`).join('')}` : ''}
+      ${NB ? pedidosHTML() : ''}
       <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px"><b style="font-size:17px;font-family:Montserrat">Cadastros</b><button class="chip" data-act="csv">Copiar planilha</button></div>
       <label class="search" style="background:var(--ivory)">${ic('search','#081C35',20)}<input id="aq" aria-label="Buscar cadastro" value="${esc(S.aq)}" placeholder="Nome ou cidade" style="border:0;background:none;flex:1;font-size:16px;outline:none;color:var(--ink)"></label>
       ${chipRow('af', [['todos','Todos'],['comprador','Compradores'],['vendedor','Vendedores'],['ambos','Os dois']])}
       ${list.map(r => { const d = String(r.whats || '').replace(/\D/g, ''); return `<div class="rec"><div class="h"><b>${esc(r.nome)}</b><span class="tag">${esc(r.perfil)}</span></div>
         <span class="small">${esc(r.cidade)}${r.uf ? ', ' + esc(r.uf) : ''}${r.faz ? ' · ' + esc(r.faz) : ''} · ${r.criado ? new Date(r.criado).toLocaleDateString('pt-BR') : ''}</span>
         ${(r.interesses || []).length ? `<span class="small">${esc(r.interesses.join(', '))}</span>` : ''}${r.reb ? `<span class="small">Rebanho: ${esc(r.reb)}</span>` : ''}${r.obs ? `<span style="font-size:13px">“${esc(r.obs)}”</span>` : ''}
-        <div class="acts">${d ? `<a href="https://wa.me/55${d}" target="_blank" rel="noopener" style="background:var(--wa);color:#fff">WhatsApp ${esc(r.whats)}</a>` : ''}</div></div>`; }).join('') || '<p class="small" style="text-align:center;padding:16px">Nenhum pré-cadastro ainda.</p>'}
+        <div class="acts">${d ? `<a href="https://wa.me/55${d}" target="_blank" rel="noopener" style="background:var(--wa);color:#fff">WhatsApp ${esc(r.whats)}</a>` : ''}${NB ? `<button data-del="${esc(r._id)}">Excluir</button>` : ''}</div></div>`; }).join('') || '<p class="small" style="text-align:center;padding:16px">Nenhum pré-cadastro ainda.</p>'}
       <button class="btn ghost" data-act="logout">Sair</button></div>`;
   }
 };
@@ -1022,16 +1027,16 @@ addEventListener('resize', () => { if ($('.j-panel')) joaoPos(); });
 const GATE_HASH = '3a6263725caa0476889bd88d4dbec1f7273c854f1abeef933cabcfd71434f730';
 const sha256 = async (t) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))].map(b => b.toString(16).padStart(2, '0')).join('');
 const ehAdm = (u, p) => u === ADM_USER && p.replace(/\s+/g, ' ').toUpperCase() === ADM_PASS;
-const loginOk = async (u, p) => ehAdm(u, p) || (await sha256(u + '|' + p)) === GATE_HASH;
+const loginOk = async (u, p) => !NB && (ehAdm(u, p) || (await sha256(u + '|' + p)) === GATE_HASH);
 let AUTH = false;
 const gateHTML = (err = '') => `<div class="g-card"><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" class="g-logo">
-  <h1>Nortgen Marketplace</h1><p>Entre com seu usuário e senha.</p>
-  <form id="fgate" autocomplete="on"><label for="g-user">Usuário</label><input id="g-user" name="username" autocomplete="username" autocapitalize="none" required>
+  <h1>Nortgen Marketplace</h1><p>Entre com seu ${NB ? 'e-mail' : 'usuário'} e senha.</p>
+  <form id="fgate" autocomplete="on"><label for="g-user">${NB ? 'E-mail' : 'Usuário'}</label><input id="g-user" ${NB ? 'type="email"' : ''} name="username" autocomplete="username" autocapitalize="none" required>
   <label for="g-pass">Senha</label><input id="g-pass" name="password" type="password" autocomplete="current-password" required>
   <label class="g-keep"><input type="checkbox" id="g-keep"> Manter conectado neste aparelho</label>
   ${err ? `<p class="g-err" role="alert">${err}</p>` : ''}<button type="submit">Entrar</button></form>
   <p class="g-help">Não tem acesso? <a href="https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent('Olá! Quero acesso ao Nortgen Marketplace.')}" target="_blank" rel="noopener">Fale com a Central no WhatsApp</a></p></div>`;
-function sair() { AUTH = false; S.adm = false; S.user = null; try { ['ng-entrada', 'ng-adm', 'ng-user'].forEach(k => { localStorage.removeItem(k); sessionStorage.removeItem(k); }); } catch (x) {} $('#gate').innerHTML = ''; location.hash = ''; route(); }
+function sair() { if (NB) { jrEnvia(); NB.sair(); S.recs = []; S.pedidos = []; S.rank = null; JR = null; jrDe = ''; jrPronta = false; jrEspera = []; clearInterval(admRel); } AUTH = false; S.adm = false; S.user = null; try { ['ng-entrada', 'ng-adm', 'ng-user'].forEach(k => { localStorage.removeItem(k); sessionStorage.removeItem(k); }); } catch (x) {} $('#gate').innerHTML = ''; location.hash = ''; route(); }
 
 // ===== Usuários comuns (sem painel) e Minha jornada: pontos, níveis, missões, selos e ranking =====
 // Para criar outro usuário comum: { u: 'usuario', nome: 'Nome', h: SHA-256 de "usuario|senha" }. Protótipo: trava só a tela.
@@ -1054,15 +1059,17 @@ const MISSOES = [
   ['volta', 30, 'Voltar em 3 dias diferentes', 'Cada dia de visita também vale 5 pontos', '', 3]
 ];
 const SELOS = [['Boas-vindas', 'home', ['entrar']], ['Explorar tudo', 'search', ['anuncios', 'categorias', 'cotacoes', 'noticias', 'aovivo', 'como']], ['Amizade com o João', 'chat', ['joao']], ['Boa compra', 'cart', ['carrinho', 'pedido']], ['Voz do campo', 'heart', ['opiniao']], ['Presença firme', 'star', ['volta']]];
-const JR_EXEMPLOS = [['Participante exemplo 1', 235], ['Participante exemplo 2', 160], ['Participante exemplo 3', 95], ['Participante exemplo 4', 40]];
 // A entrada guardada leva um pedaço do código da senha: trocar a senha obriga todo mundo a entrar de novo.
 const seloEntrada = (h) => 'v2:' + h.slice(0, 12);
 // Somar 1 em RODADA zera pontos e sessões dos usuários comuns em todos os aparelhos.
 const RODADA = 2, seloUsuario = (u) => seloEntrada(u.h) + ':r' + RODADA, jrChave = (u) => `ng-jornada-r${RODADA}-${u}`;
 S.user = null;
+let jrPronta = !NB, jrEspera = [], jrTempo = 0, admRel = 0;
+const daSessao = () => { const s = NB.sessao; AUTH = !!s; S.adm = !!s && s.papel === 'equipe'; S.user = s && !S.adm ? { u: s.uid, nome: s.nome } : null; };
 try {
+  if (NB) daSessao();
   for (const st of [sessionStorage, localStorage]) {
-    if (AUTH) break;
+    if (AUTH || NB) break;
     const nome = st.getItem('ng-user'), u = USUARIOS.find(x => x.u === nome), t = st.getItem('ng-entrada');
     if (nome ? u && t === seloUsuario(u) : t === seloEntrada(GATE_HASH)) { AUTH = true; S.user = u || null; }
   }
@@ -1075,10 +1082,30 @@ let JR = null, jrDe = '';
 const jrDia = () => new Date().toLocaleDateString('sv-SE');
 function jr() {
   if (!S.user) return null;
-  if (jrDe !== S.user.u) { jrDe = S.user.u; JR = null; try { JR = JSON.parse(localStorage.getItem(jrChave(jrDe))); } catch (x) {} if (!JR || !Array.isArray(JR.feitas) || !Array.isArray(JR.vistos) || !Array.isArray(JR.dias)) JR = { feitas: [], vistos: [], dias: [] }; }
+  if (jrDe !== S.user.u) { jrDe = S.user.u; JR = null; if (!NB) try { JR = JSON.parse(localStorage.getItem(jrChave(jrDe))); } catch (x) {} if (!JR || !Array.isArray(JR.feitas) || !Array.isArray(JR.vistos) || !Array.isArray(JR.dias)) JR = { feitas: [], vistos: [], dias: [] }; }
   return JR;
 }
-const jrGrava = () => { try { localStorage.setItem(jrChave(jrDe), JSON.stringify(JR)); } catch (x) {} };
+const jrGrava = () => { if (NB) { clearTimeout(jrTempo); jrTempo = setTimeout(jrEnvia, 800); return; } try { localStorage.setItem(jrChave(jrDe), JSON.stringify(JR)); } catch (x) {} };
+// Com o banco ligado, a jornada fica na conta da pessoa: primeiro busca, depois aplica o que foi feito enquanto buscava.
+async function jrEnvia() {
+  if (!NB || !jrTempo || !jrPronta || !S.user || !JR) return;
+  clearTimeout(jrTempo); jrTempo = 0; const de = jrDe;
+  try { await NB.grava('jornada', [{ user_id: de, feitas: JR.feitas, vistos: JR.vistos, dias: JR.dias }], 'user_id'); }
+  catch (x) { if (S.user && jrDe === de && !jrTempo) jrTempo = setTimeout(jrEnvia, 10000); return; }
+  if (!S.user || jrDe !== de) return;
+  try { const r = await NB.rpc('ranking'); if (S.user && jrDe === de) { S.rank = r; if (location.hash === '#s-jornada' && !$('#fjor')?.contains(document.activeElement) && !$('#jr-a')?.value && !$('#jr-b')?.value) rerender(); } } catch (x) {}
+}
+async function jrBusca() {
+  if (!NB || !S.user || jrPronta) return;
+  const de = S.user.u;
+  try {
+    const l = (await NB.ler('jornada', 'user_id=eq.' + de, 'user_id'))[0], r = await NB.rpc('ranking');
+    if (!S.user || S.user.u !== de || jrPronta) return;
+    jr(); JR = l ? { feitas: l.feitas, vistos: l.vistos, dias: l.dias } : { feitas: [], vistos: [], dias: [] }; S.rank = r; jrPronta = true;
+    jrEspera.splice(0).forEach(jrGanha); rerender();
+  } catch (x) { setTimeout(jrBusca, 10000); }
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) jrEnvia(); });
 const jrPontos = () => { const j = jr(); return MISSOES.reduce((s, m) => s + (j.feitas.includes(m[0]) ? m[1] : 0), 0) + j.dias.length * 5; };
 const jrNivel = (p) => NIVEIS.reduce((r, n, i) => p >= n[0] ? i : r, 0);
 const jrProg = (k) => k === 'anuncios' ? jr().vistos.length : k === 'volta' ? jr().dias.length : 0;
@@ -1092,6 +1119,7 @@ function jrMostra() {
 }
 function jrGanha(fn) { // roda fn, compara o antes e o depois e avisa
   const j = jr(); if (!j) return;
+  if (!jrPronta) { if (jrEspera.length < 50) jrEspera.push(fn); return; }
   const p0 = jrPontos(), f0 = j.feitas.length; fn(j);
   if (j.vistos.length >= 3 && !j.feitas.includes('anuncios')) j.feitas.push('anuncios');
   if (j.dias.length >= 3 && !j.feitas.includes('volta')) j.feitas.push('volta');
@@ -1112,7 +1140,7 @@ const jrVisita = () => jrGanha(j => {
 const jrOla = () => { const j = jr(), m = MISSOES.find(m => !j.feitas.includes(m[0])); return `<section class="jr-hi"><div class="s-wrap"><span class="jr-av" style="width:46px;height:46px;font-size:20px">${esc(S.user.nome[0])}</span><p><b>Olá, ${esc(S.user.nome)}! Que bom ter você aqui.</b>${m ? `Próxima missão: ${m[2][0].toLowerCase() + m[2].slice(1)}. Vale ${m[1]} pontos.` : 'Você cumpriu todas as missões. Parabéns!'}</p><a class="s-btn navy" href="#s-jornada">Ver minha jornada</a></div></section>`; };
 function jrTela() {
   const j = jr(), p = jrPontos(), n = jrNivel(p), prox = NIVEIS[n + 1], ini = NIVEIS[n][0], nome = esc(S.user.nome);
-  const rank = [...JR_EXEMPLOS.map(([nm, pt]) => ({ nm, pt })), { nm: S.user.nome, pt: p, eu: true }].sort((a, b) => b.pt - a.pt || (a.eu ? -1 : 1));
+  const rank = [...(NB ? (S.rank || []).filter(r => !r.eu).map(r => ({ nm: r.nome, pt: r.pontos })) : []), { nm: S.user.nome, pt: p, eu: true }].sort((a, b) => b.pt - a.pt || (a.eu ? -1 : 1));
   const ms = [...MISSOES].sort((a, b) => j.feitas.includes(a[0]) - j.feitas.includes(b[0]));
   return `<section class="s-sec"><div class="s-wrap">
   <div class="jr-top"><span class="jr-av">${nome[0]}</span><div><h2>Jornada de ${nome}</h2><p>Nível ${n + 1}: ${NIVEIS[n][1]}. ${prox ? `Faltam ${prox[0] - p} pontos para ${prox[1]}.` : 'Você chegou ao nível mais alto!'}</p><div class="jr-bar"><i style="--p:${prox ? Math.round((p - ini) / (prox[0] - ini) * 100) : 100}%"></i></div></div><div class="jr-pts">${p}<small>pontos</small></div></div>
@@ -1120,13 +1148,13 @@ function jrTela() {
   <div class="jr-g"><div>
     <div class="jr-c"><h3>Missões</h3><p>${j.feitas.length} de ${MISSOES.length} cumpridas. Cada uma vale uma vez.</p>${ms.map(([k, pt, t, d, ir, meta]) => { const ok = j.feitas.includes(k); return `<div class="jr-m ${ok ? 'ok' : ''}"><div class="ck">${ok ? ic('check', '#fff', 18) : ''}</div><span><b>${t}</b>${ok ? 'Feito' : d + (meta ? ` (${Math.min(jrProg(k), meta)} de ${meta})` : '')}</span><em>${pt} pontos</em>${ok || !ir || ir === 'jornada' ? '' : `<a href="#s-${ir}" aria-label="Ir para: ${t}">Ir</a>`}</div>`; }).join('')}</div>
   </div><div>
-    <div class="jr-c"><h3>Ranking</h3><p>Os outros nomes são exemplos. O ranking de verdade começa quando mais pessoas entrarem.</p><ol class="jr-r">${rank.map((r, i) => `<li class="${r.eu ? 'eu' : ''}"><b>${i + 1}</b><span>${esc(r.nm)}${r.eu ? ' (você)' : ''}</span>${r.pt}</li>`).join('')}</ol></div>
+    <div class="jr-c"><h3>Ranking</h3><p>${NB ? 'Quem usa o Nortgen e mais pontuou.' : 'O ranking cresce conforme mais pessoas entrarem.'}</p><ol class="jr-r">${rank.map((r, i) => `<li class="${r.eu ? 'eu' : ''}"><b>${i + 1}</b><span>${esc(r.nm)}${r.eu ? ' (você)' : ''}</span>${r.pt}</li>`).join('')}</ol></div>
     <div class="jr-c"><h3 style="margin-bottom:14px">Selos</h3><div class="jr-s">${SELOS.map(([nm, i, req]) => { const f = req.filter(k => j.feitas.includes(k)).length; return `<div class="${f === req.length ? 'ok' : ''}"><i>${ic(i, 'currentColor', 26)}</i>${nm}${f < req.length && req.length > 1 ? `<br>${f} de ${req.length}` : ''}</div>`; }).join('')}</div></div>
     <form class="jr-c jr-f" id="fjor"><h3>O que você achou?</h3><p>Conte com sinceridade: ajuda a melhorar o app.</p>
       <fieldset class="jr-n"><legend>Sua nota</legend>${[1, 2, 3, 4, 5].map(x => `<label><input type="radio" name="nota" value="${x}"><span>${x}</span></label>`).join('')}</fieldset>
       <label for="jr-a">Do que mais gostou?</label><textarea id="jr-a" maxlength="500"></textarea><label for="jr-b">O que confundiu ou faltou?</label><textarea id="jr-b" maxlength="500"></textarea>
       <button class="s-btn wa" style="width:100%;margin-top:14px">${ic('chat', '#fff', 18)} Enviar pelo WhatsApp</button></form>
-  </div></div><p class="small">Seus pontos ficam guardados neste aparelho.</p></div></section>`;
+  </div></div><p class="small">${NB ? 'Seus pontos ficam guardados na sua conta, em qualquer aparelho.' : 'Seus pontos ficam guardados neste aparelho.'}</p></div></section>`;
 }
 document.addEventListener('submit', (e) => {
   if (e.target.id !== 'fjor') return; e.preventDefault();
@@ -1203,7 +1231,7 @@ document.addEventListener('click', async (e) => {
   if (b.dataset.set) { readAddr(); readForm(); const k = b.dataset.set; S[k] = k === 'pmax' ? +b.dataset.v : b.dataset.v; if (k === 'tab' && b.classList.contains('banner')) S.cat = 'Todos'; rerender(); return; }
   if (b.dataset.perfil) { readForm(); S.form.perfil = b.dataset.perfil; rerender(); return; }
   if (b.dataset.int) { readForm(); const x = b.dataset.int, a = S.form.interesses; S.form.interesses = a.includes(x) ? a.filter(y => y !== x) : [...a, x]; rerender(); return; }
-  if (b.dataset.del) { if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar exclusão'; return; } try { await db.doc('precadastros/' + b.dataset.del).delete(); toast('Excluído'); } catch (x) { toast('Não foi possível excluir'); } return; }
+  if (b.dataset.del) { if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Confirmar exclusão'; return; } try { if (NB) { await NB.apaga('pessoas', [b.dataset.del]); admBusca(); } else await db.doc('precadastros/' + b.dataset.del).delete(); toast('Excluído'); } catch (x) { toast('Não foi possível excluir'); } return; }
   const a = b.dataset.act;
   if (a === 'back') { history.length > 1 ? history.back() : (location.hash = 'inicio'); }
   if (a === 'fav') { S.favs[S.sel.id] = !S.favs[S.sel.id]; rerender(); }
@@ -1218,6 +1246,7 @@ document.addEventListener('click', async (e) => {
   if (a === 'logout' || a === 'sair') { sair(); return; }
   if (a === 'jcopy') { copy(joaoFalhas().map(f => f.q).join('\n')); return; }
   if (a === 'jclear') { try { localStorage.removeItem(JFALHAS); } catch (x) {} rerender(); return; }
+  if (a === 'copiabanco') { baixaBanco(b); return; }
   if (a === 'csv') {
     const cols = ['nome','whats','cidade','uf','faz','perfil','interesses','reb','obs','criado'];
     const q = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
@@ -1244,6 +1273,12 @@ document.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (e.target.id === 'fgate') {
     const u = $('#g-user').value.trim().toLowerCase(), p = $('#g-pass').value.trim(), keep = $('#g-keep').checked;
+    if (NB) {
+      const bt = e.target.querySelector('[type=submit]'); bt.disabled = true; bt.textContent = 'Entrando…';
+      try { sair(); await NB.entrar(u, p, keep); daSessao(); S.cart = []; saveCart(); if (S.user) S.addr = { nome: S.user.nome, whats: '', local: '', cidade: 'Quixadá, CE' }; route(); scrollTo(0, 0); jrBusca(); admLiga(); }
+      catch (x) { $('#gate').innerHTML = gateHTML(esc(x.message)); $('#g-user').value = u; $('#g-keep').checked = keep; $('#g-pass').focus(); }
+      return;
+    }
     const us = await acharUsuario(u, p);
     if (us) { sair(); AUTH = true; S.user = us; S.cart = []; saveCart(); S.addr = { nome: us.nome, whats: '', local: '', cidade: 'Quixadá, CE' }; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', seloUsuario(us)); st.setItem('ng-user', us.u); } catch (x) {} route(); scrollTo(0, 0); }
     else if (await loginOk(u, p)) { AUTH = true; S.adm = true; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', seloEntrada(GATE_HASH)); st.setItem('ng-adm', '1'); } catch (x) {} route(); scrollTo(0, 0); }
@@ -1264,6 +1299,15 @@ document.addEventListener('submit', async (e) => {
     const { gs, fr, tot } = totals();
     S.order = { num: 'NG-' + String(Date.now() % 100000).padStart(5, '0'), lines: gs.flatMap(g => g.items.map(({ it, q }) => ({ q, t: it.t, vend: it.vend, v: it.preco * q }))), fr, tot,
       ship: S.ship, payL: (PAYS.find(p => p[0] === S.pay) || PAYS[0])[1], nome: a.nome.trim(), whats: a.whats.trim(), local: (a.local || '').trim(), cidade: (a.cidade || '').trim() };
+    if (NB) {
+      const bt = e.target.querySelector('[type=submit]'); if (bt) { bt.disabled = true; bt.textContent = 'Enviando…'; }
+      const o = S.order, pg = { pix: 'pix', boleto: 'boleto', parcelado: 'parcelado', entrega: 'na_entrega' }[S.pay] || 'pix';
+      try {
+        o.num = await NB.rpc('enviar_pedido', { d: { nome: o.nome, whats: o.whats, entrega: o.ship === 'entrega' ? 'fazenda' : 'retirada', endereco: o.local, cidade: o.cidade, pagamento: pg,
+          itens: gs.flatMap(g => g.items.map(({ it, q }) => ({ titulo: it.t, vendedor: it.vend, qtd: q, un: it.un || 'unidade', preco: it.preco }))), fretes: gs.map(g => ({ vendedor: g.vend, tipo: g.frete.tipo, km: Math.round(g.frete.km || 0), valor: g.frete.v })) } });
+        o.salvo = true;
+      } catch (x) {}
+    }
     S.cart = []; saveCart(); jrFez('pedido');
     location.hash = location.hash.startsWith('#s-') ? 's-pedido' : 'pedido';
     return;
@@ -1276,6 +1320,7 @@ document.addEventListener('submit', async (e) => {
   const rec = { nome: f.nome.trim(), whats: f.whats.trim(), cidade: (f.cidade || '').trim(), uf: f.uf || '', faz: (f.faz || '').trim(), perfil: f.perfil, interesses: f.interesses, reb: f.reb || '', obs: (f.obs || '').trim(), criado: Date.now(), origem: 'app' };
   const btn = e.target.querySelector('[type=submit]'); btn.disabled = true; btn.textContent = 'Enviando…';
   let saved = false;
+  if (NB) { try { await NB.rpc('enviar_cadastro', { d: { ...rec, aceite: true } }); saved = true; } catch (x) {} }
   if (db) { try { const u = await window.claude.use('user'); const uid = u && await u.id(); if (uid) { await db.doc('precadastros/' + uid).set(rec); saved = true; } } catch (x) {} }
   S.sent = { ...rec, saved }; jrFez('cadastro');
   S.form = { perfil: '', interesses: [] };
@@ -1290,7 +1335,43 @@ loadFeed();
 const hot = window.claude?.hot;
 if (hot) { hot.snapshot(() => { readForm(); return { form: S.form }; }); hot.ready?.((d) => { if (d && d.form) { S.form = d.form; rerender(); } }); }
 
+// ===== Painel administrativo com o banco ligado =====
+const ST_PED = { recebido: 'Recebido', confirmado: 'Confirmado', pago: 'Pago', em_transporte: 'Em transporte', entregue: 'Entregue', cancelado: 'Cancelado' };
+function pedidosHTML() {
+  const ps = S.pedidos || [];
+  return `<b style="font-size:17px;font-family:Montserrat">Pedidos (${ps.length})</b>${ps.map(p => `<div class="rec"><div class="h"><b>${esc(p.numero)} · ${esc(p.nome)}</b><b>${brl(p.total)}</b></div>
+    <span class="small">${new Date(p.criado_em).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })} · ${p.entrega === 'fazenda' ? 'Entrega: ' + esc([p.endereco, p.cidade].filter(Boolean).join(', ')) : 'Retirada'}</span>
+    ${p.itens.map(i => `<span class="small">${i.quantidade} x ${esc(i.titulo)} (${esc(i.vendedor)})</span>`).join('')}
+    <div class="acts"><select data-ped="${esc(p.id)}" aria-label="Situação do pedido ${esc(p.numero)}" style="min-height:40px;border-radius:10px;border:1.5px solid var(--line,#E6E1D6);padding:0 8px;font:inherit">${Object.entries(ST_PED).map(([k, v]) => `<option value="${k}" ${k === p.status ? 'selected' : ''}>${v}</option>`).join('')}</select><a href="https://wa.me/${p.whatsapp.length > 11 ? '' : '55'}${esc(p.whatsapp)}" target="_blank" rel="noopener" style="background:var(--wa);color:#fff">WhatsApp</a></div></div>`).join('') || '<p class="small">Nenhum pedido ainda.</p>'}
+    <button class="btn ghost" data-act="copiabanco">Baixar cópia de todo o banco</button>`;
+}
+async function admBusca() {
+  if (!NB || !S.adm) return;
+  try {
+    const [ps, pd, it] = await Promise.all([NB.ler('pessoas', '', 'criado_em.desc,id'), NB.ler('pedidos', '', 'criado_em.desc,id'), NB.ler('pedido_itens')]);
+    if (!S.adm) return;
+    S.recs = ps.map(r => ({ _id: r.id, nome: r.nome, whats: r.whatsapp, cidade: r.cidade || '', uf: r.uf || '', faz: r.fazenda_empresa || '', perfil: r.perfil, interesses: r.interesses, reb: r.tamanho_rebanho || '', obs: r.observacoes || '', criado: Date.parse(r.criado_em) }));
+    S.pedidos = pd.map(p => ({ ...p, itens: it.filter(i => i.pedido_id === p.id) })); S.dbState = 'ok';
+  } catch (x) { if (S.dbState !== 'ok') S.dbState = 'off'; }
+  if (location.hash === '#admin' && !/^(SELECT|INPUT)$/.test(document.activeElement?.tagName)) rerender(true);
+}
+function admLiga() { if (!NB || !S.adm) return; admBusca(); clearInterval(admRel); admRel = setInterval(() => { if (!document.hidden && location.hash === '#admin') admBusca(); }, 30000); }
+addEventListener('hashchange', () => { if (location.hash === '#admin') admBusca(); });
+document.addEventListener('change', async (e) => {
+  const id = e.target.dataset?.ped; if (!id) return;
+  try { await NB.muda('pedidos', 'id=eq.' + id, { status: e.target.value }); S.pedidos.find(p => p.id === id).status = e.target.value; toast('Situação do pedido gravada'); } catch (x) { toast('Não gravou. Tente de novo.'); e.target.value = S.pedidos.find(p => p.id === id).status; }
+});
+async function baixaBanco(b) {
+  const tx = b.textContent; b.disabled = true; b.textContent = 'Preparando…';
+  try {
+    const ord = { perfis: 'user_id', jornada: 'user_id', pedido_fretes: 'pedido_id,vendedor' }, d = { feito_em: new Date().toISOString() };
+    for (const t of ['perfis', 'pessoas', 'vendedores', 'categorias', 'anuncios', 'anuncio_fotos', 'pedidos', 'pedido_itens', 'pedido_fretes', 'documentos', 'contatos', 'avisos_aovivo', 'crm_pessoas', 'crm_ofertas', 'crm_procuras', 'crm_historico', 'controle_tarefas', 'jornada']) d[t] = await NB.ler(t, '', ord[t] || 'id');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' })); a.download = `nortgen-banco-${jrDia()}.json`; a.click(); toast('Cópia do banco salva');
+  } catch (x) { toast('Não consegui baixar a cópia'); }
+  b.disabled = false; b.textContent = tx;
+}
 (async () => {
+  if (NB) { jrBusca(); admLiga(); return; }
   const t = setTimeout(() => { if (S.dbState === 'loading') { S.dbState = 'off'; if (location.hash === '#admin') rerender(); } }, 10000);
   try { db = await (window.claude?.use?.('db') ?? null); } catch (x) { db = null; }
   if (!db) { clearTimeout(t); S.dbState = 'off'; if (location.hash === '#admin') rerender(); return; }
