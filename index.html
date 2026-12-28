@@ -1024,12 +1024,11 @@ const sha256 = async (t) => [...new Uint8Array(await crypto.subtle.digest('SHA-2
 const ehAdm = (u, p) => u === ADM_USER && p.replace(/\s+/g, ' ').toUpperCase() === ADM_PASS;
 const loginOk = async (u, p) => ehAdm(u, p) || (await sha256(u + '|' + p)) === GATE_HASH;
 let AUTH = false;
-try { AUTH = localStorage.getItem('ng-entrada') === '1' || sessionStorage.getItem('ng-entrada') === '1'; } catch (x) {}
 const gateHTML = (err = '') => `<div class="g-card"><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" class="g-logo">
   <h1>Nortgen Marketplace</h1><p>Entre com seu usuário e senha.</p>
   <form id="fgate" autocomplete="on"><label for="g-user">Usuário</label><input id="g-user" name="username" autocomplete="username" autocapitalize="none" required>
   <label for="g-pass">Senha</label><input id="g-pass" name="password" type="password" autocomplete="current-password" required>
-  <label class="g-keep"><input type="checkbox" id="g-keep" checked> Manter conectado neste aparelho</label>
+  <label class="g-keep"><input type="checkbox" id="g-keep"> Manter conectado neste aparelho</label>
   ${err ? `<p class="g-err" role="alert">${err}</p>` : ''}<button type="submit">Entrar</button></form>
   <p class="g-help">Não tem acesso? <a href="https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent('Olá! Quero acesso ao Nortgen Marketplace.')}" target="_blank" rel="noopener">Fale com a Central no WhatsApp</a></p></div>`;
 function sair() { AUTH = false; S.adm = false; S.user = null; try { ['ng-entrada', 'ng-adm', 'ng-user'].forEach(k => { localStorage.removeItem(k); sessionStorage.removeItem(k); }); } catch (x) {} $('#gate').innerHTML = ''; location.hash = ''; route(); }
@@ -1056,9 +1055,18 @@ const MISSOES = [
 ];
 const SELOS = [['Boas-vindas', 'home', ['entrar']], ['Explorar tudo', 'search', ['anuncios', 'categorias', 'cotacoes', 'noticias', 'aovivo', 'como']], ['Amizade com o João', 'chat', ['joao']], ['Boa compra', 'cart', ['carrinho', 'pedido']], ['Voz do campo', 'heart', ['opiniao']], ['Presença firme', 'star', ['volta']]];
 const JR_EXEMPLOS = [['Participante exemplo 1', 235], ['Participante exemplo 2', 160], ['Participante exemplo 3', 95], ['Participante exemplo 4', 40]];
+// A entrada guardada leva um pedaço do código da senha: trocar a senha obriga todo mundo a entrar de novo.
+const seloEntrada = (h) => 'v2:' + h.slice(0, 12);
 S.user = null;
-try { S.user = USUARIOS.find(x => x.u === (localStorage.getItem('ng-user') || sessionStorage.getItem('ng-user'))) || null; } catch (x) {}
-if (S.user) S.adm = false;
+try {
+  for (const st of [sessionStorage, localStorage]) {
+    if (AUTH) break;
+    const nome = st.getItem('ng-user'), u = USUARIOS.find(x => x.u === nome), t = st.getItem('ng-entrada');
+    if (nome ? u && t === seloEntrada(u.h) : t === seloEntrada(GATE_HASH)) { AUTH = true; S.user = u || null; }
+  }
+  if (!AUTH) ['ng-entrada', 'ng-adm', 'ng-user'].forEach(k => { localStorage.removeItem(k); sessionStorage.removeItem(k); });
+} catch (x) {}
+if (!AUTH || S.user) S.adm = false;
 const acharUsuario = async (u, p) => { const h = await sha256(u + '|' + p); return USUARIOS.find(x => x.u === u && x.h === h) || null; };
 let JR = null, jrDe = '';
 const jrDia = () => new Date().toLocaleDateString('sv-SE');
@@ -1234,8 +1242,8 @@ document.addEventListener('submit', async (e) => {
   if (e.target.id === 'fgate') {
     const u = $('#g-user').value.trim().toLowerCase(), p = $('#g-pass').value.trim(), keep = $('#g-keep').checked;
     const us = await acharUsuario(u, p);
-    if (us) { sair(); AUTH = true; S.user = us; S.cart = []; saveCart(); S.addr = { nome: us.nome, whats: '', local: '', cidade: 'Quixadá, CE' }; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', '1'); st.setItem('ng-user', us.u); } catch (x) {} route(); scrollTo(0, 0); }
-    else if (await loginOk(u, p)) { AUTH = true; S.adm = true; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', '1'); st.setItem('ng-adm', '1'); } catch (x) {} route(); scrollTo(0, 0); }
+    if (us) { sair(); AUTH = true; S.user = us; S.cart = []; saveCart(); S.addr = { nome: us.nome, whats: '', local: '', cidade: 'Quixadá, CE' }; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', seloEntrada(us.h)); st.setItem('ng-user', us.u); } catch (x) {} route(); scrollTo(0, 0); }
+    else if (await loginOk(u, p)) { AUTH = true; S.adm = true; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', seloEntrada(GATE_HASH)); st.setItem('ng-adm', '1'); } catch (x) {} route(); scrollTo(0, 0); }
     else { $('#gate').innerHTML = gateHTML('Usuário ou senha incorretos.'); $('#g-user').value = u; $('#g-pass').focus(); }
     return;
   }
