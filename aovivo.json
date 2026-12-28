@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T06:14:43.656Z",
+ "atualizado": "2026-12-28T16:38:35.427Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -9,7 +9,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcmbSgSpK0dQhw3IBaBGo-g"
+   "recentes": [
+    {
+     "v": "agMVPuHTE_k",
+     "t": "Clima Campo: acompanhe a previsão do tempo",
+     "d": "2026-12-28T16:38:23+00:00"
+    },
+    {
+     "v": "JM60cGMto3I",
+     "t": "Onda de calor: temperaturas podem ultrapassar 40 °C em várias regiões do Brasil | M&C – 28/12/26",
+     "d": "2026-12-28T16:03:16+00:00"
+    },
+    {
+     "v": "PSlmBdLCjuI",
+     "t": "'Cada crise leva um pouco de produtor embora', diz Acrismat | Estúdio Rural",
+     "d": "2026-12-26T10:00:11+00:00"
+    },
+    {
+     "v": "pIZZniP3nPU",
+     "t": "2027: El Niño e mudanças climáticas trazem desafios para o agro",
+     "d": "2026-12-25T22:55:19+00:00"
+    },
+    {
+     "v": "13NzxqsAbuw",
+     "t": "O que esperar do El Niño para 2027? | PREVISÃO DO TEMPO",
+     "d": "2026-12-25T22:50:36+00:00"
+    },
+    {
+     "v": "d0a_4HVRsjU",
+     "t": "2027: Embargos, biocombustíveis e o desafio do Brasil no mercado global",
+     "d": "2026-12-25T22:45:00+00:00"
+    }
+   ]
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -19,7 +50,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCg7OGZm5onXJ-RDeGW6c7YQ"
+   "recentes": [
+    {
+     "v": "jH1Al53A0l8",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 28/12/2026",
+     "d": "2026-12-17T14:16:49+00:00"
+    },
+    {
+     "v": "Q8CrXEgG1ck",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 08/01/2027",
+     "d": "2026-12-28T14:16:52+00:00"
+    },
+    {
+     "v": "OqgKU4arX6o",
+     "t": "Evaristo de Miranda: Ano Civil e Ano Agrícola",
+     "d": "2026-12-28T11:23:26+00:00"
+    },
+    {
+     "v": "O5qv-vihuf4",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 25/12/2026",
+     "d": "2026-12-26T10:47:31+00:00"
+    },
+    {
+     "v": "KV_tQ9H5a-s",
+     "t": "Íntegra Jornal Terraviva 1ª edição - 23/12/2026",
+     "d": "2026-12-23T21:27:46+00:00"
+    },
+    {
+     "v": "B6zZlZ8NHSA",
+     "t": "EUDR: novas regras da União Europeia exigem rastreabilidade do agro brasileiro",
+     "d": "2026-12-23T21:27:12+00:00"
+    }
+   ]
   },
   {
    "id": "UCTQ3gFTy-6jTITsWXsYuMnA",
@@ -29,7 +91,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCTQ3gFTy-6jTITsWXsYuMnA"
+   "recentes": [
+    {
+     "v": "HTs0Ovfcsvg",
+     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
+     "d": "2026-12-23T04:01:33+00:00"
+    },
+    {
+     "v": "MFgrl0NPnu8",
+     "t": "22/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
+     "d": "2026-12-23T01:47:14+00:00"
+    },
+    {
+     "v": "2oj-u_m5OJQ",
+     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-22T06:02:45+00:00"
+    },
+    {
+     "v": "MG1va91eLo4",
+     "t": "21/12/2026 - MASSA LEILÕES AO VIVO em JOSÉ BONIFÁCIO/SP | LEILÃO DE GADO",
+     "d": "2026-12-22T01:46:33+00:00"
+    },
+    {
+     "v": "U3-slzQv0LI",
+     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-20T06:50:40+00:00"
+    },
+    {
+     "v": "lx56FgWXmKw",
+     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
+     "d": "2026-12-19T01:39:00+00:00"
+    }
+   ]
   },
   {
    "id": "UCumKvcgpO2MCQ45pi-fXf_g",
@@ -39,7 +132,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCumKvcgpO2MCQ45pi-fXf_g"
+   "recentes": [
+    {
+     "v": "tb-K8SIx86E",
+     "t": "AgriculturaBR 2 | 28/12/2026",
+     "d": "2026-12-28T15:20:06+00:00"
+    },
+    {
+     "v": "1-px1dzaqnQ",
+     "t": "Oferta mundial pressiona exportações brasileiras de milho",
+     "d": "2026-12-28T16:26:39+00:00"
+    },
+    {
+     "v": "I_IExy_SvAo",
+     "t": "Cobrança de novos tributos da reforma tributária são adiados para 1º de março/27",
+     "d": "2026-12-28T16:26:07+00:00"
+    },
+    {
+     "v": "SEtzKYs3mmg",
+     "t": "Canal do Boi news | 28/12/2026",
+     "d": "2026-12-28T12:33:06+00:00"
+    },
+    {
+     "v": "BqYVFqWwEYE",
+     "t": "Movimento Vozes da Pecuária articula mais de 60 frentes de trabalho no Brasil",
+     "d": "2026-12-28T14:37:29+00:00"
+    },
+    {
+     "v": "wZJ3qYLLQZo",
+     "t": "Boi magro registra alta de até 58%; boi gordo, de 25%",
+     "d": "2026-12-28T14:33:56+00:00"
+    }
+   ]
   }
  ]
 }
