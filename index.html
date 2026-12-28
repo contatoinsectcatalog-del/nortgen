@@ -652,7 +652,7 @@ const sApp = (h) => h.replace(/href="#(carrinho|checkout|pedido)"/g, 'href="#s-$
 const STABS_BASE = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['noticias','Notícias','news'],['aovivo','Ao vivo','live'],['como','Como funciona','check'],['cadastro','Pré-cadastro','plus'],['contato','Contato','chat']];
 const QSRC = ['Canal Rural / CEPEA','Agrolink','CEPEA / Compre Rural','Compre Rural','Canal Rural / CEPEA','Agrolink','Compre Rural / Scot'];
 function siteHTML() {
-  const STABS = S.user ? [...STABS_BASE.slice(0, 1), ['jornada','Minha jornada','star'], ...STABS_BASE.slice(1)] : STABS_BASE;
+  const STABS = S.jog ? [...STABS_BASE.slice(0, 1), ['jornada','Minha jornada','star'], ...STABS_BASE.slice(1)] : STABS_BASE;
   const pg = ['anuncio', 'treino', 'carrinho', 'checkout', 'pedido'].includes(S.stab) ? S.stab : STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio', tab = pg === 'anuncio' ? 'vitrine' : pg === 'treino' ? 'contato' : ['carrinho', 'checkout', 'pedido'].includes(pg) ? '' : pg;
   const inK = (it, k) => { const c = S.cat; S.cat = k; const r = inCat(it); S.cat = c; return r; };
   const nCat = (k) => L.filter(it => inK(it, k)).length;
@@ -674,7 +674,7 @@ function siteHTML() {
       <div class="t-card"><h3>Rotina de treino (toda semana)</h3><ol class="t-rot"><li>Junte as perguntas que o João não soube: as do WhatsApp ("Pergunta que o João não soube responder") e a lista acima.</li><li>Para cada uma, decida a resposta certa com a Central. Só ensine o que é verdade.</li><li>No arquivo <b>joao-base.js</b>, acrescente a pergunta nos <b>exemplos</b> do tema certo (ou crie um tema novo) e as palavras novas em <b>palavras</b>.</li><li>No arquivo <b>joao-testes.js</b>, acrescente a pergunta com o tema esperado.</li><li>Abra esta página: a nota precisa continuar em 100%. Se algum teste quebrar, ajuste as palavras e teste de novo.</li><li>Publique e limpe a lista. Uma vez por mês, revise respostas que mudaram (frete, pagamento, cotações).</li></ol></div>
       <details class="t-card" ${ok < total ? 'open' : ''}><summary><b>Ver as ${total} perguntas de treino</b>${ok < total ? ` · <span style="color:#B42318">${total - ok} com erro</span>` : ''}</summary><table class="t-tab"><thead><tr><th></th><th>Pergunta</th><th>Esperado</th><th>João entendeu</th></tr></thead><tbody>${[...res.filter(x => !x.ok), ...res.filter(x => x.ok)].map(row).join('')}</tbody></table></details>
       </div></section>`; },
-    jornada: () => S.user ? jrTela() : '',
+    jornada: () => S.jog ? jrTela() : '',
     carrinho: () => `<section class="s-sec"><div class="s-wrap s-cartw"><a class="s-back" href="#s-vitrine">‹ Continuar comprando</a>${sApp(V.carrinho())}</div></section>`,
     checkout: () => `<section class="s-sec"><div class="s-wrap s-cartw">${S.cart.length ? sApp(V.checkout()) : sApp(V.carrinho())}</div></section>`,
     pedido: () => `<section class="s-sec"><div class="s-wrap s-cartw">${S.order ? sApp(V.pedido()) : sApp(V.carrinho())}</div></section>`,
@@ -733,12 +733,12 @@ function siteHTML() {
       <img src="fotos/nelore-matrizes.jpg" alt="" class="s-fimg"></div><div class="s-fcard">${body}</div></div></section>`; },
     contato: () => `<section class="s-sec"><div class="s-wrap">${title('Contato', 'Fale com a Central ou faça seu pré-cadastro para comprar e anunciar.')}
       <div class="s-cta"><div><h2>Quer comprar ou anunciar?</h2><p>Faça seu pré-cadastro e receba as ofertas primeiro. Vendedores validados anunciam sem custo na fase de lançamento.</p></div><div class="s-ctas" style="margin:0"><a class="s-btn gold" href="#s-cadastro">Quero me cadastrar</a>${waBtn('Olá! Vim pelo site da Nortgen e quero saber mais sobre o marketplace.', 'Falar no WhatsApp')}</div></div>
-      <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div>${S.user ? `<div>${ic('star','#8A5F14',26)}<b>Sua opinião</b><span><a href="#s-jornada">Contar o que achou</a></span></div>` : `<div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#admin">Abrir o painel</a> · <a href="#s-treino">Treino do João</a></span></div>`}</div></div></section>`
+      <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div>${S.jog ? `<div>${ic('star','#8A5F14',26)}<b>Sua opinião</b><span><a href="#s-jornada">Contar o que achou</a></span></div>` : `<div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#admin">Abrir o painel</a> · <a href="#s-treino">Treino do João</a></span></div>`}</div></div></section>`
   };
   return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#s-inicio"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
-    <a class="s-cart" href="#s-carrinho" aria-label="Carrinho${S.cart.length ? ', ' + S.cart.length + ' itens' : ''}" style="margin-left:auto">${ic('cart', '#fff', 24)}${S.cart.length ? `<i>${S.cart.length}</i>` : ''}<span>Carrinho</span></a>${S.user ? jrChip() : `<a class="s-btn gold" href="#s-cadastro">Pré-cadastro</a>`}</div>
+    <a class="s-cart" href="#s-carrinho" aria-label="Carrinho${S.cart.length ? ', ' + S.cart.length + ' itens' : ''}" style="margin-left:auto">${ic('cart', '#fff', 24)}${S.cart.length ? `<i>${S.cart.length}</i>` : ''}<span>Carrinho</span></a>${S.jog ? jrChip() : `<a class="s-btn gold" href="#s-cadastro">Pré-cadastro</a>`}</div>
     <nav class="s-tabs" role="tablist" aria-label="Seções do site"><div class="s-wrap">${STABS.map(([k, l, i]) => `<a role="tab" href="#s-${k}" aria-selected="${tab === k}" class="${tab === k ? 'on' : ''}">${ic(i, 'currentColor', 18)}${l}</a>`).join('')}</div></nav></header>
-  <main class="s-panel" role="tabpanel" aria-label="${(STABS.find(t => t[0] === tab) || [])[1]}">${S.user && pg === 'inicio' ? jrOla() : ''}${P[pg]()}</main>
+  <main class="s-panel" role="tabpanel" aria-label="${(STABS.find(t => t[0] === tab) || [])[1]}">${S.jog && pg === 'inicio' ? jrOla() : ''}${P[pg]()}</main>
   <footer class="s-foot"><div class="s-wrap"><div class="cols"><div><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" style="width:200px;background:#fff;border-radius:12px;padding:8px"><p style="margin-top:14px;max-width:340px">Marketplace do agro da Central Genética de Doadoras Nortgen. Foco na raça Boran e na pecuária do semiárido.</p></div>
     <div><h4>Navegação</h4>${STABS.map(([k, l]) => `<a href="#s-${k}">${l}</a>`).join('')}<button data-act="sair" style="background:none;border:0;padding:0;color:#E0B867;font:600 14px Inter;cursor:pointer;margin-top:6px">Sair da conta</button></div>
     <div><h4>Contato</h4><a href="${waLink('Olá! Vim pelo site da Nortgen.')}" target="_blank" rel="noopener">WhatsApp (34) 9 9797-4485</a><p style="margin-top:10px;font-size:12px">${S.real ? '' : 'Protótipo. Anúncios, preços, vendedores e fotos são demonstrativos.'} Preços de referência com base em cotações públicas de 2026.</p></div></div>
@@ -1068,6 +1068,8 @@ const seloEntrada = (h) => 'v2:' + h.slice(0, 12);
 const RODADA = 2, seloUsuario = (u) => seloEntrada(u.h) + ':r' + RODADA, jrChave = (u) => `ng-jornada-r${RODADA}-${u}`;
 S.user = null;
 let jrPronta = !NB, jrEspera = [], jrTempo = 0, admRel = 0;
+// Quem tem jornada: o usuário comum e, com o banco ligado, também a equipe (que não aparece no ranking dos outros).
+Object.defineProperty(S, "jog", { get: () => S.user || (NB && S.adm && NB.sessao ? { u: NB.sessao.uid, nome: NB.sessao.nome } : null) });
 const daSessao = () => { const s = NB.sessao; AUTH = !!s; S.adm = !!s && s.papel === 'equipe'; S.user = s && !S.adm ? { u: s.uid, nome: s.nome } : null; };
 try {
   if (NB) daSessao();
@@ -1084,26 +1086,26 @@ const acharUsuario = async (u, p) => { const h = await sha256(u + '|' + p); retu
 let JR = null, jrDe = '';
 const jrDia = () => new Date().toLocaleDateString('sv-SE');
 function jr() {
-  if (!S.user) return null;
-  if (jrDe !== S.user.u) { jrDe = S.user.u; JR = null; if (!NB) try { JR = JSON.parse(localStorage.getItem(jrChave(jrDe))); } catch (x) {} if (!JR || !Array.isArray(JR.feitas) || !Array.isArray(JR.vistos) || !Array.isArray(JR.dias)) JR = { feitas: [], vistos: [], dias: [] }; }
+  if (!S.jog) return null;
+  if (jrDe !== S.jog.u) { jrDe = S.jog.u; JR = null; if (!NB) try { JR = JSON.parse(localStorage.getItem(jrChave(jrDe))); } catch (x) {} if (!JR || !Array.isArray(JR.feitas) || !Array.isArray(JR.vistos) || !Array.isArray(JR.dias)) JR = { feitas: [], vistos: [], dias: [] }; }
   return JR;
 }
 const jrGrava = () => { if (NB) { clearTimeout(jrTempo); jrTempo = setTimeout(jrEnvia, 800); return; } try { localStorage.setItem(jrChave(jrDe), JSON.stringify(JR)); } catch (x) {} };
 // Com o banco ligado, a jornada fica na conta da pessoa: primeiro busca, depois aplica o que foi feito enquanto buscava.
 async function jrEnvia() {
-  if (!NB || !jrTempo || !jrPronta || !S.user || !JR) return;
+  if (!NB || !jrTempo || !jrPronta || !S.jog || !JR) return;
   clearTimeout(jrTempo); jrTempo = 0; const de = jrDe;
   try { await NB.grava('jornada', [{ user_id: de, feitas: JR.feitas, vistos: JR.vistos, dias: JR.dias }], 'user_id'); }
-  catch (x) { if (S.user && jrDe === de && !jrTempo) jrTempo = setTimeout(jrEnvia, 10000); return; }
-  if (!S.user || jrDe !== de) return;
-  try { const r = await NB.rpc('ranking'); if (S.user && jrDe === de) { S.rank = r; if (location.hash === '#s-jornada' && !$('#fjor')?.contains(document.activeElement) && !$('#jr-a')?.value && !$('#jr-b')?.value) rerender(); } } catch (x) {}
+  catch (x) { if (S.jog && jrDe === de && !jrTempo) jrTempo = setTimeout(jrEnvia, 10000); return; }
+  if (!S.jog || jrDe !== de) return;
+  try { const r = await NB.rpc('ranking'); if (S.jog && jrDe === de) { S.rank = r; if (location.hash === '#s-jornada' && !$('#fjor')?.contains(document.activeElement) && !$('#jr-a')?.value && !$('#jr-b')?.value) rerender(); } } catch (x) {}
 }
 async function jrBusca() {
-  if (!NB || !S.user || jrPronta) return;
-  const de = S.user.u;
+  if (!NB || !S.jog || jrPronta) return;
+  const de = S.jog.u;
   try {
     const l = (await NB.ler('jornada', 'user_id=eq.' + de, 'user_id'))[0], r = await NB.rpc('ranking');
-    if (!S.user || S.user.u !== de || jrPronta) return;
+    if (!S.jog || S.jog.u !== de || jrPronta) return;
     jr(); JR = l ? { feitas: l.feitas, vistos: l.vistos, dias: l.dias } : { feitas: [], vistos: [], dias: [] }; S.rank = r; jrPronta = true;
     jrEspera.splice(0).forEach(jrGanha); rerender();
   } catch (x) { setTimeout(jrBusca, 10000); }
@@ -1112,7 +1114,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) jrEnv
 const jrPontos = () => { const j = jr(); return MISSOES.reduce((s, m) => s + (j.feitas.includes(m[0]) ? m[1] : 0), 0) + j.dias.length * 5; };
 const jrNivel = (p) => NIVEIS.reduce((r, n, i) => p >= n[0] ? i : r, 0);
 const jrProg = (k) => k === 'anuncios' ? jr().vistos.length : k === 'volta' ? jr().dias.length : 0;
-const jrChip = () => { const p = jrPontos(); return `<a class="jr-chip" id="jrchip" href="#s-jornada" aria-label="Minha jornada: ${p} pontos"><span class="jr-av">${esc(S.user.nome[0])}</span><span>${p} pontos<small>${NIVEIS[jrNivel(p)][1]}</small></span></a>`; };
+const jrChip = () => { const p = jrPontos(); return `<a class="jr-chip" id="jrchip" href="#s-jornada" aria-label="Minha jornada: ${p} pontos"><span class="jr-av">${esc(S.jog.nome[0])}</span><span>${p} pontos<small>${NIVEIS[jrNivel(p)][1]}</small></span></a>`; };
 let jrFila = [], jrOn = false;
 function jrAviso(a, b) { jrFila.push([a, b]); if (!jrOn) jrMostra(); }
 function jrMostra() {
@@ -1140,10 +1142,10 @@ const jrVisita = () => jrGanha(j => {
   if (['categorias', 'cotacoes', 'noticias', 'aovivo', 'como'].includes(S.stab)) add(S.stab);
   if (S.stab === 'anuncio' && L.some(x => x.id === +S.said) && !j.vistos.includes(+S.said)) j.vistos.push(+S.said);
 });
-const jrOla = () => { const j = jr(), m = MISSOES.find(m => !j.feitas.includes(m[0])); return `<section class="jr-hi"><div class="s-wrap"><span class="jr-av" style="width:46px;height:46px;font-size:20px">${esc(S.user.nome[0])}</span><p><b>Olá, ${esc(S.user.nome)}! Que bom ter você aqui.</b>${m ? `Próxima missão: ${m[2][0].toLowerCase() + m[2].slice(1)}. Vale ${m[1]} pontos.` : 'Você cumpriu todas as missões. Parabéns!'}</p><a class="s-btn navy" href="#s-jornada">Ver minha jornada</a></div></section>`; };
+const jrOla = () => { const j = jr(), m = MISSOES.find(m => !j.feitas.includes(m[0])); return `<section class="jr-hi"><div class="s-wrap"><span class="jr-av" style="width:46px;height:46px;font-size:20px">${esc(S.jog.nome[0])}</span><p><b>Olá, ${esc(S.jog.nome)}! Que bom ter você aqui.</b>${m ? `Próxima missão: ${m[2][0].toLowerCase() + m[2].slice(1)}. Vale ${m[1]} pontos.` : 'Você cumpriu todas as missões. Parabéns!'}</p><a class="s-btn navy" href="#s-jornada">Ver minha jornada</a></div></section>`; };
 function jrTela() {
-  const j = jr(), p = jrPontos(), n = jrNivel(p), prox = NIVEIS[n + 1], ini = NIVEIS[n][0], nome = esc(S.user.nome);
-  const rank = [...(NB ? (S.rank || []).filter(r => !r.eu).map(r => ({ nm: r.nome, pt: r.pontos })) : []), { nm: S.user.nome, pt: p, eu: true }].sort((a, b) => b.pt - a.pt || (a.eu ? -1 : 1));
+  const j = jr(), p = jrPontos(), n = jrNivel(p), prox = NIVEIS[n + 1], ini = NIVEIS[n][0], nome = esc(S.jog.nome);
+  const rank = [...(NB ? (S.rank || []).filter(r => !r.eu).map(r => ({ nm: r.nome, pt: r.pontos })) : []), { nm: S.jog.nome, pt: p, eu: true }].sort((a, b) => b.pt - a.pt || (a.eu ? -1 : 1));
   const ms = [...MISSOES].sort((a, b) => j.feitas.includes(a[0]) - j.feitas.includes(b[0]));
   return `<section class="s-sec"><div class="s-wrap">
   <div class="jr-top"><span class="jr-av">${nome[0]}</span><div><h2>Jornada de ${nome}</h2><p>Nível ${n + 1}: ${NIVEIS[n][1]}. ${prox ? `Faltam ${prox[0] - p} pontos para ${prox[1]}.` : 'Você chegou ao nível mais alto!'}</p><div class="jr-bar"><i style="--p:${prox ? Math.round((p - ini) / (prox[0] - ini) * 100) : 100}%"></i></div></div><div class="jr-pts">${p}<small>pontos</small></div></div>
@@ -1151,7 +1153,7 @@ function jrTela() {
   <div class="jr-g"><div>
     <div class="jr-c"><h3>Missões</h3><p>${j.feitas.length} de ${MISSOES.length} cumpridas. Cada uma vale uma vez.</p>${ms.map(([k, pt, t, d, ir, meta]) => { const ok = j.feitas.includes(k); return `<div class="jr-m ${ok ? 'ok' : ''}"><div class="ck">${ok ? ic('check', '#fff', 18) : ''}</div><span><b>${t}</b>${ok ? 'Feito' : d + (meta ? ` (${Math.min(jrProg(k), meta)} de ${meta})` : '')}</span><em>${pt} pontos</em>${ok || !ir || ir === 'jornada' ? '' : `<a href="#s-${ir}" aria-label="Ir para: ${t}">Ir</a>`}</div>`; }).join('')}</div>
   </div><div>
-    <div class="jr-c"><h3>Ranking</h3><p>${NB ? 'Quem usa o Nortgen e mais pontuou.' : 'O ranking cresce conforme mais pessoas entrarem.'}</p><ol class="jr-r">${rank.map((r, i) => `<li class="${r.eu ? 'eu' : ''}"><b>${i + 1}</b><span>${esc(r.nm)}${r.eu ? ' (você)' : ''}</span>${r.pt}</li>`).join('')}</ol></div>
+    <div class="jr-c"><h3>Ranking</h3><p>${S.adm ? 'Você é da equipe: vê os pontos de todos, mas a sua linha só aparece para você.' : NB ? 'Quem usa o Nortgen e mais pontuou.' : 'O ranking cresce conforme mais pessoas entrarem.'}</p><ol class="jr-r">${rank.map((r, i) => `<li class="${r.eu ? 'eu' : ''}"><b>${i + 1}</b><span>${esc(r.nm)}${r.eu ? ' (você)' : ''}</span>${r.pt}</li>`).join('')}</ol></div>
     <div class="jr-c"><h3 style="margin-bottom:14px">Selos</h3><div class="jr-s">${SELOS.map(([nm, i, req]) => { const f = req.filter(k => j.feitas.includes(k)).length; return `<div class="${f === req.length ? 'ok' : ''}"><i>${ic(i, 'currentColor', 26)}</i>${nm}${f < req.length && req.length > 1 ? `<br>${f} de ${req.length}` : ''}</div>`; }).join('')}</div></div>
     <form class="jr-c jr-f" id="fjor"><h3>O que você achou?</h3><p>Conte com sinceridade: ajuda a melhorar o app.</p>
       <fieldset class="jr-n"><legend>Sua nota</legend>${[1, 2, 3, 4, 5].map(x => `<label><input type="radio" name="nota" value="${x}"><span>${x}</span></label>`).join('')}</fieldset>
@@ -1163,7 +1165,7 @@ document.addEventListener('submit', (e) => {
   if (e.target.id !== 'fjor') return; e.preventDefault();
   const n = e.target.querySelector('[name=nota]:checked'), a = $('#jr-a').value.trim(), b = $('#jr-b').value.trim();
   if (!n) { toast('Escolha uma nota de 1 a 5'); return; }
-  window.open(waLink(`Opinião de ${S.user.nome} sobre o app Nortgen\n\nNota: ${n.value} de 5\nGostei: ${a || 'não informado'}\nMelhorar: ${b || 'não informado'}`), '_blank', 'noopener');
+  window.open(waLink(`Opinião de ${S.jog.nome} sobre o app Nortgen\n\nNota: ${n.value} de 5\nGostei: ${a || 'não informado'}\nMelhorar: ${b || 'não informado'}`), '_blank', 'noopener');
   jrFez('opiniao'); rerender();
 });
 
