@@ -386,6 +386,21 @@ nav.tabs a span{position:relative}
 .s-live .lgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;padding:0;align-items:start}
 @media (max-width:980px){.s-live .lgrid{grid-template-columns:1fr}}
 @media (max-width:370px){.tabs a{font-size:10.5px}}
+/* Minha jornada (usuário comum: pontos, níveis, missões, ranking) */
+.jr-chip{display:flex;align-items:center;gap:9px;background:var(--gold);color:var(--navy);border-radius:12px;min-height:44px;padding:4px 14px 4px 5px;text-decoration:none;font:700 14px/1.15 Inter,sans-serif;white-space:nowrap}.jr-chip small{display:block;font-weight:600;font-size:12px}.jr-av{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--goldl);display:grid;place-items:center;font:800 15px Montserrat;flex:none}
+.jr-hi{background:var(--ivory);border-bottom:1px solid var(--line)}.jr-hi .s-wrap{display:flex;align-items:center;gap:14px 24px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}.jr-hi p{flex:1 1 300px;color:var(--mute);font-size:15px}.jr-hi p b{display:block;color:var(--navy);font:700 19px/1.3 Montserrat}
+.jr-top{background:var(--navy);color:#fff;border-radius:22px;padding:28px 32px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center}.jr-top .jr-av{width:76px;height:76px;font-size:32px;background:var(--navy2);border:3px solid var(--goldl)}.jr-top h2{color:#fff;font-size:26px}.jr-top p{color:#C4CEDB;margin-top:4px}.jr-pts{text-align:right;font:800 40px/1 Montserrat;color:var(--goldl)}.jr-pts small{display:block;font:500 14px Inter;color:#C4CEDB;margin-top:6px}
+.jr-bar{height:12px;border-radius:9px;background:rgba(255,255,255,.16);overflow:hidden;margin-top:14px}.jr-bar i{display:block;height:100%;width:var(--p);background:linear-gradient(90deg,var(--gold),var(--goldl));border-radius:9px}
+.jr-lv{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:18px 0 28px}.jr-lv div{border:1.5px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-size:13px;color:var(--mute)}.jr-lv b{display:block;font:700 15px Montserrat;color:var(--mute)}.jr-lv svg{color:#A9B1BC}.jr-lv .ok{border-color:var(--gold);background:#FDF8EE}.jr-lv .ok b{color:var(--navy)}.jr-lv .ok svg{color:var(--gold)}
+.jr-g{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start}.jr-c{border:1.5px solid var(--line);border-radius:18px;padding:20px 22px;background:#fff;margin-bottom:24px}.jr-c h3{font-size:18px}.jr-c h3+p{font-size:14px;color:var(--mute);margin:4px 0 10px}
+.jr-m{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line)}.jr-m>span{flex:1;font-size:14px;color:var(--mute)}.jr-m b{display:block;color:var(--navy);font-size:15px}.jr-m .ck{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;flex:none}.jr-m.ok .ck{background:var(--ok);border-color:var(--ok)}.jr-m em{font:700 14px Inter;color:var(--goldt);white-space:nowrap}.jr-m a{font-weight:700;font-size:14px;color:var(--navy);padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;text-decoration:none}
+.jr-s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.jr-s div{text-align:center;font-size:13px;line-height:1.3;color:var(--mute);padding:6px 2px}.jr-s i{width:54px;height:54px;border-radius:50%;margin:0 auto 7px;display:grid;place-items:center;background:#EEF0F3;color:#A9B1BC}.jr-s .ok{color:var(--navy);font-weight:600}.jr-s .ok i{background:var(--navy);color:var(--goldl);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold)}
+.jr-r{list-style:none;margin:0;padding:0}.jr-r li{display:flex;align-items:center;gap:12px;padding:10px;border-radius:12px;font-size:15px}.jr-r li>b{width:22px;text-align:center;font-family:Montserrat;color:var(--mute)}.jr-r li span{flex:1}.jr-r .eu{background:var(--navy);color:#fff;font-weight:700}.jr-r .eu>b{color:var(--goldl)}
+.jr-f label{display:block;font-weight:600;font-size:14px;margin:12px 0 5px}.jr-f textarea{width:100%;min-height:74px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;resize:vertical}.jr-n{display:flex;gap:8px;border:0;padding:0;margin:0}.jr-n legend{font-weight:600;font-size:14px;margin-bottom:6px;padding:0}.jr-f .jr-n label{margin:0;flex:1;cursor:pointer}.jr-n input{position:absolute;opacity:0}.jr-n span{display:grid;place-items:center;height:44px;border:1.5px solid var(--line);border-radius:10px;font-weight:700}.jr-n input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}.jr-n input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.jr-t{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:60;background:var(--navy);color:#fff;border:2px solid var(--goldl);border-radius:16px;padding:12px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 12px 34px rgba(8,28,53,.4);font-size:14px;max-width:calc(100vw - 24px)}.jr-t strong{font:800 22px Montserrat;color:var(--goldl);white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){.jr-t{animation:jrin .35s cubic-bezier(.2,1.4,.5,1)}@keyframes jrin{from{opacity:0;transform:translate(-50%,-18px) scale(.94)}}.jr-bar i{transition:width .5s}}
+@media (max-width:900px){.jr-g{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.jr-top{grid-template-columns:auto minmax(0,1fr);padding:22px 18px;gap:16px}.jr-top .jr-av{width:56px;height:56px;font-size:24px}.jr-top h2{font-size:20px}.jr-pts{grid-column:1/-1;text-align:left;font-size:32px}.jr-lv{grid-template-columns:repeat(3,minmax(0,1fr))}.jr-c{padding:18px 16px}.jr-chip small{display:none}}
 </style>
 <link rel="icon" type="image/png" href="icone.png"><link rel="apple-touch-icon" href="icone.png">
 </head>
@@ -629,9 +644,10 @@ const sCard = (it) => `<article class="s-card"><a class="im" href="#s-anuncio-${
   <div class="ac"><a class="s-btn navy" href="#s-anuncio-${it.id}">Ver anúncio</a><a class="s-btn wa" href="${waLink(`Olá! Vi no site da Nortgen o anúncio "${it.t}" (${it.cidade}-${it.uf}). Pode me passar mais informações?`)}" target="_blank" rel="noopener">${ic('chat','#fff',18)} WhatsApp</a></div>
   <span class="cr">${credTxt(it.foto)}</span></div></article>`;
 const sApp = (h) => h.replace(/href="#(carrinho|checkout|pedido)"/g, 'href="#s-$1"').replace(/href="#(inicio|buscar)"/g, 'href="#s-vitrine"').replace('Pedido criado no app', 'Pedido criado no site').replace('nenhum valor é cobrado no app', 'nenhum valor é cobrado no site');
-const STABS = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['noticias','Notícias','news'],['aovivo','Ao vivo','live'],['como','Como funciona','check'],['cadastro','Pré-cadastro','plus'],['contato','Contato','chat']];
+const STABS_BASE = [['inicio','Início','home'],['vitrine','Vitrine','search'],['categorias','Categorias','grid'],['cotacoes','Cotações','chart'],['noticias','Notícias','news'],['aovivo','Ao vivo','live'],['como','Como funciona','check'],['cadastro','Pré-cadastro','plus'],['contato','Contato','chat']];
 const QSRC = ['Canal Rural / CEPEA','Agrolink','CEPEA / Compre Rural','Compre Rural','Canal Rural / CEPEA','Agrolink','Compre Rural / Scot'];
 function siteHTML() {
+  const STABS = S.user ? [...STABS_BASE.slice(0, 1), ['jornada','Minha jornada','star'], ...STABS_BASE.slice(1)] : STABS_BASE;
   const pg = ['anuncio', 'treino', 'carrinho', 'checkout', 'pedido'].includes(S.stab) ? S.stab : STABS.some(t => t[0] === S.stab) ? S.stab : 'inicio', tab = pg === 'anuncio' ? 'vitrine' : pg === 'treino' ? 'contato' : ['carrinho', 'checkout', 'pedido'].includes(pg) ? '' : pg;
   const inK = (it, k) => { const c = S.cat; S.cat = k; const r = inCat(it); S.cat = c; return r; };
   const nCat = (k) => L.filter(it => inK(it, k)).length;
@@ -653,6 +669,7 @@ function siteHTML() {
       <div class="t-card"><h3>Rotina de treino (toda semana)</h3><ol class="t-rot"><li>Junte as perguntas que o João não soube: as do WhatsApp ("Pergunta que o João não soube responder") e a lista acima.</li><li>Para cada uma, decida a resposta certa com a Central. Só ensine o que é verdade.</li><li>No arquivo <b>joao-base.js</b>, acrescente a pergunta nos <b>exemplos</b> do tema certo (ou crie um tema novo) e as palavras novas em <b>palavras</b>.</li><li>No arquivo <b>joao-testes.js</b>, acrescente a pergunta com o tema esperado.</li><li>Abra esta página: a nota precisa continuar em 100%. Se algum teste quebrar, ajuste as palavras e teste de novo.</li><li>Publique e limpe a lista. Uma vez por mês, revise respostas que mudaram (frete, pagamento, cotações).</li></ol></div>
       <details class="t-card" ${ok < total ? 'open' : ''}><summary><b>Ver as ${total} perguntas de treino</b>${ok < total ? ` · <span style="color:#B42318">${total - ok} com erro</span>` : ''}</summary><table class="t-tab"><thead><tr><th></th><th>Pergunta</th><th>Esperado</th><th>João entendeu</th></tr></thead><tbody>${[...res.filter(x => !x.ok), ...res.filter(x => x.ok)].map(row).join('')}</tbody></table></details>
       </div></section>`; },
+    jornada: () => S.user ? jrTela() : '',
     carrinho: () => `<section class="s-sec"><div class="s-wrap s-cartw"><a class="s-back" href="#s-vitrine">‹ Continuar comprando</a>${sApp(V.carrinho())}</div></section>`,
     checkout: () => `<section class="s-sec"><div class="s-wrap s-cartw">${S.cart.length ? sApp(V.checkout()) : sApp(V.carrinho())}</div></section>`,
     pedido: () => `<section class="s-sec"><div class="s-wrap s-cartw">${S.order ? sApp(V.pedido()) : sApp(V.carrinho())}</div></section>`,
@@ -683,7 +700,7 @@ function siteHTML() {
       <button class="s-pc" data-gocat="Silagem e alimentação animal" style="border:0;padding:0;text-align:left"><img src="fotos/silagem-bolsa.jpg" alt=""><div><small>Para a seca</small><strong>Silagem, palma e feno perto de você</strong><u>Ver estoques</u></div></button>
       <button class="s-pc" data-gocat="Máquinas e implementos" style="border:0;padding:0;text-align:left"><img src="fotos/trator.jpg" alt=""><div><small>Máquinas e serviços</small><strong>Tratores, ensilagem e frete boiadeiro</strong><u>Ver anúncios</u></div></button>
       </div>
-      <div class="s-mini">${STABS.slice(1).map(([k, l, i]) => `<a href="#s-${k}">${ic(i, '#8A5F14', 22)}<b>${l}</b><span>${{ vitrine: L.length + ' anúncios com foto', categorias: TILES.length + ' categorias do agro', cotacoes: 'Arroba, bezerro, boi magro e milho', noticias: 'Preços do agro, atualizados todo dia', aovivo: 'Canal Rural, Terraviva e leilões', como: 'Do pré-cadastro à entrega', cadastro: 'Comprar ou vender: 1 minuto', contato: 'WhatsApp e pré-cadastro' }[k]}</span></a>`).join('')}</div></div></section>`,
+      <div class="s-mini">${STABS.slice(1).map(([k, l, i]) => `<a href="#s-${k}">${ic(i, '#8A5F14', 22)}<b>${l}</b><span>${{ vitrine: L.length + ' anúncios com foto', categorias: TILES.length + ' categorias do agro', cotacoes: 'Arroba, bezerro, boi magro e milho', noticias: 'Preços do agro, atualizados todo dia', aovivo: 'Canal Rural, Terraviva e leilões', como: 'Do pré-cadastro à entrega', cadastro: 'Comprar ou vender: 1 minuto', contato: 'WhatsApp e pré-cadastro', jornada: 'Pontos, missões e ranking' }[k]}</span></a>`).join('')}</div></div></section>`,
     vitrine: () => `<section class="s-sec"><div class="s-wrap">${title('Vitrine', 'Toque em um anúncio para ver preço, detalhes e vendedor. Anúncios, vendedores e fotos são demonstrativos.')}
       ${scat ? `<div class="s-catf">Categoria: <b>${esc(catNome)}</b> · ${all.length} ${all.length === 1 ? 'anúncio' : 'anúncios'}<button data-scatclr="1" aria-label="Tirar filtro de categoria">Ver todas ✕</button></div>` : ''}
       <div class="s-chips" role="group" aria-label="Filtrar vitrine">${SF.map(([k, l]) => `<button class="${sf === k && !scat ? 'on' : ''}" data-sf="${esc(k)}">${l}<i>${L.filter(it => sfMatch(it, k)).length}</i></button>`).join('')}</div>
@@ -710,12 +727,12 @@ function siteHTML() {
       <img src="fotos/nelore-matrizes.jpg" alt="" class="s-fimg"></div><div class="s-fcard">${body}</div></div></section>`; },
     contato: () => `<section class="s-sec"><div class="s-wrap">${title('Contato', 'Fale com a Central ou faça seu pré-cadastro para comprar e anunciar.')}
       <div class="s-cta"><div><h2>Quer comprar ou anunciar?</h2><p>Faça seu pré-cadastro e receba as ofertas primeiro. Vendedores validados anunciam sem custo na fase de lançamento.</p></div><div class="s-ctas" style="margin:0"><a class="s-btn gold" href="#s-cadastro">Quero me cadastrar</a>${waBtn('Olá! Vim pelo site da Nortgen e quero saber mais sobre o marketplace.', 'Falar no WhatsApp')}</div></div>
-      <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div><div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#admin">Abrir o painel</a> · <a href="#s-treino">Treino do João</a></span></div></div></div></section>`
+      <div class="s-contact"><div>${ic('chat','#8A5F14',26)}<b>WhatsApp da Central</b><span>(34) 9 9797-4485</span></div><div>${ic('home','#8A5F14',26)}<b>Central Nortgen</b><span>Quixadá, Ceará · atendimento nacional</span></div>${S.user ? `<div>${ic('star','#8A5F14',26)}<b>Sua opinião</b><span><a href="#s-jornada">Contar o que achou</a></span></div>` : `<div>${ic('user','#8A5F14',26)}<b>Área da Central</b><span><a href="#admin">Abrir o painel</a> · <a href="#s-treino">Treino do João</a></span></div>`}</div></div></section>`
   };
   return `<header class="s-head"><div class="s-wrap"><a class="s-logo" href="#s-inicio"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></a>
-    <a class="s-cart" href="#s-carrinho" aria-label="Carrinho${S.cart.length ? ', ' + S.cart.length + ' itens' : ''}" style="margin-left:auto">${ic('cart', '#fff', 24)}${S.cart.length ? `<i>${S.cart.length}</i>` : ''}<span>Carrinho</span></a><a class="s-btn gold" href="#s-cadastro">Pré-cadastro</a></div>
+    <a class="s-cart" href="#s-carrinho" aria-label="Carrinho${S.cart.length ? ', ' + S.cart.length + ' itens' : ''}" style="margin-left:auto">${ic('cart', '#fff', 24)}${S.cart.length ? `<i>${S.cart.length}</i>` : ''}<span>Carrinho</span></a>${S.user ? jrChip() : `<a class="s-btn gold" href="#s-cadastro">Pré-cadastro</a>`}</div>
     <nav class="s-tabs" role="tablist" aria-label="Seções do site"><div class="s-wrap">${STABS.map(([k, l, i]) => `<a role="tab" href="#s-${k}" aria-selected="${tab === k}" class="${tab === k ? 'on' : ''}">${ic(i, 'currentColor', 18)}${l}</a>`).join('')}</div></nav></header>
-  <main class="s-panel" role="tabpanel" aria-label="${(STABS.find(t => t[0] === tab) || [])[1]}">${P[pg]()}</main>
+  <main class="s-panel" role="tabpanel" aria-label="${(STABS.find(t => t[0] === tab) || [])[1]}">${S.user && pg === 'inicio' ? jrOla() : ''}${P[pg]()}</main>
   <footer class="s-foot"><div class="s-wrap"><div class="cols"><div><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" style="width:200px;background:#fff;border-radius:12px;padding:8px"><p style="margin-top:14px;max-width:340px">Marketplace do agro da Central Genética de Doadoras Nortgen. Foco na raça Boran e na pecuária do semiárido.</p></div>
     <div><h4>Navegação</h4>${STABS.map(([k, l]) => `<a href="#s-${k}">${l}</a>`).join('')}<button data-act="sair" style="background:none;border:0;padding:0;color:#E0B867;font:600 14px Inter;cursor:pointer;margin-top:6px">Sair da conta</button></div>
     <div><h4>Contato</h4><a href="${waLink('Olá! Vim pelo site da Nortgen.')}" target="_blank" rel="noopener">WhatsApp (34) 9 9797-4485</a><p style="margin-top:10px;font-size:12px">Protótipo. Anúncios, preços, vendedores e fotos são demonstrativos. Preços de referência com base em cotações públicas de 2026.</p></div></div>
@@ -969,7 +986,7 @@ function joaoRender() {
   if (J.open) joaoPos();
   if (J.open) { const m = J.msgs; J.msgs = []; if (!m.length) joaoMsg('bot', JB.saudacao); else m.forEach(([w, h]) => joaoMsg(w, h)); $('#j-in').focus(); }
 }
-function joaoAsk(q) { q = q.trim(); if (!q) return; joaoMsg('me', esc(q)); setTimeout(() => joaoMsg('bot', joaoResp(q)), 350); }
+function joaoAsk(q) { q = q.trim(); if (!q) return; joaoMsg('me', esc(q)); jrFez('joao'); setTimeout(() => joaoMsg('bot', joaoResp(q)), 350); }
 document.addEventListener('click', (e) => {
   const t = e.target.closest('[data-jact],[data-jsug],[data-jgo]'); if (!t) return;
   if (t.dataset.jact === 'toggle' || t.dataset.jact === 'close') { J.open = !J.open && t.dataset.jact === 'toggle'; joaoRender(); }
@@ -1015,16 +1032,109 @@ const gateHTML = (err = '') => `<div class="g-card"><img src="logo-nortgen.png" 
   <label class="g-keep"><input type="checkbox" id="g-keep" checked> Manter conectado neste aparelho</label>
   ${err ? `<p class="g-err" role="alert">${err}</p>` : ''}<button type="submit">Entrar</button></form>
   <p class="g-help">Não tem acesso? <a href="https://wa.me/55${CENTRAL_WA}?text=${encodeURIComponent('Olá! Quero acesso ao Nortgen Marketplace.')}" target="_blank" rel="noopener">Fale com a Central no WhatsApp</a></p></div>`;
-function sair() { AUTH = false; S.adm = false; try { ['ng-entrada', 'ng-adm'].forEach(k => { localStorage.removeItem(k); sessionStorage.removeItem(k); }); } catch (x) {} $('#gate').innerHTML = ''; location.hash = ''; route(); }
+function sair() { AUTH = false; S.adm = false; S.user = null; try { ['ng-entrada', 'ng-adm', 'ng-user'].forEach(k => { localStorage.removeItem(k); sessionStorage.removeItem(k); }); } catch (x) {} $('#gate').innerHTML = ''; location.hash = ''; route(); }
+
+// ===== Usuários comuns (sem painel) e Minha jornada: pontos, níveis, missões, selos e ranking =====
+// Para criar outro usuário comum: { u: 'usuario', nome: 'Nome', h: SHA-256 de "usuario|senha" }. Protótipo: trava só a tela.
+const USUARIOS = [{ u: 'flora', nome: 'Flora', h: '375c8f538c4f32fe255cf95cc793694480121c33aa9f1538da4fbd2e6a30a0f5' }];
+Object.assign(ICON, { star: 'M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3.1 1.2-6.2L3 9.6l6.3-.8z', leaf: 'M12 21v-9M12 14c-5 0-8-3-8-8 5 0 8 3 8 8zM12 11c0-4 3-7 8-7 0 5-3 7-8 7z', seed: 'M12 4c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10z', crown: 'M4 18h16M4 15l-1-8 5 4 4-6 4 6 5-4-1 8z', sun: 'M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M5 19l1.4-1.4M17.6 6.4L19 5' });
+const NIVEIS = [[0, 'Semente', 'seed'], [50, 'Broto', 'leaf'], [110, 'Lavoura', 'grid'], [180, 'Colheita', 'sun'], [260, 'Mestre do Agro', 'crown']];
+const MISSOES = [
+  ['entrar', 10, 'Entrar no Nortgen', 'Primeiro acesso', 'inicio'],
+  ['anuncios', 20, 'Conhecer 3 anúncios', 'Abra três anúncios diferentes na Vitrine', 'vitrine', 3],
+  ['categorias', 10, 'Ver as categorias', 'Tudo o que dá para achar por aqui', 'categorias'],
+  ['cotacoes', 10, 'Conferir as cotações', 'Arroba, bezerro, milho e mais', 'cotacoes'],
+  ['noticias', 10, 'Ler as notícias', 'Preços do agro, atualizados todo dia', 'noticias'],
+  ['aovivo', 10, 'Assistir ao vivo', 'Canais do agro e leilões', 'aovivo'],
+  ['como', 10, 'Entender como funciona', 'Do pré-cadastro à entrega', 'como'],
+  ['joao', 20, 'Perguntar ao João', 'Toque no botão do João, no canto da tela', ''],
+  ['carrinho', 20, 'Pôr um item no carrinho', 'Abra um anúncio e adicione', 'vitrine'],
+  ['pedido', 40, 'Montar um pedido', 'Vá do carrinho até o resumo. É teste: não precisa enviar no WhatsApp', 'carrinho'],
+  ['cadastro', 30, 'Fazer o pré-cadastro', 'Leva 1 minuto', 'cadastro'],
+  ['opiniao', 40, 'Contar o que achou', 'Sua opinião vai para a equipe da Nortgen', 'jornada'],
+  ['volta', 30, 'Voltar em 3 dias diferentes', 'Cada dia de visita também vale 5 pontos', '', 3]
+];
+const SELOS = [['Boas-vindas', 'home', ['entrar']], ['Explorar tudo', 'search', ['anuncios', 'categorias', 'cotacoes', 'noticias', 'aovivo', 'como']], ['Amizade com o João', 'chat', ['joao']], ['Boa compra', 'cart', ['carrinho', 'pedido']], ['Voz do campo', 'heart', ['opiniao']], ['Presença firme', 'star', ['volta']]];
+const JR_EXEMPLOS = [['Participante exemplo 1', 235], ['Participante exemplo 2', 160], ['Participante exemplo 3', 95], ['Participante exemplo 4', 40]];
+S.user = null;
+try { S.user = USUARIOS.find(x => x.u === (localStorage.getItem('ng-user') || sessionStorage.getItem('ng-user'))) || null; } catch (x) {}
+if (S.user) S.adm = false;
+const acharUsuario = async (u, p) => { const h = await sha256(u + '|' + p); return USUARIOS.find(x => x.u === u && x.h === h) || null; };
+let JR = null, jrDe = '';
+const jrDia = () => new Date().toLocaleDateString('sv-SE');
+function jr() {
+  if (!S.user) return null;
+  if (jrDe !== S.user.u) { jrDe = S.user.u; JR = null; try { JR = JSON.parse(localStorage.getItem('ng-jornada-' + jrDe)); } catch (x) {} if (!JR || !Array.isArray(JR.feitas) || !Array.isArray(JR.vistos) || !Array.isArray(JR.dias)) JR = { feitas: [], vistos: [], dias: [] }; }
+  return JR;
+}
+const jrGrava = () => { try { localStorage.setItem('ng-jornada-' + jrDe, JSON.stringify(JR)); } catch (x) {} };
+const jrPontos = () => { const j = jr(); return MISSOES.reduce((s, m) => s + (j.feitas.includes(m[0]) ? m[1] : 0), 0) + j.dias.length * 5; };
+const jrNivel = (p) => NIVEIS.reduce((r, n, i) => p >= n[0] ? i : r, 0);
+const jrProg = (k) => k === 'anuncios' ? jr().vistos.length : k === 'volta' ? jr().dias.length : 0;
+const jrChip = () => { const p = jrPontos(); return `<a class="jr-chip" id="jrchip" href="#s-jornada" aria-label="Minha jornada: ${p} pontos"><span class="jr-av">${esc(S.user.nome[0])}</span><span>${p} pontos<small>${NIVEIS[jrNivel(p)][1]}</small></span></a>`; };
+let jrFila = [], jrOn = false;
+function jrAviso(a, b) { jrFila.push([a, b]); if (!jrOn) jrMostra(); }
+function jrMostra() {
+  const x = jrFila.shift(); if (!x) { jrOn = false; return; } jrOn = true;
+  const d = document.createElement('div'); d.className = 'jr-t'; d.setAttribute('role', 'status'); d.innerHTML = `<strong>${x[0]}</strong><span>${x[1]}</span>`; document.body.appendChild(d);
+  setTimeout(() => { d.remove(); jrMostra(); }, 2600);
+}
+function jrGanha(fn) { // roda fn, compara o antes e o depois e avisa
+  const j = jr(); if (!j) return;
+  const p0 = jrPontos(), f0 = j.feitas.length; fn(j);
+  if (j.vistos.length >= 3 && !j.feitas.includes('anuncios')) j.feitas.push('anuncios');
+  if (j.dias.length >= 3 && !j.feitas.includes('volta')) j.feitas.push('volta');
+  jrGrava(); const p1 = jrPontos(); if (p1 === p0) return;
+  const novas = j.feitas.slice(f0).map(k => MISSOES.find(m => m[0] === k)[2]);
+  jrAviso('+' + (p1 - p0), novas.length ? 'Missão cumprida: ' + novas.join(', ') : 'Visita do dia registrada');
+  const n = jrNivel(p1); if (n > jrNivel(p0)) jrAviso(NIVEIS[n][1], 'Você subiu de nível!');
+  if ($('#jrchip')) $('#jrchip').outerHTML = jrChip();
+}
+const jrFez = (k) => jrGanha(j => { if (!j.feitas.includes(k)) j.feitas.push(k); });
+const jrVisita = () => jrGanha(j => {
+  if (!j.dias.includes(jrDia())) j.dias.push(jrDia());
+  const add = (k) => { if (!j.feitas.includes(k)) j.feitas.push(k); };
+  add('entrar');
+  if (['categorias', 'cotacoes', 'noticias', 'aovivo', 'como'].includes(S.stab)) add(S.stab);
+  if (S.stab === 'anuncio' && L.some(x => x.id === +S.said) && !j.vistos.includes(+S.said)) j.vistos.push(+S.said);
+});
+const jrOla = () => { const j = jr(), m = MISSOES.find(m => !j.feitas.includes(m[0])); return `<section class="jr-hi"><div class="s-wrap"><span class="jr-av" style="width:46px;height:46px;font-size:20px">${esc(S.user.nome[0])}</span><p><b>Olá, ${esc(S.user.nome)}! Que bom ter você aqui.</b>${m ? `Próxima missão: ${m[2][0].toLowerCase() + m[2].slice(1)}. Vale ${m[1]} pontos.` : 'Você cumpriu todas as missões. Parabéns!'}</p><a class="s-btn navy" href="#s-jornada">Ver minha jornada</a></div></section>`; };
+function jrTela() {
+  const j = jr(), p = jrPontos(), n = jrNivel(p), prox = NIVEIS[n + 1], ini = NIVEIS[n][0], nome = esc(S.user.nome);
+  const rank = [...JR_EXEMPLOS.map(([nm, pt]) => ({ nm, pt })), { nm: S.user.nome, pt: p, eu: true }].sort((a, b) => b.pt - a.pt || (a.eu ? -1 : 1));
+  const ms = [...MISSOES].sort((a, b) => j.feitas.includes(a[0]) - j.feitas.includes(b[0]));
+  return `<section class="s-sec"><div class="s-wrap">
+  <div class="jr-top"><span class="jr-av">${nome[0]}</span><div><h2>Jornada de ${nome}</h2><p>Nível ${n + 1}: ${NIVEIS[n][1]}. ${prox ? `Faltam ${prox[0] - p} pontos para ${prox[1]}.` : 'Você chegou ao nível mais alto!'}</p><div class="jr-bar"><i style="--p:${prox ? Math.round((p - ini) / (prox[0] - ini) * 100) : 100}%"></i></div></div><div class="jr-pts">${p}<small>pontos</small></div></div>
+  <div class="jr-lv">${NIVEIS.map(([min, nm, i], k) => `<div class="${k <= n ? 'ok' : ''}">${ic(i, 'currentColor', 26)}<b>${nm}</b>${min ? min + ' pontos' : 'início'}</div>`).join('')}</div>
+  <div class="jr-g"><div>
+    <div class="jr-c"><h3>Missões</h3><p>${j.feitas.length} de ${MISSOES.length} cumpridas. Cada uma vale uma vez.</p>${ms.map(([k, pt, t, d, ir, meta]) => { const ok = j.feitas.includes(k); return `<div class="jr-m ${ok ? 'ok' : ''}"><div class="ck">${ok ? ic('check', '#fff', 18) : ''}</div><span><b>${t}</b>${ok ? 'Feito' : d + (meta ? ` (${Math.min(jrProg(k), meta)} de ${meta})` : '')}</span><em>${pt} pontos</em>${ok || !ir || ir === 'jornada' ? '' : `<a href="#s-${ir}" aria-label="Ir para: ${t}">Ir</a>`}</div>`; }).join('')}</div>
+  </div><div>
+    <div class="jr-c"><h3>Ranking</h3><p>Os outros nomes são exemplos. O ranking de verdade começa quando mais pessoas entrarem.</p><ol class="jr-r">${rank.map((r, i) => `<li class="${r.eu ? 'eu' : ''}"><b>${i + 1}</b><span>${esc(r.nm)}${r.eu ? ' (você)' : ''}</span>${r.pt}</li>`).join('')}</ol></div>
+    <div class="jr-c"><h3 style="margin-bottom:14px">Selos</h3><div class="jr-s">${SELOS.map(([nm, i, req]) => { const f = req.filter(k => j.feitas.includes(k)).length; return `<div class="${f === req.length ? 'ok' : ''}"><i>${ic(i, 'currentColor', 26)}</i>${nm}${f < req.length && req.length > 1 ? `<br>${f} de ${req.length}` : ''}</div>`; }).join('')}</div></div>
+    <form class="jr-c jr-f" id="fjor"><h3>O que você achou?</h3><p>Conte com sinceridade: ajuda a melhorar o app.</p>
+      <fieldset class="jr-n"><legend>Sua nota</legend>${[1, 2, 3, 4, 5].map(x => `<label><input type="radio" name="nota" value="${x}"><span>${x}</span></label>`).join('')}</fieldset>
+      <label for="jr-a">Do que mais gostou?</label><textarea id="jr-a" maxlength="500"></textarea><label for="jr-b">O que confundiu ou faltou?</label><textarea id="jr-b" maxlength="500"></textarea>
+      <button class="s-btn wa" style="width:100%;margin-top:14px">${ic('chat', '#fff', 18)} Enviar pelo WhatsApp</button></form>
+  </div></div><p class="small">Seus pontos ficam guardados neste aparelho.</p></div></section>`;
+}
+document.addEventListener('submit', (e) => {
+  if (e.target.id !== 'fjor') return; e.preventDefault();
+  const n = e.target.querySelector('[name=nota]:checked'), a = $('#jr-a').value.trim(), b = $('#jr-b').value.trim();
+  if (!n) { toast('Escolha uma nota de 1 a 5'); return; }
+  window.open(waLink(`Opinião de ${S.user.nome} sobre o app Nortgen\n\nNota: ${n.value} de 5\nGostei: ${a || 'não informado'}\nMelhorar: ${b || 'não informado'}`), '_blank', 'noopener');
+  jrFez('opiniao'); rerender();
+});
 
 function route() {
   if (!AUTH) { $('#site').hidden = true; $('#app').hidden = true; $('#joao').hidden = true; $('#gate').hidden = false; if (!$('#gate').innerHTML) $('#gate').innerHTML = gateHTML(); document.title = 'Entrar · Nortgen Marketplace'; return; }
   $('#gate').hidden = true;
   const raw = location.hash.slice(1), isSite = !raw || raw === 'site' || raw.startsWith('s-');
+  if (S.user && (!isSite || raw === 's-treino')) { history.replaceState(null, '', '#s-inicio'); route(); return; } // usuário comum: só o site, sem painel
   $('#joao').hidden = !isSite; if (!$('#joao').innerHTML) joaoRender();
   $('#site').hidden = !isSite; $('#app').hidden = isSite;
   if (isSite) { S.stab = raw.startsWith('s-') ? raw.slice(2) : 'inicio';
     if (S.stab.startsWith('anuncio-')) { S.said = S.stab.slice(8); S.stab = 'anuncio'; }
+    jrVisita();
     $('#site').innerHTML = siteHTML(); const ad = S.stab === 'anuncio' && L.find(x => x.id === +S.said);
     document.title = ad ? ad.t + ' · Nortgen Marketplace' : 'Nortgen Marketplace';
     if (S.stab === 'treino' && S.adm) { const r = joaoTreinoRun(); document.title = `Treino João: ${r.ok}/${r.total}`; } return; }
@@ -1091,7 +1201,7 @@ document.addEventListener('click', async (e) => {
   if (a === 'sadd') S.sel = L.find(x => x.id === +b.dataset.id);
   if (a === 'add' || a === 'sadd') { const it = S.sel, q = S.dq[it.id] || minQ(it), c = S.cart.find(x => x.id === it.id);
     if (c) c.q = Math.min(maxQ(it), c.q + q); else S.cart.push({ id: it.id, q });
-    saveCart(); rerender(); toast('Adicionado ao carrinho'); }
+    saveCart(); rerender(); toast('Adicionado ao carrinho'); jrFez('carrinho'); }
   if (a === 'close') $('.sheet')?.remove();
   if (a === 'copysent') copy(waText(S.sent));
   if (a === 'logout' || a === 'sair') { sair(); return; }
@@ -1123,7 +1233,9 @@ document.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (e.target.id === 'fgate') {
     const u = $('#g-user').value.trim().toLowerCase(), p = $('#g-pass').value.trim(), keep = $('#g-keep').checked;
-    if (await loginOk(u, p)) { AUTH = true; S.adm = true; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', '1'); st.setItem('ng-adm', '1'); } catch (x) {} route(); scrollTo(0, 0); }
+    const us = await acharUsuario(u, p);
+    if (us) { sair(); AUTH = true; S.user = us; S.cart = []; saveCart(); S.addr = { nome: us.nome, whats: '', local: '', cidade: 'Quixadá, CE' }; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', '1'); st.setItem('ng-user', us.u); } catch (x) {} route(); scrollTo(0, 0); }
+    else if (await loginOk(u, p)) { AUTH = true; S.adm = true; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', '1'); st.setItem('ng-adm', '1'); } catch (x) {} route(); scrollTo(0, 0); }
     else { $('#gate').innerHTML = gateHTML('Usuário ou senha incorretos.'); $('#g-user').value = u; $('#g-pass').focus(); }
     return;
   }
@@ -1141,7 +1253,7 @@ document.addEventListener('submit', async (e) => {
     const { gs, fr, tot } = totals();
     S.order = { num: 'NG-' + String(Date.now() % 100000).padStart(5, '0'), lines: gs.flatMap(g => g.items.map(({ it, q }) => ({ q, t: it.t, vend: it.vend, v: it.preco * q }))), fr, tot,
       ship: S.ship, payL: (PAYS.find(p => p[0] === S.pay) || PAYS[0])[1], nome: a.nome.trim(), whats: a.whats.trim(), local: (a.local || '').trim(), cidade: (a.cidade || '').trim() };
-    S.cart = []; saveCart();
+    S.cart = []; saveCart(); jrFez('pedido');
     location.hash = location.hash.startsWith('#s-') ? 's-pedido' : 'pedido';
     return;
   }
@@ -1154,7 +1266,7 @@ document.addEventListener('submit', async (e) => {
   const btn = e.target.querySelector('[type=submit]'); btn.disabled = true; btn.textContent = 'Enviando…';
   let saved = false;
   if (db) { try { const u = await window.claude.use('user'); const uid = u && await u.id(); if (uid) { await db.doc('precadastros/' + uid).set(rec); saved = true; } } catch (x) {} }
-  S.sent = { ...rec, saved };
+  S.sent = { ...rec, saved }; jrFez('cadastro');
   S.form = { perfil: '', interesses: [] };
   if (!$('#site').hidden) { S.sentSite = true; rerender(); scrollTo({ top: 0, behavior: 'smooth' }); return; }
   location.hash = 'enviado';
