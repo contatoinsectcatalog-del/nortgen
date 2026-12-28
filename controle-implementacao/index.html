@@ -52,32 +52,32 @@ section h2{font-size:18px;display:flex;justify-content:space-between;gap:10px;al
 // Situações: feito | and (em andamento) | espera (depende de alguém) | afazer
 // Tarefa nova incluída aqui (com id novo) aparece sozinha para quem já usa o painel; nada do que foi editado é perdido.
 const BASE = [
-  ['s1','Site e compra','Site no ar com abas e vitrine','feito','Claude','','25 anúncios demonstrativos em 12 categorias.'],
-  ['s2','Site e compra','Carrinho, frete estimado e pedido pelo WhatsApp','feito','Claude','',''],
-  ['s3','Site e compra','Notícias, cotações e aba Ao vivo automáticas','feito','Claude','','Atualizam sozinhas durante o dia.'],
-  ['s4','Site e compra','Manual em PDF para download','feito','Claude','','Versão 1.3.'],
+  ['s1','Site e compra','Site no ar com abas e vitrine','feito','Edimilson','2026-12-16','25 anúncios demonstrativos em 12 categorias.'],
+  ['s2','Site e compra','Carrinho, frete estimado e pedido pelo WhatsApp','feito','Edimilson','2026-12-19',''],
+  ['s3','Site e compra','Notícias, cotações e aba Ao vivo automáticas','feito','Edimilson','2026-12-20','Atualizam sozinhas durante o dia.'],
+  ['s4','Site e compra','Manual em PDF para download','feito','Edimilson','2026-12-20','Versão 1.3.'],
   ['s5','Site e compra','Fotos reais dos animais da Central','espera','Você','','Mandar as fotos do Boran para trocar as ilustrativas.'],
   ['s6','Site e compra','Trocar anúncios demonstrativos pelos reais','espera','Você e sócios','','Precisa da lista de produtos, preços e vendedores de verdade.'],
   ['s7','Site e compra','Canal de transmissão da Central no Ao vivo','espera','Você','','Mandar o link do canal no YouTube.'],
-  ['j1','João','João responde dúvidas e busca anúncios','feito','Claude','','121 de 121 perguntas de treino certas.'],
-  ['j2','João','Treino semanal com as perguntas novas','and','Você e Claude','','Juntar o que o João não soube responder.'],
-  ['j3','João','Ligar o João a uma IA de verdade','afazer','Claude','','Precisa de um servidor e tem custo por uso.'],
-  ['c1','Clientes','Painel de Clientes com mapa de satélite','feito','Claude','','Liga compradores e vendedores por etiqueta de produto.'],
+  ['j1','João','João responde dúvidas e busca anúncios','feito','Edimilson','2026-12-20','121 de 121 perguntas de treino certas.'],
+  ['j2','João','Treino semanal com as perguntas novas','and','Você e Edimilson','','Juntar o que o João não soube responder.'],
+  ['j3','João','Ligar o João a uma IA de verdade','afazer','Edimilson','','Precisa de um servidor e tem custo por uso.'],
+  ['c1','Clientes','Painel de Clientes com mapa de satélite','feito','Edimilson','2026-12-28','Liga compradores e vendedores por etiqueta de produto.'],
   ['c2','Clientes','Cadastrar os primeiros clientes reais','espera','Você e sócios','','Apagar os exemplos antes de começar.'],
-  ['c3','Clientes','Receber o pré-cadastro do site direto no painel','afazer','Claude','','Depende do banco de dados.'],
-  ['f1','Teste com usuários','Acesso de usuário comum para a Flora','feito','Claude','','Sem painel administrativo.'],
-  ['f2','Teste com usuários','Pontos, níveis, missões, selos e ranking','feito','Claude','','Os outros participantes do ranking são exemplos.'],
+  ['c3','Clientes','Receber o pré-cadastro do site direto no painel','afazer','Edimilson','','Depende do banco de dados.'],
+  ['f1','Teste com usuários','Acesso de usuário comum para a Flora','feito','Edimilson','2026-12-28','Sem painel administrativo.'],
+  ['f2','Teste com usuários','Pontos, níveis, missões, selos e ranking','feito','Edimilson','2026-12-28','Os outros participantes do ranking são exemplos.'],
   ['f3','Teste com usuários','Flora testar e mandar a opinião','espera','Flora','','O envio é pela aba Minha jornada.'],
-  ['f4','Teste com usuários','Ajustar o app com o que a Flora apontar','afazer','Claude','',''],
-  ['f5','Teste com usuários','Ranking de verdade entre usuários','afazer','Claude','','Depende do banco de dados.'],
-  ['b1','Banco de dados e segurança','Estrutura do banco pronta','feito','Claude','','Falta só criar a conta e ligar.'],
+  ['f4','Teste com usuários','Ajustar o app com o que a Flora apontar','afazer','Edimilson','',''],
+  ['f5','Teste com usuários','Ranking de verdade entre usuários','afazer','Edimilson','','Depende do banco de dados.'],
+  ['b1','Banco de dados e segurança','Estrutura do banco pronta','feito','Edimilson','2026-12-19','Falta só criar a conta e ligar.'],
   ['b2','Banco de dados e segurança','Criar a conta no Supabase','espera','Você','','Passar o endereço e a chave "anon". A chave "service_role" não se manda para ninguém.'],
-  ['b3','Banco de dados e segurança','Ligar pré-cadastro, pedidos e avisos ao banco','afazer','Claude','',''],
-  ['b4','Banco de dados e segurança','Login seguro para cada pessoa','afazer','Claude','','O login de hoje só trava a tela. Resolver antes de guardar dados reais no site.'],
+  ['b3','Banco de dados e segurança','Ligar pré-cadastro, pedidos e avisos ao banco','afazer','Edimilson','',''],
+  ['b4','Banco de dados e segurança','Login seguro para cada pessoa','afazer','Edimilson','','O login de hoje só trava a tela. Resolver antes de guardar dados reais no site.'],
   ['l1','Loja e empresa','Decidir domínio próprio','espera','Você e sócios','',''],
   ['l2','Loja e empresa','Conta da Play Store: pessoal ou CNPJ','espera','Você e sócios','',''],
   ['l3','Loja e empresa','Escolher a forma de receber pagamentos','espera','Você e sócios','','Hoje o pedido vai para o WhatsApp, sem cobrança no site.'],
-  ['l4','Loja e empresa','Publicar o app na Play Store','afazer','Claude e você','','Depois do banco, do domínio e da conta.']
+  ['l4','Loja e empresa','Publicar o app na Play Store','afazer','Edimilson e você','','Depois do banco, do domínio e da conta.']
 ];
 const ST = { feito:['Pronto','pronto'], and:['Em andamento','and'], espera:['Esperando alguém','espera'], afazer:['A fazer',''] };
 const $ = (s) => document.querySelector(s), esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
@@ -85,11 +85,16 @@ const K = 'ng-controle';
 const valido = (d) => d && Array.isArray(d.t) && Array.isArray(d.vistos) && d.t.every(x => x && typeof x.id === 'string' && typeof x.n === 'string' && typeof x.a === 'string' && ST[x.s]);
 let D = null; try { D = JSON.parse(localStorage.getItem(K)); } catch (e) {} if (!valido(D)) D = { t: [], vistos: [] };
 const junta = () => BASE.forEach(([id, a, n, s, r, p, o]) => { if (!D.vistos.includes(id)) { D.vistos.push(id); D.t.push({ id, a, n, s, r, p, o }); } });
-junta();
+// Ajuste de 28/12: responsável Edimilson e data de conclusão no que já estava gravado no navegador
+function ajusta() {
+  if (D.m >= 1) return; D.m = 1;
+  D.t.forEach(x => { x.r = String(x.r || '').replace(/Claude/g, 'Edimilson'); if (x.s === 'feito' && !x.p) x.p = (BASE.find(b => b[0] === x.id && b[3] === 'feito') || [])[5] || hoje(); });
+}
+const hoje = () => new Date().toLocaleDateString('sv-SE');
+junta(); ajusta();
 let F = '';
 const grava = () => { try { localStorage.setItem(K, JSON.stringify(D)); } catch (e) { toast('Não consegui gravar. Use Salvar cópia.'); } };
 let tt; const toast = (t) => { const e = $('#toast'); e.textContent = t; e.hidden = false; clearTimeout(tt); tt = setTimeout(() => e.hidden = true, 3200); };
-const hoje = () => new Date().toLocaleDateString('sv-SE');
 const areas = () => [...new Set(D.t.map(x => x.a))];
 function topo() {
   const n = D.t.length, f = D.t.filter(x => x.s === 'feito').length, e = D.t.filter(x => x.s === 'espera').length, p = n ? Math.round(f / n * 100) : 0;
@@ -100,11 +105,11 @@ function topo() {
 function lista() {
   $('#lista').innerHTML = areas().map(a => { const l = D.t.filter(x => x.a === a && (!F || x.s === F)); return !l.length ? '' : `<section class="card"><h2>${esc(a)}<small>${l.length} ${l.length > 1 ? 'tarefas' : 'tarefa'}</small></h2>${l.map(x => `<div class="t" data-id="${esc(x.id)}"><div><textarea class="nm" rows="1" data-k="n" aria-label="Tarefa" maxlength="160">${esc(x.n)}</textarea><textarea class="nt" rows="1" data-k="o" aria-label="Observação" placeholder="Observação" maxlength="400">${esc(x.o)}</textarea></div>
     <select data-k="s" class="${ST[x.s][1]}" aria-label="Situação">${Object.entries(ST).map(([k, v]) => `<option value="${k}" ${k === x.s ? 'selected' : ''}>${v[0]}</option>`).join('')}</select>
-    <input data-k="r" value="${esc(x.r)}" placeholder="Quem resolve" aria-label="Quem resolve" maxlength="40"><input type="date" data-k="p" value="${esc(x.p)}" aria-label="Prazo" title="Prazo" class="${x.p && x.p < hoje() && x.s !== 'feito' ? 'tarde' : ''}"><button class="x" aria-label="Apagar tarefa" title="Apagar">×</button></div>`).join('')}</section>`; }).join('') || '<p class="card nada">Nenhuma tarefa nesta situação.</p>';
+    <input data-k="r" value="${esc(x.r)}" placeholder="Quem resolve" aria-label="Quem resolve" maxlength="40"><input type="date" data-k="p" value="${esc(x.p)}" aria-label="${x.s === 'feito' ? 'Concluída em' : 'Prazo'}" title="${x.s === 'feito' ? 'Concluída em' : 'Prazo'}" class="${x.p && x.p < hoje() && x.s !== 'feito' ? 'tarde' : ''}"><button class="x" aria-label="Apagar tarefa" title="Apagar">×</button></div>`).join('')}</section>`; }).join('') || '<p class="card nada">Nenhuma tarefa nesta situação.</p>';
 }
 const tudo = () => { topo(); lista(); };
 const tarefa = (e) => D.t.find(x => x.id === e.closest('.t').dataset.id);
-document.addEventListener('change', e => { const k = e.target.dataset.k; if (k) { tarefa(e.target)[k] = e.target.value; grava(); if (k === 's' || k === 'p') tudo(); } });
+document.addEventListener('change', e => { const k = e.target.dataset.k; if (k) { const x = tarefa(e.target); x[k] = e.target.value; if (k === 's' && x.s === 'feito') x.p = hoje(); grava(); if (k === 's' || k === 'p') tudo(); } });
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if ('f' in b.dataset) { F = b.dataset.f; tudo(); }
@@ -115,7 +120,7 @@ document.addEventListener('click', e => {
   else if (b.id === 'bk') { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(D, null, 1)], { type: 'application/json' })); a.download = `controle-nortgen-${hoje()}.json`; a.click(); }
   else if (b.id === 'ab') $('#arq').click();
 });
-$('#arq').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return; let d = null; try { d = JSON.parse(await f.text()); } catch (x) {} e.target.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do controle.'); D = d; junta(); grava(); tudo(); toast('Cópia aberta.'); });
+$('#arq').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return; let d = null; try { d = JSON.parse(await f.text()); } catch (x) {} e.target.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do controle.'); D = d; junta(); ajusta(); grava(); tudo(); toast('Cópia aberta.'); });
 grava(); tudo();
 </script>
 </body>

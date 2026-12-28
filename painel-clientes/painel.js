@@ -35,7 +35,11 @@ const valido = (d) => d && d.v === 1 && ['pessoas', 'dem', 'of'].every(k => Arra
 let DB, semGravar = false;
 function ler() { try { const d = JSON.parse(localStorage.getItem(CHAVE)); return valido(d) ? d : null; } catch (e) { return null; } }
 DB = ler() || inicial();
+// guarda o dia em que cada procura entrou na situação atual (dst); stA = última situação vista
+function marcaDatas() { DB.dem.forEach(d => { if (d.stA !== d.st) { d.dst = d.stA === undefined ? d.dst || d.data || dia() : dia(); d.stA = d.st; } }); }
+marcaDatas();
 function salvar() {
+  marcaDatas();
   try { localStorage.setItem(CHAVE, JSON.stringify(DB)); semGravar = false; } catch (e) { semGravar = true; toast('Não consegui gravar neste navegador. Use "Salvar cópia dos dados".'); }
   tudo();
 }
@@ -205,6 +209,7 @@ function enquadrar(ids) {
 /* ---------- painel lateral ---------- */
 const zap = (p, txt) => { let n = String(p.fone || '').replace(/\D/g, ''); if (n.length === 10 || n.length === 11) n = '55' + n; return n.length >= 12 ? `https://wa.me/${n}?text=${encodeURIComponent(txt)}` : ''; };
 const btnZap = (p, txt, rot) => { const u = zap(p, txt); return u ? `<a class="b s" href="${esc(u)}" target="_blank" rel="noopener">${rot}</a>` : `<button class="b s" disabled title="Cadastre o WhatsApp em Editar">${rot}</button>`; };
+const dataDem = (d) => `<span class="mu">${d.st === 'Fechada' || d.st === 'Perdida' ? 'em' : 'desde'} ${esc(dBR(d.dst))}</span>`;
 const seloDem = (d) => { const m = melhor(d); return ligada(d) ? `<span class="st ok">${d.st}</span>` : !aberta(d) ? `<span class="st">${d.st}</span>` : m ? `<span class="st">${d.st}</span>` : '<span class="st no">Sem vendedor</span>'; };
 function lista() {
   const ds = demVis(), cs = cliVis(ds).sort((a, b) => (a.prox || '9') < (b.prox || '9') ? -1 : 1), vs = vendVis(ds), ps = aba === 'c' ? cs : vs;
@@ -222,7 +227,7 @@ function detalhe(p) {
     corpo = `<h3>O que procura</h3>${ds.map(d => {
       const lig = ligada(d), ops = lig ? [melhor(d)].filter(Boolean) : aberta(d) ? opcoes(d).slice(0, 3) : [];
       return `<div class="dm"><div class="l" style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap"><span class="tag ${aberta(d) && !melhor(d) ? 'sem' : ''}">${esc(d.tag)}<i>${num(d.qtd)} ${esc(plural(d.qtd, d.un))}</i></span>
-      <select data-st="${esc(d.id)}" aria-label="Situação de ${esc(d.tag)}">${STS.map(s => `<option ${s === d.st ? 'selected' : ''}>${s}</option>`).join('')}</select></div>
+      <select data-st="${esc(d.id)}" aria-label="Situação de ${esc(d.tag)}">${STS.map(s => `<option ${s === d.st ? 'selected' : ''}>${s}</option>`).join('')}</select></div>${dataDem(d).replace('class="mu">', `class="mu">${esc(d.st)} `)}
       ${ops.map(m => `<div class="of ${lig ? 'lig' : ''}"><div class="l"><button class="lk" data-p="${esc(m.v.id)}">${esc(m.v.nome)}</button>${lig ? `<button class="b s" data-desl="${esc(d.id)}">Desligar</button>` : `<button class="b s n" data-lig="${esc(d.id)}" data-of="${esc(m.o.id)}">Conectar</button>`}</div>
         <span>${esc(m.o.t)} · ${esc(m.v.cidade)}, ${esc(m.v.uf)} · cerca de ${num(m.km)} km</span>
         <span>${m.valor ? `<b>${brl(m.valor)}</b>` : m.o.preco ? `<b>${brl(m.o.preco)}</b> por ${esc(m.o.un)}` : '<b>Sob consulta</b>'}${m.frete ? ' + frete estimado ' + brl(m.frete) : ''}</span>
@@ -270,7 +275,7 @@ function barras() {
 function tabela() {
   const ds = demVis();
   $('#tab').innerHTML = ds.length ? `<table><thead><tr><th>Cliente</th><th>Produto</th><th class="r">Quantidade</th><th>Vendedor</th><th class="r">Distância</th><th class="r">Valor</th><th>Situação</th></tr></thead><tbody>${ds.map(d => { const c = P(d.cli), m = melhor(d);
-    return `<tr><td><button class="lk" data-p="${esc(c.id)}">${esc(c.nome)}</button><br><span class="mu">${esc(c.cidade)}, ${esc(c.uf)}</span></td><td><span class="tag ${m || !aberta(d) ? '' : 'sem'}">${esc(d.tag)}</span></td><td class="r">${num(d.qtd)} ${esc(plural(d.qtd, d.un))}</td><td>${m ? `${esc(m.v.nome)}<br><span class="mu">${ligada(d) ? 'ligado' : 'sugerido'}</span>` : '<span class="mu">Nenhum</span>'}</td><td class="r">${m ? num(m.km) + ' km' : ''}</td><td class="r">${m && m.valor ? brl(m.valor) : m ? 'Sob consulta' : ''}</td><td>${seloDem(d)}</td></tr>`; }).join('')}</tbody></table>` : '<p class="nada">Nenhuma procura com esses filtros.</p>';
+    return `<tr><td><button class="lk" data-p="${esc(c.id)}">${esc(c.nome)}</button><br><span class="mu">${esc(c.cidade)}, ${esc(c.uf)}</span></td><td><span class="tag ${m || !aberta(d) ? '' : 'sem'}">${esc(d.tag)}</span></td><td class="r">${num(d.qtd)} ${esc(plural(d.qtd, d.un))}</td><td>${m ? `${esc(m.v.nome)}<br><span class="mu">${ligada(d) ? 'ligado' : 'sugerido'}</span>` : '<span class="mu">Nenhum</span>'}</td><td class="r">${m ? num(m.km) + ' km' : ''}</td><td class="r">${m && m.valor ? brl(m.valor) : m ? 'Sob consulta' : ''}</td><td>${seloDem(d)}<br>${dataDem(d)}</td></tr>`; }).join('')}</tbody></table>` : '<p class="nada">Nenhuma procura com esses filtros.</p>';
 }
 function tudo() {
   resumo(); filtros(); barras(); tabela(); lateral(); desenhar();
@@ -365,11 +370,11 @@ document.addEventListener('change', e => {
   if (t.id === 'fst') { F.st = t.value; redesenha(); } else if (t.id === 'fuf') { F.uf = t.value; redesenha(); }
   else if (t.dataset.st) { const d = DB.dem.find(x => x.id === t.dataset.st), m = !d.of && opcoes(d)[0], c = P(d.cli); if (['Conectada', 'Negociando', 'Fechada'].includes(t.value) && m) d.of = m.o.id; if (['Nova', 'Procurando'].includes(t.value)) d.of = ''; d.st = t.value; anota(c, `${d.tag}: ${t.value}`); salvar(); }
   else if (t.id === 'prox') { P(sel).prox = t.value; salvar(); }
-  else if (t.id === 'arq' && t.files[0]) { t.files[0].text().then(x => { let d = null; try { d = JSON.parse(x); } catch (er) {} t.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do painel.'); DB = d; sel = null; salvar(); toast('Cópia aberta: os dados do painel foram trocados.'); }); }
+  else if (t.id === 'arq' && t.files[0]) { t.files[0].text().then(x => { let d = null; try { d = JSON.parse(x); } catch (er) {} t.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do painel.'); DB = d; sel = null; marcaDatas(); salvar(); toast('Cópia aberta: os dados do painel foram trocados.'); }); }
 });
 document.addEventListener('submit', e => { if (e.target.id !== 'addlog') return; e.preventDefault(); const t = $('#nota').value.trim(); if (!t) return; anota(P(sel), t); salvar(); });
 $('#q').addEventListener('input', e => { F.q = e.target.value; sel = null; redesenha(); });
-addEventListener('storage', e => { if (e.key === CHAVE && !$('#dlg').open) { DB = ler() || DB; tudo(); } }); // outra janela mudou os dados
+addEventListener('storage', e => { if (e.key === CHAVE && !$('#dlg').open) { DB = ler() || DB; marcaDatas(); tudo(); } }); // outra janela mudou os dados
 const relogio = () => { $('#agora').textContent = new Date().toLocaleString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); };
 relogio(); setInterval(relogio, 3e4);
 $('#dl-tag').innerHTML = Object.keys(TAGS).map(t => `<option value="${esc(t)}">`).join('');
