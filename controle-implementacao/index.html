@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Nortgen · Controle da Implementação</title>
+<link rel="icon" href="nortgen-256.png">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#081C35;--gold:#B37D23;--goldt:#8A5F14;--goldl:#E2BE72;--ivory:#F5F2EB;--ink:#0B1A2E;--mute:#5A6577;--line:#E6E1D6;--ok:#1E5C38;--okbg:#E8F1EA;--bad:#9B2C1F;--badbg:#FBEDEA}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ivory);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
+h1,h2{font-family:Montserrat,Inter,sans-serif;margin:0;color:var(--navy);line-height:1.2}
+p{margin:0}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.top{background:var(--navy);color:#fff;padding:12px 24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}.top img{height:40px}.top h1{color:#fff;font-size:19px}.top p{font-size:13px;color:#C9D2DE}.top div{flex:1 1 260px}
+main{max-width:1240px;margin:0 auto;padding:20px 24px 48px;display:flex;flex-direction:column;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.b{min-height:40px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-weight:600;font-size:14px;color:var(--navy)}.b:hover{border-color:var(--gold)}.b.g{background:var(--gold);border-color:var(--gold);color:#fff}.b[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.res{display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px}
+.big b{font:800 46px/1.1 Montserrat;color:var(--navy);display:block}.big p{color:var(--mute);font-size:14px}
+.bar{height:10px;border-radius:9px;background:#ECE7DC;overflow:hidden}.bar i{display:block;height:100%;width:var(--p);background:var(--navy);border-radius:0 9px 9px 0}
+.big .bar{margin:12px 0}
+.ar{display:grid;grid-template-columns:170px minmax(0,1fr) 62px;gap:12px;align-items:center;padding:5px 0;font-size:14px}.ar span:last-child{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.fl{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.fl .sp{flex:1}
+section h2{font-size:18px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:8px}section h2 small{font:500 13px Inter;color:var(--mute)}
+.t{display:grid;grid-template-columns:minmax(0,1fr) 172px 140px 148px 30px;gap:10px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+.t textarea{border:1.5px solid transparent;background:none;border-radius:8px;width:100%;padding:3px 6px;resize:none;display:block;field-sizing:content;overflow:hidden}.t textarea:hover,.t textarea:focus{border-color:var(--line);background:#fff}
+.t .nm{font-weight:600;color:var(--navy)}.t .nt{font-size:13.5px;color:var(--mute)}
+.t select,.t input{height:36px;border:1.5px solid var(--line);border-radius:9px;padding:0 8px;background:#fff;font-size:13.5px;width:100%}
+.t select.pronto{background:var(--okbg);color:var(--ok);border-color:#C5DCCB;font-weight:600}.t select.espera{background:var(--badbg);color:var(--bad);border-color:#EBC9C3;font-weight:600}.t select.and{background:#FDF3DF;color:var(--goldt);border-color:#EBD6A8;font-weight:600}
+.t input.tarde{border-color:var(--bad);color:var(--bad)}
+.x{border:0;background:none;font-size:19px;color:var(--mute);height:36px}.x.ok{color:#fff;background:var(--bad);border-radius:8px;font-size:12px;font-weight:700;width:64px;margin-left:-34px}
+.nada{color:var(--mute);text-align:center;padding:24px}.ft{font-size:13px;color:var(--mute)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--navy);color:#fff;border-radius:12px;padding:11px 18px;font-size:14px}[hidden]{display:none!important}
+@media(max-width:860px){main{padding:14px 12px 40px}.res{grid-template-columns:minmax(0,1fr)}.t{grid-template-columns:1fr 1fr 30px}.t>div{grid-column:1/-1}.t input{grid-column:1/3}.x{grid-column:3;grid-row:3}.ar{grid-template-columns:120px minmax(0,1fr) 56px}}
+@media print{.fl,.x,.ft{display:none!important}body{background:#fff}.card{break-inside:avoid;border-color:#ccc}}
+</style>
+</head>
+<body>
+<header class="top"><img src="marca-ng.png" alt="Nortgen"><div><h1>Controle da Implementação</h1><p>O que está pronto, o que falta e quem resolve</p></div><button class="b g" id="nova">Nova tarefa</button></header>
+<main>
+  <div class="res"><div class="card big" id="big"></div><div class="card" id="areas"></div></div>
+  <div class="fl" id="fl"></div>
+  <div id="lista" style="display:flex;flex-direction:column;gap:18px"></div>
+  <div class="fl ft"><span>As mudanças ficam gravadas neste navegador.</span><button class="b" id="bk">Salvar cópia</button><button class="b" id="ab">Abrir cópia</button><button class="b" id="im">Imprimir</button><input type="file" id="arq" accept=".json" hidden></div>
+</main>
+<div id="toast" role="status" hidden></div>
+<script>
+'use strict';
+// Situações: feito | and (em andamento) | espera (depende de alguém) | afazer
+// Tarefa nova incluída aqui (com id novo) aparece sozinha para quem já usa o painel; nada do que foi editado é perdido.
+const BASE = [
+  ['s1','Site e compra','Site no ar com abas e vitrine','feito','Claude','','25 anúncios demonstrativos em 12 categorias.'],
+  ['s2','Site e compra','Carrinho, frete estimado e pedido pelo WhatsApp','feito','Claude','',''],
+  ['s3','Site e compra','Notícias, cotações e aba Ao vivo automáticas','feito','Claude','','Atualizam sozinhas durante o dia.'],
+  ['s4','Site e compra','Manual em PDF para download','feito','Claude','','Versão 1.3.'],
+  ['s5','Site e compra','Fotos reais dos animais da Central','espera','Você','','Mandar as fotos do Boran para trocar as ilustrativas.'],
+  ['s6','Site e compra','Trocar anúncios demonstrativos pelos reais','espera','Você e sócios','','Precisa da lista de produtos, preços e vendedores de verdade.'],
+  ['s7','Site e compra','Canal de transmissão da Central no Ao vivo','espera','Você','','Mandar o link do canal no YouTube.'],
+  ['j1','João','João responde dúvidas e busca anúncios','feito','Claude','','121 de 121 perguntas de treino certas.'],
+  ['j2','João','Treino semanal com as perguntas novas','and','Você e Claude','','Juntar o que o João não soube responder.'],
+  ['j3','João','Ligar o João a uma IA de verdade','afazer','Claude','','Precisa de um servidor e tem custo por uso.'],
+  ['c1','Clientes','Painel de Clientes com mapa de satélite','feito','Claude','','Liga compradores e vendedores por etiqueta de produto.'],
+  ['c2','Clientes','Cadastrar os primeiros clientes reais','espera','Você e sócios','','Apagar os exemplos antes de começar.'],
+  ['c3','Clientes','Receber o pré-cadastro do site direto no painel','afazer','Claude','','Depende do banco de dados.'],
+  ['f1','Teste com usuários','Acesso de usuário comum para a Flora','feito','Claude','','Sem painel administrativo.'],
+  ['f2','Teste com usuários','Pontos, níveis, missões, selos e ranking','feito','Claude','','Os outros participantes do ranking são exemplos.'],
+  ['f3','Teste com usuários','Flora testar e mandar a opinião','espera','Flora','','O envio é pela aba Minha jornada.'],
+  ['f4','Teste com usuários','Ajustar o app com o que a Flora apontar','afazer','Claude','',''],
+  ['f5','Teste com usuários','Ranking de verdade entre usuários','afazer','Claude','','Depende do banco de dados.'],
+  ['b1','Banco de dados e segurança','Estrutura do banco pronta','feito','Claude','','Falta só criar a conta e ligar.'],
+  ['b2','Banco de dados e segurança','Criar a conta no Supabase','espera','Você','','Passar o endereço e a chave "anon". A chave "service_role" não se manda para ninguém.'],
+  ['b3','Banco de dados e segurança','Ligar pré-cadastro, pedidos e avisos ao banco','afazer','Claude','',''],
+  ['b4','Banco de dados e segurança','Login seguro para cada pessoa','afazer','Claude','','O login de hoje só trava a tela. Resolver antes de guardar dados reais no site.'],
+  ['l1','Loja e empresa','Decidir domínio próprio','espera','Você e sócios','',''],
+  ['l2','Loja e empresa','Conta da Play Store: pessoal ou CNPJ','espera','Você e sócios','',''],
+  ['l3','Loja e empresa','Escolher a forma de receber pagamentos','espera','Você e sócios','','Hoje o pedido vai para o WhatsApp, sem cobrança no site.'],
+  ['l4','Loja e empresa','Publicar o app na Play Store','afazer','Claude e você','','Depois do banco, do domínio e da conta.']
+];
+const ST = { feito:['Pronto','pronto'], and:['Em andamento','and'], espera:['Esperando alguém','espera'], afazer:['A fazer',''] };
+const $ = (s) => document.querySelector(s), esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+const K = 'ng-controle';
+const valido = (d) => d && Array.isArray(d.t) && Array.isArray(d.vistos) && d.t.every(x => x && typeof x.id === 'string' && typeof x.n === 'string' && typeof x.a === 'string' && ST[x.s]);
+let D = null; try { D = JSON.parse(localStorage.getItem(K)); } catch (e) {} if (!valido(D)) D = { t: [], vistos: [] };
+const junta = () => BASE.forEach(([id, a, n, s, r, p, o]) => { if (!D.vistos.includes(id)) { D.vistos.push(id); D.t.push({ id, a, n, s, r, p, o }); } });
+junta();
+let F = '';
+const grava = () => { try { localStorage.setItem(K, JSON.stringify(D)); } catch (e) { toast('Não consegui gravar. Use Salvar cópia.'); } };
+let tt; const toast = (t) => { const e = $('#toast'); e.textContent = t; e.hidden = false; clearTimeout(tt); tt = setTimeout(() => e.hidden = true, 3200); };
+const hoje = () => new Date().toLocaleDateString('sv-SE');
+const areas = () => [...new Set(D.t.map(x => x.a))];
+function topo() {
+  const n = D.t.length, f = D.t.filter(x => x.s === 'feito').length, e = D.t.filter(x => x.s === 'espera').length, p = n ? Math.round(f / n * 100) : 0;
+  $('#big').innerHTML = `<b>${p}%</b><p>das tarefas prontas</p><div class="bar"><i style="--p:${p}%"></i></div><p>${f} de ${n} prontas. ${e} esperando alguém.</p>`;
+  $('#areas').innerHTML = areas().map(a => { const l = D.t.filter(x => x.a === a), k = l.filter(x => x.s === 'feito').length; return `<div class="ar"><span>${esc(a)}</span><div class="bar"><i style="--p:${k / l.length * 100}%"></i></div><span>${k} de ${l.length}</span></div>`; }).join('');
+  $('#fl').innerHTML = [['', 'Tudo'], ...Object.entries(ST).map(([k, v]) => [k, v[0]])].map(([k, l]) => `<button class="b" data-f="${k}" aria-pressed="${F === k}">${l} (${k ? D.t.filter(x => x.s === k).length : n})</button>`).join('');
+}
+function lista() {
+  $('#lista').innerHTML = areas().map(a => { const l = D.t.filter(x => x.a === a && (!F || x.s === F)); return !l.length ? '' : `<section class="card"><h2>${esc(a)}<small>${l.length} ${l.length > 1 ? 'tarefas' : 'tarefa'}</small></h2>${l.map(x => `<div class="t" data-id="${esc(x.id)}"><div><textarea class="nm" rows="1" data-k="n" aria-label="Tarefa" maxlength="160">${esc(x.n)}</textarea><textarea class="nt" rows="1" data-k="o" aria-label="Observação" placeholder="Observação" maxlength="400">${esc(x.o)}</textarea></div>
+    <select data-k="s" class="${ST[x.s][1]}" aria-label="Situação">${Object.entries(ST).map(([k, v]) => `<option value="${k}" ${k === x.s ? 'selected' : ''}>${v[0]}</option>`).join('')}</select>
+    <input data-k="r" value="${esc(x.r)}" placeholder="Quem resolve" aria-label="Quem resolve" maxlength="40"><input type="date" data-k="p" value="${esc(x.p)}" aria-label="Prazo" title="Prazo" class="${x.p && x.p < hoje() && x.s !== 'feito' ? 'tarde' : ''}"><button class="x" aria-label="Apagar tarefa" title="Apagar">×</button></div>`).join('')}</section>`; }).join('') || '<p class="card nada">Nenhuma tarefa nesta situação.</p>';
+}
+const tudo = () => { topo(); lista(); };
+const tarefa = (e) => D.t.find(x => x.id === e.closest('.t').dataset.id);
+document.addEventListener('change', e => { const k = e.target.dataset.k; if (k) { tarefa(e.target)[k] = e.target.value; grava(); if (k === 's' || k === 'p') tudo(); } });
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if ('f' in b.dataset) { F = b.dataset.f; tudo(); }
+  else if (b.className === 'x') { b.className = 'x ok'; b.textContent = 'Apagar?'; setTimeout(() => { if (b.isConnected) { b.className = 'x'; b.textContent = '×'; } }, 4000); }
+  else if (b.className === 'x ok') { const id = tarefa(b).id; D.t = D.t.filter(x => x.id !== id); grava(); tudo(); }
+  else if (b.id === 'nova') { F = ''; const t = { id: 'n' + Date.now(), a: 'Novas tarefas', n: 'Nova tarefa', s: 'afazer', r: '', p: '', o: '' }; D.t.push(t); grava(); tudo(); const i = $(`[data-id="${t.id}"] .nm`); i.scrollIntoView({ block: 'center' }); i.focus(); i.select(); }
+  else if (b.id === 'im') print();
+  else if (b.id === 'bk') { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(D, null, 1)], { type: 'application/json' })); a.download = `controle-nortgen-${hoje()}.json`; a.click(); }
+  else if (b.id === 'ab') $('#arq').click();
+});
+$('#arq').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return; let d = null; try { d = JSON.parse(await f.text()); } catch (x) {} e.target.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do controle.'); D = d; junta(); grava(); tudo(); toast('Cópia aberta.'); });
+grava(); tudo();
+</script>
+</body>
+</html>
