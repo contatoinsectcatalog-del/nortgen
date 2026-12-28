@@ -67,11 +67,10 @@ const opcoes = (d) => DB.of.filter(o => norm(o.tag) === norm(d.tag) && P(o.vend)
 const melhor = (d) => { const o = ligada(d) && O(d.of); return o && P(o.vend) ? opcao(d, o) : opcoes(d)[0] || null; };
 
 /* ---------- filtros ---------- */
-const F = { q: '', st: 'abertas', uf: '', tag: '', so: '' };
-let sel = null, aba = 'c', fundo = 'sat', movendo = null;
+const F = { st: 'abertas', uf: '', tag: '', so: '' };
+let lugar = null, sel = null, aba = 'c', fundo = 'sat', movendo = null;
 const atrasado = (p) => p.tipo === 'c' && p.prox && p.prox <= dia();
 function demVis() {
-  const q = norm(F.q);
   return DB.dem.filter(d => {
     const c = P(d.cli); if (!c) return false;
     if (F.st === 'abertas' ? !aberta(d) : F.st && d.st !== F.st) return false;
@@ -79,25 +78,24 @@ function demVis() {
     if (F.uf && c.uf !== F.uf) return false;
     if (F.so === 'sem' && (!aberta(d) || opcoes(d).length || ligada(d))) return false;
     if (F.so === 'ret' && !atrasado(c)) return false;
-    if (q) { const m = melhor(d); if (!norm([c.nome, c.cidade, c.uf, d.tag, m && m.v.nome, m && m.v.cidade].join(' ')).includes(q)) return false; }
     return true;
   });
 }
-const filtrando = () => F.q || F.uf || F.tag || F.so || F.st !== 'abertas';
+const filtrando = () => F.uf || F.tag || F.so || F.st !== 'abertas';
 function cliVis(ds) {
   const s = new Set(ds.map(d => d.cli));
   return DB.pessoas.filter(p => p.tipo === 'c' && (s.has(p.id) || (F.so === 'ret' && atrasado(p)) || (!filtrando() && !demDe(p.id).length)));
 }
 function vendVis(ds) {
-  const q = norm(F.q);
   if (!filtrando()) return DB.pessoas.filter(p => p.tipo === 'v');
   const s = new Set(); ds.forEach(d => { const m = melhor(d); if (m) s.add(m.v.id); });
-  return DB.pessoas.filter(p => p.tipo === 'v' && (s.has(p.id) || (F.tag && !F.so && ofDe(p.id).some(o => o.tag === F.tag)) || (q && norm([p.nome, p.cidade].join(' ')).includes(q))));
+  return DB.pessoas.filter(p => p.tipo === 'v' && (s.has(p.id) || (F.tag && !F.so && ofDe(p.id).some(o => o.tag === F.tag))));
 }
 
 /* ---------- mapa ---------- */
-const map = L.map('map', { zoomSnap: .5, minZoom: 3, maxZoom: 18, worldCopyJump: true }).setView([-6.15, -38.7], 7);
+const map = L.map('map', { zoomControl: false, zoomSnap: .5, minZoom: 3, maxZoom: 18, worldCopyJump: true }).setView([-6.15, -38.7], 7);
 L.control.scale({ imperial: false, position: 'bottomright' }).addTo(map);
+L.control.zoom({ position: 'bottomright', zoomInTitle: 'Aproximar', zoomOutTitle: 'Afastar' }).addTo(map);
 map.createPane('nomes').style.zIndex = 250; map.getPane('nomes').style.pointerEvents = 'none';
 const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
 const GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/';
@@ -203,7 +201,7 @@ map.on('zoomend', desenhar);
 map.on('moveend', () => { if (!movendo) desenhar(); });
 function enquadrar(ids) {
   const ps = ids.map(P).filter(Boolean); if (!ps.length) return;
-  map.fitBounds(L.latLngBounds(ps.map(p => [p.lat, p.lng])), { paddingTopLeft: [60, 80], paddingBottomRight: [60, 60], maxZoom: 10 });
+  voar(L.latLngBounds(ps.map(p => [p.lat, p.lng])));
 }
 
 /* ---------- painel lateral ---------- */
@@ -247,9 +245,9 @@ function detalhe(p) {
     <div><h3 style="margin-bottom:8px">Histórico</h3><form class="addl" id="addlog"><input id="nota" placeholder="Anotar conversa" aria-label="Anotar conversa" maxlength="300"><button class="b s n" style="min-height:38px">Anotar</button></form>
     <ul class="log" style="margin-top:10px">${p.log.slice().reverse().map(l => `<li><b>${dBR(l.d).slice(0, 5)}</b>${esc(l.t)}</li>`).join('') || '<li class="mu">Nada anotado ainda.</li>'}</ul></div></div></div>`;
 }
-function abrir(id, foca) { sel = id; if (movendo !== id) movendo = null; lateral(); desenhar(); if (foca) enquadrar([id, ...pares([]).flatMap(x => [x.d.cli, x.m.v.id])]); }
+function abrir(id, foca) { sel = id; lugar = null; gLug.clearLayers(); if (movendo !== id) movendo = null; lateral(); desenhar(); if (foca) enquadrar([id, ...pares([]).flatMap(x => [x.d.cli, x.m.v.id])]); }
 let ultimo = null;
-function lateral() { const p = sel && P(sel); if (!p) sel = null; const y = $('.sb') ? $('.sb').scrollTop : 0; $('#side').innerHTML = p ? detalhe(p) : lista(); $('.sb').scrollTop = ultimo === sel ? y : 0; ultimo = sel; }
+function lateral() { const p = sel && P(sel); if (!p) sel = null; const y = $('.sb') ? $('.sb').scrollTop : 0; $('#side').innerHTML = p ? detalhe(p) : lugar ? telaLugar() : lista(); $('.sb').scrollTop = ultimo === sel ? y : 0; ultimo = sel; mostraNome(); }
 
 /* ---------- resumo, filtros, barras, tabela ---------- */
 function resumo() {
@@ -257,8 +255,8 @@ function resumo() {
   const val = ms.reduce((s, m) => s + (m ? m.valor * Math.min(1, m.cobre ?? 1) : 0), 0), ret = DB.pessoas.filter(atrasado).length;
   const k = (t, v, s, so, al) => so ? `<button class="card kpi ${al && v ? 'al' : ''}" data-so="${so}" aria-pressed="${F.so === so}"><span>${t}</span><b>${v}</b><small>${s}</small></button>` : `<div class="card kpi"><span>${t}</span><b>${v}</b><small>${s}</small></div>`;
   $('#kpis').innerHTML = k('Clientes com procura', new Set(ab.map(d => d.cli)).size, `de ${DB.pessoas.filter(p => p.tipo === 'c').length} cadastrados`)
-    + k('Procuras em aberto', ab.length, 'produtos que querem comprar') + k('Com vendedor', com, `${ab.filter(ligada).length} já conectadas`)
-    + k('Sem vendedor', ab.length - com, 'toque para ver', 'sem', 1) + k('Retornos pendentes', ret, 'hoje ou atrasados', 'ret', 1) + k('Valor possível', curto(val), 'sem frete, pelo preço anunciado');
+    + k('Procuras em aberto', ab.length, 'produtos pedidos') + k('Com vendedor', com, `${ab.filter(ligada).length} já conectadas`)
+    + k('Sem vendedor', ab.length - com, 'toque para ver', 'sem', 1) + k('Retornos pendentes', ret, 'hoje ou atrasados', 'ret', 1) + k('Valor possível', curto(val), 'sem frete');
 }
 function filtros() {
   $('#fst').innerHTML = `<option value="abertas">Em aberto</option><option value="">Todas as situações</option>` + STS.map(s => `<option>${s}</option>`).join(''); $('#fst').value = F.st;
@@ -286,11 +284,11 @@ function tudo() {
 /* ---------- cadastro ---------- */
 let edt = null;
 const linha = (v, x = {}) => `<div class="li ${v ? 'v' : ''}" data-id="${esc(x.id || '')}"><input data-k="tag" list="dl-tag" placeholder="Produto" aria-label="Produto" value="${esc(x.tag || '')}" maxlength="40"><input data-k="qtd" type="number" min="0" step="any" placeholder="Qtd." aria-label="Quantidade" value="${x.qtd ?? ''}"><input data-k="un" placeholder="Unidade" aria-label="Unidade" value="${esc(x.un || '')}" maxlength="20">${v ? `<input data-k="preco" type="number" min="0" step="any" placeholder="Preço R$" aria-label="Preço" value="${x.preco || ''}">` : ''}<button type="button" data-tira aria-label="Tirar produto">×</button></div>`;
-function formulario(tipo, p) {
-  edt = { tipo, id: p ? p.id : null }; const v = tipo === 'v', its = p ? (v ? ofDe(p.id) : demDe(p.id)) : [];
+function formulario(tipo, p, loc) {
+  edt = { tipo, id: p ? p.id : null, loc }; const v = tipo === 'v', its = p ? (v ? ofDe(p.id) : demDe(p.id)) : [];
   $('#frm').innerHTML = `<h2>${p ? 'Editar' : 'Novo'} ${v ? 'vendedor' : 'cliente'}</h2>
   <div class="f2"><label class="fld">Nome<input name="nome" value="${esc(p ? p.nome : '')}" maxlength="80"></label><label class="fld">WhatsApp com DDD<input name="fone" inputmode="tel" value="${esc(p ? p.fone : '')}" maxlength="20"></label></div>
-  <label class="fld">Cidade<input name="cidade" list="dl-cid" autocomplete="off" placeholder="Comece a digitar e escolha na lista" value="${p ? esc(p.cidade + ', ' + p.uf) : ''}"></label>
+  <label class="fld">Cidade<input name="cidade" list="dl-cid" autocomplete="off" placeholder="Comece a digitar e escolha na lista" value="${p ? esc(p.cidade + ', ' + p.uf) : loc ? esc(loc.cid) : ''}"></label>${loc && loc.ponto ? '<p class="mu">O local fica marcado no ponto exato do mapa.</p>' : ''}
   <div><h3 style="font-size:14px;margin-bottom:8px">${v ? 'Produtos que vende' : 'Produtos que procura'}</h3><div id="lis">${its.map(x => linha(v, x)).join('') || linha(v)}</div><button type="button" class="b s" id="mais">Incluir outro produto</button></div>
   <label class="fld">Observações<textarea name="obs" maxlength="600">${esc(p ? p.obs : '')}</textarea></label>
   <p class="err" id="ferr" role="alert" hidden></p>
@@ -328,6 +326,7 @@ $('#frm').addEventListener('submit', e => {
   const c = iguais[0].c; let p = edt.id && P(edt.id);
   if (!p) { p = { id: uid(), tipo: edt.tipo, exato: false, demo: false, prox: v ? '' : dia(1), log: [{ d: dia(), t: 'Cadastro feito no painel' }] }; DB.pessoas.push(p); }
   if (p.cidade !== c.n || p.uf !== c.uf) Object.assign(p, { cidade: c.n, uf: c.uf, lat: c.lat, lng: c.lng, exato: false });
+  if (edt.loc && edt.loc.ponto && edt.loc.cid === iguais[0].l) Object.assign(p, { lat: +edt.loc.lat.toFixed(6), lng: +edt.loc.lng.toFixed(6), exato: true });
   Object.assign(p, { nome, fone, obs: f.elements.obs.value.trim() });
   if (v) {
     const antes = ofDe(p.id), novas = linhas.map(x => { const a = antes.find(o => o.id === x.id); return { id: a ? a.id : uid(), vend: p.id, tag: x.tag, t: a && a.tag === x.tag ? a.t : x.tag, preco: x.preco, qtd: x.qtd, un: x.un }; });
@@ -340,27 +339,145 @@ $('#frm').addEventListener('submit', e => {
   $('#dlg').close(); sel = p.id; aba = p.tipo; salvar(); abrir(p.id, true); toast(`${v ? 'Vendedor' : 'Cliente'} salvo.`);
 });
 
+/* ---------- busca no estilo do Google Earth ---------- */
+const UFS = { AC:'Acre',AL:'Alagoas',AM:'Amazonas',AP:'Amapá',BA:'Bahia',CE:'Ceará',DF:'Distrito Federal',ES:'Espírito Santo',GO:'Goiás',MA:'Maranhão',MG:'Minas Gerais',MS:'Mato Grosso do Sul',MT:'Mato Grosso',PA:'Pará',PB:'Paraíba',PE:'Pernambuco',PI:'Piauí',PR:'Paraná',RJ:'Rio de Janeiro',RN:'Rio Grande do Norte',RO:'Rondônia',RR:'Roraima',RS:'Rio Grande do Sul',SC:'Santa Catarina',SE:'Sergipe',SP:'São Paulo',TO:'Tocantins' };
+const SEDE = achaCid('Quixadá', 'CE');
+CIDX.forEach(x => { x.km = kmEntre(SEDE, x.c); });
+const icB = (d) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+const IB = { lupa:'M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14zM20 20l-4-4', lugar:'M12 21c4-5 7-8 7-12a7 7 0 0 0-14 0c0 4 3 7 7 12zM12 6.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 1 0 0-5z', tag:'M4 12V5a1 1 0 0 1 1-1h7l8 8-8 8zM8.5 8.5h.01', hora:'M12 4a8 8 0 1 0 0 16a8 8 0 1 0 0-16zM12 8v4l3 2', mira:'M12 7a5 5 0 1 0 0 10a5 5 0 1 0 0-10zM12 2v3M12 19v3M2 12h3M19 12h3', alerta:'M12 4l9 16H3zM12 10v4M12 17h.01' };
+const RB = 'ng-painel-buscas';
+const recentes = () => { try { const r = JSON.parse(localStorage.getItem(RB)); return Array.isArray(r) ? r.filter(x => typeof x === 'string').slice(0, 5) : []; } catch (e) { return []; } };
+const guardaBusca = (t) => { try { localStorage.setItem(RB, JSON.stringify([t, ...recentes().filter(x => x !== t)].slice(0, 5))); } catch (e) {} };
+// aceita "-4.97, -39.01", "-4,97 -39,01" e o formato do Google Earth: 4°58'12"S 39°00'54"W
+function coordenada(t) {
+  let a, b, m = t.match(/^\s*(-?\d{1,2}(?:[.,]\d+)?)\s*(?:[,;]\s*|\s+)(-?\d{1,3}(?:[.,]\d+)?)\s*$/);
+  if (m) [a, b] = [m[1], m[2]].map(x => +x.replace(',', '.'));
+  else {
+    const g = [...t.matchAll(/(\d{1,3})\s*°\s*(?:(\d{1,2})\s*['’′]\s*)?(?:(\d{1,2}(?:[.,]\d+)?)\s*["”″]\s*)?([NSLEWO])/gi)]; if (g.length !== 2) return null;
+    [a, b] = g.map(x => (+x[1] + (+x[2] || 0) / 60 + (+(x[3] || '0').replace(',', '.')) / 3600) * (/[SWO]/i.test(x[4]) ? -1 : 1));
+  }
+  return a >= -34 && a <= 6 && b >= -74 && b <= -32 ? { lat: a, lng: b } : null;
+}
+const nota = (k, q) => k === q ? 0 : k.startsWith(q) ? 1 : k.includes(' ' + q) ? 2 : k.includes(q) ? 3 : 9;
+function erros(a, b) { // letras trocadas ou faltando, comparando com o começo do nome
+  b = b.slice(0, a.length + 1); let p = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) { const n = [i]; for (let j = 1; j <= b.length; j++) n[j] = Math.min(p[j] + 1, n[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); p = n; }
+  return Math.min(...p.slice(-3));
+}
+function procurar(txt) {
+  const q = norm(txt).replace(/\s*,\s*/g, ', ').replace(/\s+/g, ' ');
+  if (!q) {
+    const at = [{ ic: 'mira', t: 'Minha localização', s: 'Ver quem está perto de mim', f: ondeEstou }, { ic: 'alerta', t: 'Procuras sem vendedor', s: 'Clientes que ninguém atende ainda', f: () => soFiltro('sem') }, { ic: 'hora', t: 'Retornos pendentes', s: 'Clientes para chamar hoje', f: () => soFiltro('ret') }];
+    const rs = recentes().map(t => ({ ic: 'hora', t, s: '', rec: true }));
+    return [...(rs.length ? [['Buscas recentes', rs]] : []), ['Atalhos', at]];
+  }
+  const co = coordenada(txt); if (co) return [['Coordenada', [lugarItem(pontoLugar(co.lat, co.lng))]]];
+  const monta = (pt) => {
+    const acha = (l, ks, max, item, ord = () => 0, peso = 0) => l.map(x => ({ x, n: Math.min(...ks(x).map((k, i) => pt(k) + i * peso)) })).filter(r => r.n < 9).sort((a, b) => a.n - b.n || ord(a.x, b.x)).slice(0, max).map(r => ({ ...item(r.x), n: r.n }));
+    const tags = [...new Map([...DB.dem.map(d => d.tag), ...DB.of.map(o => o.tag)].map(t => [norm(t), t])).values()];
+    const pes = (tp) => acha(DB.pessoas.filter(p => p.tipo === tp), p => [norm(p.nome), norm(p.cidade + ', ' + p.uf)], 4, p => ({ pin: p, t: p.nome, s: `${p.cidade}, ${p.uf} · ${(tp === 'c' ? demDe(p.id).filter(aberta).map(d => d.tag) : [...new Set(ofDe(p.id).map(o => o.tag))]).join(', ') || 'sem produto em aberto'}`, f: () => abrir(p.id, true) }), undefined, .5);
+    return [
+      ['Produtos', acha(tags, t => [norm(t)], 4, t => { const c = DB.dem.filter(d => aberta(d) && d.tag === t).length, v = new Set(DB.of.filter(o => norm(o.tag) === norm(t)).map(o => o.vend)).size; return { ic: 'tag', t, s: `${c} ${c === 1 ? 'procura' : 'procuras'} · ${v ? v + (v > 1 ? ' vendedores' : ' vendedor') : 'sem vendedor'}`, f: () => verProduto(t) }; })],
+      ['Compradores', pes('c')], ['Vendedores', pes('v')],
+      ['Lugares', [...acha(Object.entries(UFS), ([, n]) => [norm(n)], 1, ([uf, n]) => lugarItem({ n, sub: 'Estado', uf })), ...acha(CIDX, x => [x.k, norm(x.l)], 5, x => lugarItem({ n: x.l, sub: 'Município', lat: x.c.lat, lng: x.c.lng, cid: x.l }), (a, b) => a.km - b.km)].sort((a, b) => a.n - b.n).slice(0, 5)]
+    ].filter(g => g[1].length).sort((a, b) => a[1][0].n - b[1][0].n);
+  };
+  const r = monta(k => nota(k, q));
+  return r.length || q.length < 4 ? r : monta(k => { const e = erros(q, k); return e <= (q.length > 6 ? 2 : 1) ? e + 3 : 9; });
+}
+const lugarItem = (l) => ({ ic: 'lugar', t: l.n, s: l.sub, f: () => irLugar(l) });
+function pontoLugar(lat, lng, n) {
+  const c = CIDX.reduce((m, x) => { const d = (x.c.lat - lat) ** 2 + (x.c.lng - lng) ** 2; return d < m.d ? { d, x } : m; }, { d: 1e9 }).x;
+  return { n: n || `${lat.toFixed(5)}, ${lng.toFixed(5)}`, sub: 'Perto de ' + c.l, lat, lng, cid: c.l, ponto: true };
+}
+const gLug = L.layerGroup().addTo(map);
+function irLugar(l) {
+  lugar = l; sel = null; movendo = null; gLug.clearLayers(); lateral(); desenhar();
+  if (l.uf) voar(L.latLngBounds(CIDADES.filter(c => c.uf === l.uf).map(c => [c.lat, c.lng])));
+  else {
+    L.marker([l.lat, l.lng], { interactive: false, keyboard: false, zIndexOffset: 2000, icon: L.divIcon({ className: '', iconSize: [36, 44], iconAnchor: [18, 42], html: '<svg width="36" height="44" viewBox="0 0 36 44" aria-hidden="true"><path d="M18 42C28 29 33 23 33 16a15 15 0 0 0-30 0c0 7 5 13 15 26z" fill="#E2BE72" stroke="#081C35" stroke-width="2.500"/><circle cx="18" cy="16" r="5.500" fill="#081C35"/></svg>' }) }).addTo(gLug);
+    voar([l.lat, l.lng], l.ponto ? 14 : 11);
+  }
+}
+const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function voar(alvo, z) {
+  const o = { animate: !calmo, duration: 1.3 };
+  if (z) calmo ? map.setView(alvo, z) : map.flyTo(alvo, z, o);
+  else { const p = { paddingTopLeft: [60, innerWidth < 860 ? 130 : 80], paddingBottomRight: [60, 60], maxZoom: 10 }; calmo ? map.fitBounds(alvo, p) : map.flyToBounds(alvo, { ...p, ...o }); }
+}
+function verTodos() { const ds = demVis(); enquadrar([...cliVis(ds), ...vendVis(ds)].map(p => p.id)); }
+function soFiltro(k) { limpaTudo(); F.so = k; aba = 'c'; redesenha(); verTodos(); }
+function verProduto(t) { limpaTudo(); F.tag = t; redesenha(); verTodos(); }
+function limpaTudo() { Object.assign(F, { st: 'abertas', uf: '', tag: '', so: '' }); sel = null; movendo = null; lugar = null; gLug.clearLayers(); }
+function ondeEstou() {
+  if (!navigator.geolocation) return toast('Este navegador não informa a localização.');
+  toast('Procurando sua localização…');
+  navigator.geolocation.getCurrentPosition(p => irLugar(pontoLugar(p.coords.latitude, p.coords.longitude, 'Você está aqui')), () => toast('Não consegui a localização. Libere o acesso no navegador.'), { timeout: 10000 });
+}
+map.on('contextmenu', e => irLugar(pontoLugar(e.latlng.lat, e.latlng.lng)));
+
+if (innerWidth < 860) $('.leg').open = false;
+let itens = [], ativo = -1;
+const cx = $('#q'), lst = $('#sug');
+const grifa = (t, q) => { const i = q ? norm(t).indexOf(q) : -1; return i < 0 || norm(t).length !== t.length ? esc(t) : esc(t.slice(0, i)) + '<mark>' + esc(t.slice(i, i + q.length)) + '</mark>' + esc(t.slice(i + q.length)); };
+function mostra() {
+  const gs = procurar(cx.value), q = norm(cx.value); itens = gs.flatMap(g => g[1]); ativo = q && itens.length ? 0 : -1; let i = 0;
+  lst.innerHTML = gs.map(([t, l]) => `<div class="sg-t">${t}</div>` + l.map(x => `<button type="button" role="option" class="sg" id="sg${i}" data-sg="${i++}" tabindex="-1">${x.pin ? `<span class="pin ${x.pin.tipo}">${esc(ini(x.pin.nome))}</span>` : `<span class="sg-i">${icB(IB[x.ic])}</span>`}<span><b>${grifa(x.t, q)}</b>${x.s ? `<small>${esc(x.s)}</small>` : ''}</span></button>`).join('')).join('')
+    || '<p class="nada">Nada encontrado. Tente outro nome, uma cidade ou uma coordenada.</p>';
+  lst.hidden = false; cx.setAttribute('aria-expanded', 'true'); $('#qx').hidden = !cx.value; marca();
+}
+function marca() { $$('.sg', lst).forEach((b, i) => b.setAttribute('aria-selected', i === ativo)); ativo >= 0 ? cx.setAttribute('aria-activedescendant', 'sg' + ativo) : cx.removeAttribute('aria-activedescendant'); const b = $('#sg' + ativo); if (b) b.scrollIntoView({ block: 'nearest' }); }
+function fecha() { lst.hidden = true; cx.setAttribute('aria-expanded', 'false'); cx.removeAttribute('aria-activedescendant'); }
+function escolhe(i) {
+  const x = itens[i]; if (!x) return;
+  if (x.rec) { cx.value = x.t; mostra(); const y = itens.findIndex(z => z.t === x.t); if (y < 0) return; return escolhe(y); }
+  fecha(); cx.blur(); if (norm(cx.value)) guardaBusca(x.t); x.f(); mostraNome();
+}
+// a caixa sempre mostra o que está aberto no mapa
+function mostraNome() { if (document.activeElement === cx) return; const p = sel && P(sel); cx.value = p ? p.nome : lugar ? lugar.n : F.tag || ''; $('#qx').hidden = !cx.value; }
+cx.addEventListener('focus', () => { cx.select(); const v = cx.value; if (v) { cx.value = ''; mostra(); cx.value = v; $('#qx').hidden = false; } else mostra(); });
+cx.addEventListener('input', mostra);
+cx.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== cx) { fecha(); mostraNome(); } }, 120));
+cx.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { fecha(); cx.blur(); }
+  else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (lst.hidden) return mostra(); const n = itens.length; if (n) { ativo = e.key === 'ArrowDown' ? (ativo + 1) % n : (ativo <= 0 ? n : ativo) - 1; marca(); } }
+  else if (e.key === 'Enter') { e.preventDefault(); if (!lst.hidden && ativo >= 0) escolhe(ativo); }
+});
+lst.addEventListener('mousedown', e => e.preventDefault());
+document.addEventListener('keydown', e => { if (e.key === '/' && !e.ctrlKey && !e.metaKey && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !$('#dlg').open) { e.preventDefault(); cx.focus(); } });
+function telaLugar() {
+  const l = lugar, linhaP = (p, km) => `<button class="pi" data-p="${esc(p.id)}"><span class="l"><b>${esc(p.nome)}</b><small>${km == null ? '' : km < 5 ? 'aqui' : 'cerca de ' + num(km) + ' km'}</small></span><small>${esc(p.cidade)}, ${esc(p.uf)}</small><span class="tags">${p.tipo === 'c' ? demDe(p.id).filter(aberta).map(d => `<span class="tag ${melhor(d) ? '' : 'sem'}">${esc(d.tag)}<i>${num(d.qtd)}</i></span>`).join('') : [...new Set(ofDe(p.id).map(o => o.tag))].map(t => `<span class="tag v">${esc(t)}</span>`).join('')}</span></button>`;
+  const bloco = (tp) => { let ps = DB.pessoas.filter(p => p.tipo === tp); const h = tp === 'c' ? 'Compradores' : 'Vendedores';
+    ps = l.uf ? ps.filter(p => p.uf === l.uf).map(p => [p, null]) : ps.map(p => [p, kmEntre(l, p)]).sort((a, b) => a[1] - b[1]).slice(0, 4);
+    return `<h3 class="lt">${h} ${l.uf ? 'no estado' : 'mais perto'}</h3>${ps.map(x => linhaP(...x)).join('') || '<p class="nada">Nenhum cadastrado.</p>'}`; };
+  return `<div class="sh"><button class="b s" data-a="voltar">Voltar</button><h2>${esc(l.n)}</h2></div><div class="sb"><div class="det" style="padding-bottom:4px"><p class="mu">${esc(l.sub)}</p>${l.uf ? '' : `<div class="ac"><button class="b s n" data-a="aqui-c">Cadastrar cliente aqui</button><button class="b s" data-a="aqui-v">Cadastrar vendedor aqui</button></div>`}</div>${bloco('c')}${bloco('v')}</div>`;
+}
+
 /* ---------- ações ---------- */
 let tt; function toast(t) { const e = $('#toast'); e.textContent = t; e.hidden = false; clearTimeout(tt); tt = setTimeout(() => e.hidden = true, 3500); }
 const anota = (p, t) => p.log.push({ d: dia(), t });
 const redesenha = () => { resumo(); filtros(); tabela(); lateral(); desenhar(); };
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b || b.closest('#dlg')) return; const s = b.dataset;
-  if (s.p) { abrir(s.p, true); if (b.closest('#tab')) $('.grid').scrollIntoView({ behavior: 'smooth' }); }
+  if (s.sg) escolhe(+s.sg);
+  else if (s.p) { abrir(s.p, true); if (b.closest('#tab')) $('.grid').scrollIntoView({ behavior: 'smooth' }); }
   else if (s.f) trocaFundo(s.f);
   else if (s.aba) { aba = s.aba; lateral(); }
-  else if (s.tag) { F.tag = F.tag === s.tag ? '' : s.tag; sel = null; redesenha(); }
-  else if (s.so) { F.so = F.so === s.so ? '' : s.so; sel = null; aba = 'c'; redesenha(); }
+  else if (s.tag) { F.tag = F.tag === s.tag ? '' : s.tag; sel = lugar = null; gLug.clearLayers(); redesenha(); if (F.tag) verTodos(); }
+  else if (s.so) { F.so = F.so === s.so ? '' : s.so; sel = lugar = null; gLug.clearLayers(); aba = 'c'; redesenha(); }
   else if (s.lig) { const d = DB.dem.find(x => x.id === s.lig), o = O(s.of), c = P(d.cli), v = P(o.vend); d.of = o.id; d.st = 'Conectada'; anota(c, `${d.tag}: ligado a ${v.nome}`); anota(v, `${d.tag}: ligado a ${c.nome}`); salvar(); toast('Comprador e vendedor conectados.'); }
   else if (s.desl) { const d = DB.dem.find(x => x.id === s.desl), o = O(d.of); if (o) anota(P(d.cli), `${d.tag}: desligado de ${P(o.vend).nome}`); d.of = ''; d.st = 'Procurando'; salvar(); }
   else if (s.a === 'novo-c') formulario('c'); else if (s.a === 'novo-v') formulario('v');
   else if (s.a === 'editar') { const p = P(sel); formulario(p.tipo, p); }
-  else if (s.a === 'voltar') { sel = null; movendo = null; lateral(); desenhar(); }
+  else if (s.a === 'voltar') { if (sel) sel = null; else { lugar = null; gLug.clearLayers(); } movendo = null; lateral(); desenhar(); }
+  else if (s.a === 'aqui-c' || s.a === 'aqui-v') formulario(s.a.slice(-1), null, lugar);
+  else if (s.a === 'cheia') document.fullscreenElement ? document.exitFullscreen() : $('.grid').requestFullscreen().catch(() => toast('Este navegador não abre em tela cheia.'));
+  else if (s.a === 'limpa-busca') { limpaTudo(); cx.value = ''; redesenha(); cx.focus(); }
   else if (s.a === 'mover') { movendo = sel; const p = P(sel); trocaFundo('sat'); map.setView([p.lat, p.lng], Math.max(map.getZoom(), p.exato ? 15 : 12)); lateral(); desenhar(); toast('Arraste o ponto até a fazenda e solte.'); }
   else if (s.a === 'parar') { movendo = null; lateral(); desenhar(); }
   else if (s.a === 'perto') { const p = P(sel); map.setView([p.lat, p.lng], p.exato ? 16 : 13); }
-  else if (s.a === 'tudo') { const ds = demVis(); enquadrar([...cliVis(ds), ...vendVis(ds)].map(p => p.id)); }
-  else if (s.a === 'limpar') { Object.assign(F, { q: '', st: 'abertas', uf: '', tag: '', so: '' }); $('#q').value = ''; redesenha(); }
+  else if (s.a === 'tudo') { verTodos(); }
+  else if (s.a === 'limpar') { limpaTudo(); redesenha(); }
   else if (s.a === 'semex') { if (!s.ok) { s.ok = 1; b.textContent = 'Toque de novo para apagar os exemplos'; setTimeout(() => { delete s.ok; b.textContent = 'Apagar clientes de exemplo'; }, 5000); return; } DB.pessoas.filter(p => p.tipo === 'c' && p.demo).forEach(p => removerPessoa(p.id)); sel = null; salvar(); toast('Exemplos apagados.'); }
   else if (s.a === 'backup') { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(DB, null, 1)], { type: 'application/json' })); a.download = `clientes-nortgen-${dia()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
   else if (s.a === 'abrir') $('#arq').click();
@@ -373,7 +490,8 @@ document.addEventListener('change', e => {
   else if (t.id === 'arq' && t.files[0]) { t.files[0].text().then(x => { let d = null; try { d = JSON.parse(x); } catch (er) {} t.value = ''; if (!valido(d)) return toast('Este arquivo não é uma cópia do painel.'); DB = d; sel = null; marcaDatas(); salvar(); toast('Cópia aberta: os dados do painel foram trocados.'); }); }
 });
 document.addEventListener('submit', e => { if (e.target.id !== 'addlog') return; e.preventDefault(); const t = $('#nota').value.trim(); if (!t) return; anota(P(sel), t); salvar(); });
-$('#q').addEventListener('input', e => { F.q = e.target.value; sel = null; redesenha(); });
+document.addEventListener('fullscreenchange', () => { $('[data-a=cheia]').textContent = document.fullscreenElement ? 'Sair da tela cheia' : 'Tela cheia'; map.invalidateSize(); });
+new ResizeObserver(() => map.invalidateSize()).observe($('#map'));
 addEventListener('storage', e => { if (e.key === CHAVE && !$('#dlg').open) { DB = ler() || DB; marcaDatas(); tudo(); } }); // outra janela mudou os dados
 const relogio = () => { $('#agora').textContent = new Date().toLocaleString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); };
 relogio(); setInterval(relogio, 3e4);

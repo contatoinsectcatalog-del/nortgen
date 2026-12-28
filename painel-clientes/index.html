@@ -130,6 +130,17 @@ dialog::backdrop{background:rgba(8,28,53,.6)}
 #toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:11px 18px;border-radius:12px;font-size:14px;z-index:9999;max-width:92vw}
 @media(max-width:1250px){.kpis{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:minmax(0,1fr) 350px}.low{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){main{padding:12px}.top{padding:12px}.top .sp{display:none}.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:minmax(0,1fr);height:auto}.mapa{height:500px}.side{max-height:600px}.f2{grid-template-columns:1fr}.leg small{display:none}.fr input{max-width:none}.li,.li.v{grid-template-columns:1fr 1fr 34px}.li input:first-child{grid-column:1/-1}}
+.bus{position:relative;flex:1 1 300px;max-width:380px}.bus-c{display:flex;align-items:center;gap:10px;height:46px;background:#fff;border-radius:23px;padding:0 8px 0 16px;box-shadow:0 2px 12px rgba(8,28,53,.4);color:var(--mute)}.bus-c:focus-within{outline:3px solid var(--gold);outline-offset:1px}.bus-c svg{flex:none}.bus-c input{flex:1;height:100%;border:0;outline:0;background:none;font-size:15px;color:var(--ink)}#qx{width:34px;height:34px;border:0;border-radius:50%;background:none;font-size:22px;line-height:1}#qx:hover{background:var(--ivory)}
+#sug{position:absolute;z-index:5;top:52px;left:0;right:0;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(8,28,53,.45);padding:6px 0 8px;max-height:min(440px,58vh);overflow:auto}.sg-t{padding:8px 16px 4px;font-size:12.5px;font-weight:600;color:var(--mute)}.sg{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;text-align:left;padding:7px 16px;min-height:46px}.sg>span:last-child{flex:1}.sg b{display:block;font-size:14.5px;font-weight:600;color:var(--navy)}.sg small{display:block;font-size:12.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sg:hover,.sg[aria-selected=true]{background:var(--ivory)}.sg mark{background:none;color:var(--goldt)}.sg-i{width:30px;height:30px;border-radius:50%;background:var(--ivory);display:grid;place-items:center;color:var(--navy);flex:none}.sg .pin{flex:none;box-shadow:none}
+.lt{font-size:14px;padding:14px 16px 4px}.leg summary{cursor:pointer;font-weight:600;color:var(--navy)}.leg[open] summary{margin-bottom:6px}.leg div{margin-bottom:5px}
+.cam{left:12px;align-items:flex-start}.cam .seg{padding:5px}
+.kpi{padding:9px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 8px}.kpi b{font-size:21px;grid-row:1/3;grid-column:2;white-space:nowrap}.kpi span{font-weight:600;color:var(--navy)}.kpi small{grid-column:1}
+.kpi{align-content:center}.kpi:last-child{grid-template-columns:auto minmax(0,1fr)}.kpi:last-child b{font-size:18px;text-align:right}.kpi:last-child span,.kpi:last-child small{white-space:nowrap}
+#ftags .tag{flex:none}.cam{z-index:600}
+main{padding-top:14px;gap:12px}.filt{padding:10px 14px}.fr{flex-wrap:nowrap}.fr>*{flex:none}#ftags{flex:1 1 0;flex-wrap:nowrap;overflow-x:auto;padding:4px 2px 6px;scrollbar-width:thin}
+.grid{height:max(560px,calc(100vh - 236px))}.grid:fullscreen{background:var(--ivory);padding:12px;height:100vh}
+@media(max-width:1250px){.kpis{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:860px){.kpis{grid-template-columns:1fr 1fr;gap:8px}.kpi small{display:none}.kpi b{font-size:18px}.fr{flex-wrap:wrap}.fr select{flex:1 1 40%}#ftags{flex:1 1 100%}.grid{height:auto}.mapa{height:min(620px,78vh)}.bus{flex:1 1 100%;max-width:none}.cam .seg button{padding:6px 9px;font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -144,30 +155,30 @@ dialog::backdrop{background:rgba(8,28,53,.6)}
   <section class="kpis" id="kpis" aria-label="Resumo"></section>
   <section class="card filt" aria-label="Filtros">
     <div class="fr">
-      <input id="q" type="search" placeholder="Buscar cliente, vendedor ou cidade" aria-label="Buscar">
       <select id="fst" aria-label="Situação"></select>
       <select id="fuf" aria-label="Estado"></select>
       <button class="b s" id="limpa" data-a="limpar">Limpar filtros</button>
-    </div>
-    <div class="tags" id="ftags" aria-label="Produtos procurados"></div>
+    <div class="tags" id="ftags" aria-label="Produtos procurados"></div></div>
   </section>
   <section class="grid">
     <div class="card mapa">
       <div id="map"></div>
       <div class="cam">
-        <div class="seg" id="seg-fundo" aria-label="Imagem de fundo">
-          <button data-f="sat">Satélite detalhado</button><button data-f="vivo">Quase ao vivo</button><button data-f="dia">Imagem do dia</button>
+        <div class="bus" role="search">
+          <div class="bus-c"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14zM20 20l-4-4"/></svg><input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="sug" aria-autocomplete="list" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Buscar cliente, produto ou cidade" aria-label="Buscar no mapa"><button type="button" id="qx" data-a="limpa-busca" aria-label="Limpar busca" hidden>×</button></div>
+          <div id="sug" role="listbox" aria-label="Sugestões" hidden></div>
         </div>
-        <div class="seg"><button data-a="tudo" style="padding-inline:12px">Ver todos</button></div>
+        <div class="seg" id="seg-fundo" aria-label="Imagem de fundo"><button data-f="sat">Satélite</button><button data-f="vivo">Quase ao vivo</button><button data-f="dia">Imagem do dia</button></div>
+        <div class="seg"><button data-a="tudo">Ver todos</button><button data-a="cheia">Tela cheia</button></div>
       </div>
-      <div class="leg">
+      <details class="leg" open><summary>Legenda</summary>
         <div><svg width="18" height="18"><circle cx="9" cy="9" r="7" fill="#fff" stroke="#081C35" stroke-width="3"/></svg>Comprador</div>
         <div><svg width="18" height="18"><circle cx="9" cy="9" r="7" fill="#fff" stroke="#9B2C1F" stroke-width="3"/></svg>Comprador com procura sem vendedor</div>
         <div><svg width="18" height="18"><rect x="2" y="2" width="14" height="14" rx="3" fill="#B37D23"/></svg>Vendedor</div>
         <div><svg width="26" height="10"><path d="M0 5H26" stroke="#081C35" stroke-width="7"/><path d="M0 5H26" stroke="#E2BE72" stroke-width="4"/></svg>Já conectados</div>
         <div><svg width="26" height="10"><path d="M0 5H26" stroke="#081C35" stroke-width="7"/><path d="M0 5H26" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 4"/></svg>Sugestão do painel</div>
         <small id="fundo-info"></small>
-      </div>
+      </details>
     </div>
     <aside class="card side" id="side"></aside>
   </section>
@@ -188,7 +199,7 @@ dialog::backdrop{background:rgba(8,28,53,.6)}
 <div id="toast" role="status" hidden></div>
 <script src="leaflet.js"></script>
 <script src="cidades.js"></script>
-<script src="dados.js?v=202612281930"></script>
-<script src="painel.js?v=202612281930"></script>
+<script src="dados.js?v=202612282000"></script>
+<script src="painel.js?v=202612282000"></script>
 </body>
 </html>
