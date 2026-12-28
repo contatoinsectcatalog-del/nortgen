@@ -1098,7 +1098,7 @@ async function jrEnvia() {
   try { await NB.grava('jornada', [{ user_id: de, feitas: JR.feitas, vistos: JR.vistos, dias: JR.dias }], 'user_id'); }
   catch (x) { if (S.jog && jrDe === de && !jrTempo) jrTempo = setTimeout(jrEnvia, 10000); return; }
   if (!S.jog || jrDe !== de) return;
-  try { const r = await NB.rpc('ranking'); if (S.jog && jrDe === de) { S.rank = r; if (location.hash === '#s-jornada' && !$('#fjor')?.contains(document.activeElement) && !$('#jr-a')?.value && !$('#jr-b')?.value) rerender(); } } catch (x) {}
+  try { const r = await NB.rpc('ranking'); if (S.jog && jrDe === de) { const igual = JSON.stringify(r) === JSON.stringify(S.rank); S.rank = r; if (!igual && location.hash === '#s-jornada' && !$('#fjor')?.contains(document.activeElement) && !$('#jr-a')?.value && !$('#jr-b')?.value) rerender(); } } catch (x) {}
 }
 async function jrBusca() {
   if (!NB || !S.jog || jrPronta) return;
@@ -1125,9 +1125,10 @@ function jrMostra() {
 function jrGanha(fn) { // roda fn, compara o antes e o depois e avisa
   const j = jr(); if (!j) return;
   if (!jrPronta) { if (jrEspera.length < 50) jrEspera.push(fn); return; }
-  const p0 = jrPontos(), f0 = j.feitas.length; fn(j);
+  const p0 = jrPontos(), f0 = j.feitas.length, antes = JSON.stringify(j); fn(j);
   if (j.vistos.length >= 3 && !j.feitas.includes('anuncios')) j.feitas.push('anuncios');
   if (j.dias.length >= 3 && !j.feitas.includes('volta')) j.feitas.push('volta');
+  if (JSON.stringify(j) === antes) return; // nada mudou: não grava nem redesenha (senão a tela fica piscando)
   jrGrava(); const p1 = jrPontos(); if (p1 === p0) return;
   const novas = j.feitas.slice(f0).map(k => MISSOES.find(m => m[0] === k)[2]);
   jrAviso('+' + (p1 - p0), novas.length ? 'Missão cumprida: ' + novas.join(', ') : 'Visita do dia registrada');
