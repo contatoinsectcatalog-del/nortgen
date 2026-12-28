@@ -1057,13 +1057,16 @@ const SELOS = [['Boas-vindas', 'home', ['entrar']], ['Explorar tudo', 'search', 
 const JR_EXEMPLOS = [['Participante exemplo 1', 235], ['Participante exemplo 2', 160], ['Participante exemplo 3', 95], ['Participante exemplo 4', 40]];
 // A entrada guardada leva um pedaço do código da senha: trocar a senha obriga todo mundo a entrar de novo.
 const seloEntrada = (h) => 'v2:' + h.slice(0, 12);
+// Somar 1 em RODADA zera pontos e sessões dos usuários comuns em todos os aparelhos.
+const RODADA = 2, seloUsuario = (u) => seloEntrada(u.h) + ':r' + RODADA, jrChave = (u) => `ng-jornada-r${RODADA}-${u}`;
 S.user = null;
 try {
   for (const st of [sessionStorage, localStorage]) {
     if (AUTH) break;
     const nome = st.getItem('ng-user'), u = USUARIOS.find(x => x.u === nome), t = st.getItem('ng-entrada');
-    if (nome ? u && t === seloEntrada(u.h) : t === seloEntrada(GATE_HASH)) { AUTH = true; S.user = u || null; }
+    if (nome ? u && t === seloUsuario(u) : t === seloEntrada(GATE_HASH)) { AUTH = true; S.user = u || null; }
   }
+  Object.keys(localStorage).filter(k => k.startsWith('ng-jornada-') && !k.startsWith(`ng-jornada-r${RODADA}-`)).forEach(k => localStorage.removeItem(k));
   if (!AUTH) ['ng-entrada', 'ng-adm', 'ng-user'].forEach(k => { localStorage.removeItem(k); sessionStorage.removeItem(k); });
 } catch (x) {}
 if (!AUTH || S.user) S.adm = false;
@@ -1072,10 +1075,10 @@ let JR = null, jrDe = '';
 const jrDia = () => new Date().toLocaleDateString('sv-SE');
 function jr() {
   if (!S.user) return null;
-  if (jrDe !== S.user.u) { jrDe = S.user.u; JR = null; try { JR = JSON.parse(localStorage.getItem('ng-jornada-' + jrDe)); } catch (x) {} if (!JR || !Array.isArray(JR.feitas) || !Array.isArray(JR.vistos) || !Array.isArray(JR.dias)) JR = { feitas: [], vistos: [], dias: [] }; }
+  if (jrDe !== S.user.u) { jrDe = S.user.u; JR = null; try { JR = JSON.parse(localStorage.getItem(jrChave(jrDe))); } catch (x) {} if (!JR || !Array.isArray(JR.feitas) || !Array.isArray(JR.vistos) || !Array.isArray(JR.dias)) JR = { feitas: [], vistos: [], dias: [] }; }
   return JR;
 }
-const jrGrava = () => { try { localStorage.setItem('ng-jornada-' + jrDe, JSON.stringify(JR)); } catch (x) {} };
+const jrGrava = () => { try { localStorage.setItem(jrChave(jrDe), JSON.stringify(JR)); } catch (x) {} };
 const jrPontos = () => { const j = jr(); return MISSOES.reduce((s, m) => s + (j.feitas.includes(m[0]) ? m[1] : 0), 0) + j.dias.length * 5; };
 const jrNivel = (p) => NIVEIS.reduce((r, n, i) => p >= n[0] ? i : r, 0);
 const jrProg = (k) => k === 'anuncios' ? jr().vistos.length : k === 'volta' ? jr().dias.length : 0;
@@ -1242,7 +1245,7 @@ document.addEventListener('submit', async (e) => {
   if (e.target.id === 'fgate') {
     const u = $('#g-user').value.trim().toLowerCase(), p = $('#g-pass').value.trim(), keep = $('#g-keep').checked;
     const us = await acharUsuario(u, p);
-    if (us) { sair(); AUTH = true; S.user = us; S.cart = []; saveCart(); S.addr = { nome: us.nome, whats: '', local: '', cidade: 'Quixadá, CE' }; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', seloEntrada(us.h)); st.setItem('ng-user', us.u); } catch (x) {} route(); scrollTo(0, 0); }
+    if (us) { sair(); AUTH = true; S.user = us; S.cart = []; saveCart(); S.addr = { nome: us.nome, whats: '', local: '', cidade: 'Quixadá, CE' }; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', seloUsuario(us)); st.setItem('ng-user', us.u); } catch (x) {} route(); scrollTo(0, 0); }
     else if (await loginOk(u, p)) { AUTH = true; S.adm = true; try { const st = keep ? localStorage : sessionStorage; st.setItem('ng-entrada', seloEntrada(GATE_HASH)); st.setItem('ng-adm', '1'); } catch (x) {} route(); scrollTo(0, 0); }
     else { $('#gate').innerHTML = gateHTML('Usuário ou senha incorretos.'); $('#g-user').value = u; $('#g-pass').focus(); }
     return;
