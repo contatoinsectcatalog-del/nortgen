@@ -412,8 +412,8 @@ nav.tabs a span{position:relative}
 <main id="view"><div class="top"><div class="brand"><div class="lg"><span><img src="marca-ng.png" alt="Nortgen"></span><b>NORTGEN</b></div></div></div><p class="pad">Carregando…</p></main>
 <nav class="tabs" id="tabs" aria-label="Navegação principal"></nav>
 </div>
-<script src="banco-config.js?v=202612282200"></script>
-<script src="banco.js?v=202612282200"></script>
+<script src="banco-config.js?v=202612282330"></script>
+<script src="banco.js?v=202612282330"></script>
 <script src="joao-base.js?v=202612201239"></script>
 <script src="joao-testes.js?v=202612201239"></script>
 <script>
@@ -511,9 +511,10 @@ const L = [
     return { id,t,cat,raca:raca||'',central:!!central,preco,un,qtd,cidade,uf,km,vend,foto,ref,pec:false,attrs }; })
 ].map((it) => ({ ...it, local: it.cidade + ', ' + it.uf + (it.km ? ' · ' + it.km.toLocaleString('pt-BR') + ' km' : ' · na sua cidade') }));
 const px = (v) => typeof v === 'number' ? v + 'px' : v;
-const art = (it, w, h, alt = '') => `<img class="ph" src="fotos/${it.foto}.jpg" alt="${esc(alt)}" loading="lazy" decoding="async" style="width:${px(w)};height:${px(h)}">`;
+const fotoUrl = (f) => /^https:/.test(f) ? f : `fotos/${f}.jpg`;
+const art = (it, w, h, alt = '') => `<img class="ph" src="${fotoUrl(it.foto)}" alt="${esc(alt)}" loading="lazy" decoding="async" style="width:${px(w)};height:${px(h)}">`;
 const precoTxt = (it) => it.preco ? `${brl(it.preco)} <i>por ${it.un}</i>` : 'Sob consulta';
-const credTxt = (f) => { const c = CRED[f]; return c ? `Foto ilustrativa: ${c[0]}, ${c[1]}` : 'Foto ilustrativa'; };
+const credTxt = (f) => { if (/^https:/.test(f)) return 'Foto do anunciante'; const c = CRED[f]; return c ? `Foto ilustrativa: ${c[0]}, ${c[1]}` : 'Foto ilustrativa'; };
 const cardHTML = (it) => `<a class="card" href="#anuncio-${it.id}" style="text-decoration:none">${art(it,104,96)}<div class="tx"><span class="badge ${it.central?'c':''}">${it.central?'Central':'Vendedor validado'}</span><b>${it.t}</b><span class="small">${it.pec ? it.raca : it.cat}</span><span class="small">${it.local}</span><span class="price sc">Sob consulta <i>· ver preço ›</i></span></div></a>`;
 
 const S = { tab:'todos', cat:'Todos', raca:'Todas', reg:'brasil', pmax:0, q:'', favs:{}, form:{ perfil:'', interesses:[] }, err:'', sent:null, recs:[], dbState:'loading', adm:false, af:'todos', aq:'' };
@@ -684,12 +685,13 @@ function siteHTML() {
       <div class="s-adtx"><span class="meta">${esc(it.cat)}${it.pec ? ' · ' + it.raca : ''}</span><h1>${it.t}</h1>
       <div class="s-adpr">${it.preco ? brl(it.preco) : 'Sob consulta'}<span>${it.preco ? 'por ' + it.un : ''}${it.qtd > 1 ? ' · ' + it.qtd.toLocaleString('pt-BR') + ' disponíveis' : ''}</span></div>
       <div class="s-adat">${it.attrs.map(([k, v]) => `<div>${k}<b>${v}</b></div>`).join('')}</div>
+      ${it.desc ? `<p class="s-adref"><b>Descrição</b>${it.desc}</p>` : ''}
       ${it.ref ? `<p class="s-adref"><b>Referência de preço</b>${it.ref}</p>` : ''}
       <div class="s-adbox"><div>${ic('home', '#8A5F14', 22)}<span><b>${it.cidade}, ${it.uf}</b>${it.km ? it.km.toLocaleString('pt-BR') + ' km de Quixadá (CE)' : 'Quixadá (CE)'}</span></div><div>${ic('user', '#8A5F14', 22)}<span><b>${it.vend}</b>Cadastro validado pela Central</span></div></div>
       ${it.pec ? `<p class="s-adnote"><b>Documentação:</b> GTA emitida na venda, atestados sanitários exigidos no estado, registro genealógico: ${it.reg}. Idade, peso e genética são informados pelo anunciante; recomendamos avaliação veterinária antes do fechamento.</p>` : `<p class="s-adnote">Informações de responsabilidade do anunciante. Confira o produto, a quantidade e a nota fiscal antes de pagar.</p>`}
       ${canBuy(it) && it.preco ? `<div class="s-buy">${stepper(it, S.dq[it.id] || minQ(it), 'dq')}<button class="s-btn gold" data-act="sadd" data-id="${it.id}">${ic('cart', '#081C35', 18)} Adicionar ao carrinho · ${brl(it.preco * (S.dq[it.id] || minQ(it)))}</button></div>${minQ(it) > 1 ? `<p class="small" style="margin:6px 0 0">Pedido mínimo: ${minQ(it).toLocaleString('pt-BR')} ${it.un}s</p>` : ''}` : ''}
       <div class="s-ctas" style="margin:4px 0 0">${waBtn(msg, it.cat === 'Serviços rurais' ? 'Pedir orçamento no WhatsApp' : 'Negociar pelo WhatsApp')}</div>
-      <p class="small" style="margin-top:10px">A Central confirma estoque, frete e pagamento pelo WhatsApp. Anúncio demonstrativo.</p></div></div>
+      <p class="small" style="margin-top:10px">A Central confirma estoque, frete e pagamento pelo WhatsApp.${S.real ? '' : ' Anúncio demonstrativo.'}</p></div></div>
       ${(() => { const rel = L.filter(x => x.id !== it.id && x.cat === it.cat).slice(0, 3); return rel.length ? `<h2 style="font-size:24px;margin:56px 0 20px">Mais em ${esc(it.cat)}</h2><div class="s-grid">${rel.map(sCard).join('')}</div>` : ''; })()}
       </div></section>`; },
     inicio: () => `<section class="s-hero"><img src="fotos/hero-boiada.jpg" alt="Boiada Nelore sendo conduzida por vaqueiro a cavalo"><div class="s-wrap">
@@ -697,15 +699,15 @@ function siteHTML() {
       <h1>Genética Boran e o agro do semiárido na palma da mão</h1>
       <p>Animais, silagem, palma, feno, insumos, máquinas e serviços rurais. Compre da Central Nortgen ou de vendedores validados, com frete estimado e contato direto pelo WhatsApp.</p>
       <div class="s-ctas"><a class="s-btn gold" href="#s-vitrine">Explorar vitrine</a><a class="s-btn line" href="#s-cadastro">Fazer pré-cadastro</a></div>
-      <div class="s-stats"><div><b>${L.length}</b><span>anúncios demonstrativos</span></div><div><b>${TILES.length}</b><span>categorias</span></div><div><b>R$ 395/@</b><span>arroba CEPEA · 11/12/2026</span></div><div><b>Brasil</b><span>busca por região</span></div></div>
+      <div class="s-stats"><div><b>${L.length}</b><span>${S.real ? (L.length === 1 ? 'anúncio' : 'anúncios') : 'anúncios demonstrativos'}</span></div><div><b>${TILES.length}</b><span>categorias</span></div><div><b>R$ 395/@</b><span>arroba CEPEA · 11/12/2026</span></div><div><b>Brasil</b><span>busca por região</span></div></div>
       </div></section>
       <section class="s-sec"><div class="s-wrap">${title('Destaques', 'O que está saindo agora na Central e no marketplace.')}<div class="s-promo">
-      <a class="s-pc" href="#s-anuncio-1"><img src="fotos/boran-touro.jpg" alt=""><div><small>Produtos da Central</small><strong>Genética Boran: reprodutor PO e sêmen</strong><u>Ver oferta</u></div></a>
+      <a class="s-pc" href="${S.real ? '#s-vitrine' : '#s-anuncio-1'}"><img src="fotos/boran-touro.jpg" alt=""><div><small>Produtos da Central</small><strong>Genética Boran: reprodutor PO e sêmen</strong><u>Ver oferta</u></div></a>
       <button class="s-pc" data-gocat="Silagem e alimentação animal" style="border:0;padding:0;text-align:left"><img src="fotos/silagem-bolsa.jpg" alt=""><div><small>Para a seca</small><strong>Silagem, palma e feno perto de você</strong><u>Ver estoques</u></div></button>
       <button class="s-pc" data-gocat="Máquinas e implementos" style="border:0;padding:0;text-align:left"><img src="fotos/trator.jpg" alt=""><div><small>Máquinas e serviços</small><strong>Tratores, ensilagem e frete boiadeiro</strong><u>Ver anúncios</u></div></button>
       </div>
       <div class="s-mini">${STABS.slice(1).map(([k, l, i]) => `<a href="#s-${k}">${ic(i, '#8A5F14', 22)}<b>${l}</b><span>${{ vitrine: L.length + ' anúncios com foto', categorias: TILES.length + ' categorias do agro', cotacoes: 'Arroba, bezerro, boi magro e milho', noticias: 'Preços do agro, atualizados todo dia', aovivo: 'Canal Rural, Terraviva e leilões', como: 'Do pré-cadastro à entrega', cadastro: 'Comprar ou vender: 1 minuto', contato: 'WhatsApp e pré-cadastro', jornada: 'Pontos, missões e ranking' }[k]}</span></a>`).join('')}</div></div></section>`,
-    vitrine: () => `<section class="s-sec"><div class="s-wrap">${title('Vitrine', 'Toque em um anúncio para ver preço, detalhes e vendedor. Anúncios, vendedores e fotos são demonstrativos.')}
+    vitrine: () => `<section class="s-sec"><div class="s-wrap">${title('Vitrine', 'Toque em um anúncio para ver preço, detalhes e vendedor.' + (S.real ? '' : ' Anúncios, vendedores e fotos são demonstrativos.'))}
       ${scat ? `<div class="s-catf">Categoria: <b>${esc(catNome)}</b> · ${all.length} ${all.length === 1 ? 'anúncio' : 'anúncios'}<button data-scatclr="1" aria-label="Tirar filtro de categoria">Ver todas ✕</button></div>` : ''}
       <div class="s-chips" role="group" aria-label="Filtrar vitrine">${SF.map(([k, l]) => `<button class="${sf === k && !scat ? 'on' : ''}" data-sf="${esc(k)}">${l}<i>${L.filter(it => sfMatch(it, k)).length}</i></button>`).join('')}</div>
       ${all.length ? '' : '<p class="small" style="margin:20px 0">Nenhum anúncio nesta categoria por enquanto.</p>'}
@@ -739,7 +741,7 @@ function siteHTML() {
   <main class="s-panel" role="tabpanel" aria-label="${(STABS.find(t => t[0] === tab) || [])[1]}">${S.user && pg === 'inicio' ? jrOla() : ''}${P[pg]()}</main>
   <footer class="s-foot"><div class="s-wrap"><div class="cols"><div><img src="logo-nortgen.png" alt="Northeast Genetics · Nortgen" style="width:200px;background:#fff;border-radius:12px;padding:8px"><p style="margin-top:14px;max-width:340px">Marketplace do agro da Central Genética de Doadoras Nortgen. Foco na raça Boran e na pecuária do semiárido.</p></div>
     <div><h4>Navegação</h4>${STABS.map(([k, l]) => `<a href="#s-${k}">${l}</a>`).join('')}<button data-act="sair" style="background:none;border:0;padding:0;color:#E0B867;font:600 14px Inter;cursor:pointer;margin-top:6px">Sair da conta</button></div>
-    <div><h4>Contato</h4><a href="${waLink('Olá! Vim pelo site da Nortgen.')}" target="_blank" rel="noopener">WhatsApp (34) 9 9797-4485</a><p style="margin-top:10px;font-size:12px">Protótipo. Anúncios, preços, vendedores e fotos são demonstrativos. Preços de referência com base em cotações públicas de 2026.</p></div></div>
+    <div><h4>Contato</h4><a href="${waLink('Olá! Vim pelo site da Nortgen.')}" target="_blank" rel="noopener">WhatsApp (34) 9 9797-4485</a><p style="margin-top:10px;font-size:12px">${S.real ? '' : 'Protótipo. Anúncios, preços, vendedores e fotos são demonstrativos.'} Preços de referência com base em cotações públicas de 2026.</p></div></div>
     <details><summary>Créditos das fotos (licenças livres)</summary><div class="credits">${Object.entries(CRED).filter(([k]) => !['boran-touro2','hero-boiada'].includes(k)).map(([k, [a, l, u]]) => `<div><a href="${u}" target="_blank" rel="noopener">${esc(a)}</a>, ${l}</div>`).join('')}</div><p style="font-size:12px;margin-top:10px">Fotos de Wikimedia Commons e Flickr, recortadas e redimensionadas. As fotos ilustram a raça ou o produto e não mostram os itens anunciados.</p></details>
     <p style="margin-top:24px;font-size:12px">© 2026 Nortgen · Northeast Genetics</p></div></footer>
   <a class="s-fab" href="${waLink('Olá! Vim pelo site da Nortgen.')}" target="_blank" rel="noopener" aria-label="Falar com a Central no WhatsApp">${ic('chat','#fff',28)}</a>`;
@@ -765,7 +767,7 @@ const V = {
       <div class="sec"><h2>${S.cat !== 'Todos' ? esc(catLabel) : S.tab === 'central' ? 'Ofertas da Central' : 'Todos os anúncios'}</h2><span>${arr.length} anúncios</span></div>
       <div class="list">${grouped(arr) || '<p class="small" style="text-align:center;padding:20px">Nenhum anúncio nesta categoria ainda.</p>'}</div>
       <div class="cta"><h3>Faça seu pré-cadastro</h3><p>Compradores e vendedores de animais, silagem, feno, insumos, máquinas e serviços: cadastre-se para receber ofertas e anunciar primeiro.</p><a class="btn gold" href="#cadastro">Quero me cadastrar</a></div>
-      <p class="small" style="padding:10px 16px 20px">Anúncios, preços e vendedores exibidos são demonstrativos.</p>`;
+      ${S.real ? '' : '<p class="small" style="padding:10px 16px 20px">Anúncios, preços e vendedores exibidos são demonstrativos.</p>'}`;
   },
   buscar() {
     const arr = filtered(true);
@@ -790,8 +792,8 @@ const V = {
       <div class="box"><svg width="64" height="56" viewBox="0 0 76 64" aria-hidden="true"><rect width="76" height="64" rx="10" fill="#EEF1F6"/><circle cx="38" cy="32" r="26" fill="none" stroke="#9FB0C8" stroke-dasharray="3 3"/><circle cx="38" cy="32" r="13" fill="none" stroke="#9FB0C8"/><circle cx="38" cy="32" r="4" fill="#081C35"/><path d="M56 10c-5 0-8 4-8 8 0 6 8 12 8 12s8-6 8-12c0-4-3-8-8-8z" fill="#B37D23"/></svg><div><b style="font-size:14px">${it.cidade}, ${it.uf}</b><br><span class="small">${it.km ? 'Aprox. ' + it.km.toLocaleString('pt-BR') + ' km de você' : 'Na sua cidade'} · endereço após o contato</span></div></div>
       <div class="box"><div style="width:44px;height:44px;border-radius:99px;background:var(--navy);color:var(--goldl);display:flex;align-items:center;justify-content:center;font:800 15px Montserrat;flex:none">${it.vend.split(' ').map(w => w[0]).slice(0,2).join('')}</div><div><b style="font-size:14px">${it.vend}</b><br><span style="font-size:12px;color:var(--ok);font-weight:600">Cadastro validado · CPF/CNPJ</span></div></div>
       ${it.pec ? `<div style="font-size:13px;display:flex;flex-direction:column;gap:4px"><b style="font-size:14px">Documentação informada</b><span>✓ GTA para transporte, emitida na venda</span><span>✓ Atestados sanitários exigidos no estado</span><span>• Registro genealógico: ${it.reg}</span></div>
-      <p class="note">Idade, peso e genética são informados pelo anunciante. Recomendamos avaliação veterinária e conferência dos documentos antes do fechamento. Anúncio demonstrativo.</p>`
-      : `<p class="note">Informações de responsabilidade do anunciante. Confira o produto, a quantidade e a nota fiscal antes de pagar. Anúncio demonstrativo.</p>`}</div>
+      <p class="note">Idade, peso e genética são informados pelo anunciante. Recomendamos avaliação veterinária e conferência dos documentos antes do fechamento.${S.real ? '' : ' Anúncio demonstrativo.'}</p>`
+      : `<p class="note">Informações de responsabilidade do anunciante. Confira o produto, a quantidade e a nota fiscal antes de pagar.${S.real ? '' : ' Anúncio demonstrativo.'}</p>`}</div>
       <div class="bar">${canBuy(it) ? `${stepper(it, S.dq[it.id] || minQ(it), 'dq')}<button class="btn gold" data-act="add" style="flex:1;width:auto;padding:0 10px;font-size:15px">Adicionar · ${brl(it.preco * (S.dq[it.id] || minQ(it)))}</button><button class="btn wa" data-act="wa" aria-label="Conversar no WhatsApp" style="width:52px;flex:none;padding:0">${ic('chat','#fff')}</button>` : `<button class="btn wa" data-act="wa">${ic('chat','#fff')} Pedir orçamento no WhatsApp</button>`}</div>`;
   },
   carrinho() {
@@ -896,7 +898,7 @@ const V = {
       <div class="kpi"><b>${cnt('comprador') + cnt('ambos')}</b><span>Querem comprar</span></div><div class="kpi"><b>${cnt('vendedor') + cnt('ambos')}</b><span>Querem vender</span></div></div>
       ${R.length ? `<b style="font-size:15px">Por estado</b>${ufs.map(([k, v]) => `<div class="hb"><span>${esc(k)}</span><div><i style="width:${v / mx(ufs) * 100}%"></i></div><span>${v}</span></div>`).join('')}
       <b style="font-size:15px">Interesses</b>${ints.map(([k, v]) => `<div class="hb"><span>${esc(k)}</span><div><i style="width:${v / mx(ints) * 100}%;background:var(--gold)"></i></div><span>${v}</span></div>`).join('')}` : ''}
-      ${NB ? pedidosHTML() : ''}
+      ${NB ? anunciosHTML() + pedidosHTML() : ''}
       <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px"><b style="font-size:17px;font-family:Montserrat">Cadastros</b><button class="chip" data-act="csv">Copiar planilha</button></div>
       <label class="search" style="background:var(--ivory)">${ic('search','#081C35',20)}<input id="aq" aria-label="Buscar cadastro" value="${esc(S.aq)}" placeholder="Nome ou cidade" style="border:0;background:none;flex:1;font-size:16px;outline:none;color:var(--ink)"></label>
       ${chipRow('af', [['todos','Todos'],['comprador','Compradores'],['vendedor','Vendedores'],['ambos','Os dois']])}
@@ -926,7 +928,8 @@ const JSTOP = new Set(['para','com','tem','voce','voces','quero','queria','preci
 const JPSTOP = new Set([...JSTOP, ...['preco','valor','custa','custo','venda','vende','vendem','comprar','compra','barato','caro','quantos','hoje','agora','lote','gado','animal','animais'].map(jstem)]);
 const jcont = (toks) => toks.filter(w => w.length >= 3 && !JSTOP.has(w));
 const JIDX = JB.temas.map(t => ({ t, kws: t.palavras.map(jtok), exs: t.exemplos.map(e => new Set(jcont(jtok(e)))) }));
-const JHAY = L.map(it => ({ it, toks: jtok(`${it.t} ${it.raca} ${it.cat} ${it.cidade} ${it.cat === 'Reprodutores' ? 'touro' : ''} ${it.cat === 'Matrizes' ? 'vaca' : ''}`) }));
+const jhay = () => L.map(it => ({ it, toks: jtok(`${it.t} ${it.raca} ${it.cat} ${it.cidade} ${it.cat === 'Reprodutores' ? 'touro' : ''} ${it.cat === 'Matrizes' ? 'vaca' : ''}`) }));
+let JHAY = jhay();
 // Produtos que ainda não temos (joao-base.js → produtos): o João avisa, mostra parecidos e oferece a Central procurar
 const JPROD = (JB.produtos || []).map(p => ({ p, kws: p.palavras.map(jtok) }));
 const JPROD_TEMAS = new Set(['comprar', 'preco', 'desconto', 'pedido_minimo', 'racas', 'seca', 'maquinas', 'genetica', 'detalhes', 'documentos', 'boran']);
@@ -1246,6 +1249,8 @@ document.addEventListener('click', async (e) => {
   if (a === 'logout' || a === 'sair') { sair(); return; }
   if (a === 'jcopy') { copy(joaoFalhas().map(f => f.q).join('\n')); return; }
   if (a === 'jclear') { try { localStorage.removeItem(JFALHAS); } catch (x) {} rerender(); return; }
+  if (a === 'novoad') { formAnuncio(); return; }
+  if (b.dataset.edad) { formAnuncio((S.ads || []).find(x => x.id === +b.dataset.edad)); return; }
   if (a === 'copiabanco') { baixaBanco(b); return; }
   if (a === 'csv') {
     const cols = ['nome','whats','cidade','uf','faz','perfil','interesses','reb','obs','criado'];
@@ -1335,6 +1340,81 @@ loadFeed();
 const hot = window.claude?.hot;
 if (hot) { hot.snapshot(() => { readForm(); return { form: S.form }; }); hot.ready?.((d) => { if (d && d.form) { S.form = d.form; rerender(); } }); }
 
+// ===== Vitrine com o banco ligado: enquanto não houver anúncio publicado, ficam os demonstrativos =====
+const pares = (x) => Array.isArray(x) ? x : Object.entries(x || {});
+const L_DEMO = [...L], FOTO_CAT = Object.fromEntries(TILES.map(([k, l, f]) => [l, f]));
+let cartGuardado = []; try { cartGuardado = JSON.parse(localStorage.getItem('ng-cart') || '[]'); } catch (x) {}
+async function vitrineBanco() {
+  let r; try { r = await NB.rpc('vitrine'); } catch (x) { setTimeout(vitrineBanco, 15000); return; }
+  const lp = (v) => String(v ?? '').replace(/[<>&"`]/g, ' ').trim();
+  const novo = r.map(a => {
+    const tile = TILES.find(t => t[1] === a.categoria) || TILES[5], pec = TILES.indexOf(tile) < 6, boran = tile[0] === 'Boran', cat = boran ? 'Reprodutores' : tile[0], un = lp(a.unidade), raca = boran ? 'Boran' : lp(a.raca);
+    const at = pares(a.atributos).map(([k, v]) => [lp(k), lp(v)]);
+    if (a.minimo > 1) at.push(['Pedido mínimo', `${a.minimo} ${un}`]);
+    return { id: a.id, t: lp(a.titulo), cat, raca, central: a.central, preco: +a.preco || 0, un, qtd: a.quantidade, cidade: lp(a.cidade), uf: lp(a.uf), km: a.km, vend: lp(a.vendedor), reg: lp(a.registro) || 'a confirmar com o vendedor',
+      foto: /^https:\/\/[^\s"'<>]+$/.test(a.foto) ? a.foto : FOTO_CAT[tile[1]], ref: '', desc: lp(a.descricao), pec, attrs: pec ? [['Raça', raca || 'Não informada'], ['Categoria', cat], ...at] : at,
+      local: lp(a.cidade) + ', ' + lp(a.uf) + (a.km ? ' · ' + a.km.toLocaleString('pt-BR') + ' km' : ' · na sua cidade') };
+  });
+  S.real = novo.length > 0; L.splice(0, L.length, ...(S.real ? novo : L_DEMO)); JHAY = jhay();
+  S.cart = (S.cart.length ? S.cart : cartGuardado).filter(c => L.some(x => x.id === c.id));
+  if (AUTH && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName)) rerender();
+}
+const ST_AD = { publicado: 'No ar', pausado: 'Pausado', vendido: 'Vendido', rascunho: 'Rascunho', em_analise: 'Em análise', recusado: 'Recusado' };
+function anunciosHTML() {
+  const as = S.ads || [];
+  return `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b style="font-size:17px;font-family:Montserrat">Anúncios (${as.length})</b><button class="chip on" data-act="novoad">Novo anúncio</button></div>
+    ${as.map(a => `<div class="rec"><div class="h"><b>${esc(a.titulo)}</b><span class="tag">${ST_AD[a.status]}</span></div><span class="small">${esc(a.categoria)} · ${esc(a.vendedor)} · ${esc(a.cidade)}, ${esc(a.uf)}</span><span class="small">${a.preco ? brl(+a.preco) + ' por ' + esc(a.unidade) : 'Sob consulta'}</span><div class="acts"><button data-edad="${a.id}">Editar</button></div></div>`).join('') || '<p class="small">Nenhum anúncio real ainda. A vitrine mostra os demonstrativos até o primeiro entrar no ar.</p>'}`;
+}
+let cidadesOk = null; // lista de municípios (a mesma do Painel de Clientes), só quando abre o cadastro
+const cidadesCarrega = () => cidadesOk = cidadesOk || new Promise((ok, ruim) => { const s = document.createElement('script'); s.src = 'painel-clientes/cidades.js'; s.onload = ok; s.onerror = () => { cidadesOk = null; ruim(new Error('Não consegui abrir a lista de cidades.')); }; document.head.appendChild(s); });
+const semAc = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+function kmQuixada(c) { const q = CIDADES.find(x => x.n === 'Quixadá' && x.uf === 'CE'), r = Math.PI / 180, a = Math.sin((c.lat - q.lat) * r / 2) ** 2 + Math.cos(c.lat * r) * Math.cos(q.lat * r) * Math.sin((c.lng - q.lng) * r / 2) ** 2; return Math.round(12742 * Math.asin(Math.sqrt(a)) * 1.25); }
+async function formAnuncio(a) {
+  try { await cidadesCarrega(); } catch (x) { toast(x.message); return; }
+  document.querySelectorAll('.sheet').forEach(x => x.remove());
+  const v = (k) => esc(a ? a[k] ?? '' : ''), d = document.createElement('div'); d.className = 'sheet';
+  const cp = (id, l, val, ex = '') => `<label class="field">${l}<input id="ad-${id}" value="${val}" ${ex}></label>`;
+  d.innerHTML = `<div role="dialog" aria-modal="true" aria-label="Anúncio" style="max-height:92vh;overflow:auto"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-family:Montserrat;font-size:18px">${a ? 'Editar anúncio' : 'Novo anúncio'}</b><button data-act="close" type="button" aria-label="Fechar" style="border:0;background:none;width:44px;height:44px;font-size:24px">×</button></div>
+    <form id="fad" novalidate style="display:flex;flex-direction:column;gap:12px">
+    ${cp('titulo', 'Título', v('titulo'), 'maxlength="120" placeholder="Reprodutor Boran PO"')}
+    <label class="field">Categoria<select id="ad-categoria"><option value="">Selecione</option>${TILES.map(t => `<option ${a && a.categoria === t[1] ? 'selected' : ''}>${t[1]}</option>`).join('')}</select></label>
+    ${cp('raca', 'Raça (se for animal)', v('raca'), 'maxlength="40"')}
+    ${cp('preco', 'Preço em reais (vazio = sob consulta)', v('preco'), 'inputmode="decimal"')}
+    ${cp('unidade', 'Preço por', a ? v('unidade') : 'cabeça', 'maxlength="30" placeholder="cabeça, tonelada, fardo, dose"')}
+    ${cp('quantidade', 'Quantidade disponível', a ? v('quantidade') : '1', 'inputmode="numeric"')}
+    ${cp('minimo', 'Pedido mínimo (opcional)', v('pedido_minimo'), 'inputmode="numeric"')}
+    ${cp('vendedor', 'Vendedor', a ? v('vendedor') : 'Central Nortgen', 'list="ad-vs" maxlength="80"')}<datalist id="ad-vs">${(S.vends || []).map(x => `<option value="${esc(x.nome_exibicao)}">`).join('')}</datalist>
+    ${cp('fone', 'WhatsApp do vendedor (só se for novo; não aparece no site)', '', 'inputmode="tel"')}
+    ${cp('cidade', 'Cidade', a ? esc(a.cidade + ', ' + a.uf) : 'Quixadá, CE', 'list="ad-cs" autocomplete="off"')}<datalist id="ad-cs"></datalist>
+    ${cp('registro', 'Registro genealógico (opcional)', v('registro'), 'maxlength="120"')}
+    <label class="field">Detalhes, um por linha<textarea id="ad-det" rows="3" placeholder="Idade: 36 meses&#10;Peso: 780 kg">${a ? esc(pares(a.atributos).map(x => x.join(': ')).join('\n')) : ''}</textarea></label>
+    <label class="field">Descrição<textarea id="ad-descricao" rows="3" maxlength="1000">${v('descricao')}</textarea></label>
+    <label class="field">Foto ${a && a.foto ? '(já tem uma; escolha só para trocar)' : '(sem foto, usa a ilustrativa da categoria)'}<input id="ad-foto" type="file" accept="image/*"></label>
+    <label class="field">Situação<select id="ad-status">${['publicado', 'pausado', 'vendido', 'rascunho'].map(k => `<option value="${k}" ${a && a.status === k ? 'selected' : ''}>${ST_AD[k]}</option>`).join('')}</select></label>
+    <p class="err" id="ad-err" role="alert" hidden></p><button class="btn navy" type="submit">Salvar anúncio</button></form></div>`;
+  document.body.appendChild(d);
+  const g = (k) => d.querySelector('#ad-' + k).value.trim(), er = d.querySelector('#ad-err'), bt = d.querySelector('[type=submit]');
+  d.querySelector('#ad-cidade').addEventListener('input', (e) => { const q = semAc(e.target.value.split(',')[0]); d.querySelector('#ad-cs').innerHTML = q.length < 2 ? '' : CIDADES.filter(c => semAc(c.n).startsWith(q)).slice(0, 15).map(c => `<option value="${esc(c.n + ', ' + c.uf)}">`).join(''); });
+  d.querySelector('#fad').addEventListener('submit', async (e) => {
+    e.preventDefault(); e.stopPropagation(); er.hidden = true;
+    const erro = (t) => { er.textContent = t; er.hidden = false; }, tx = g('preco').replace(/[R$\s]/g, ''), pr = tx.includes(',') ? tx.replace(/\./g, '').replace(',', '.') : /^\d{1,3}(\.\d{3})+$/.test(tx) ? tx.replace(/\./g, '') : tx;
+    const cs = CIDADES.filter(c => semAc(c.n + ', ' + c.uf) === semAc(g('cidade')) || semAc(c.n) === semAc(g('cidade')));
+    if (g('titulo').length < 3) return erro('Informe o título.'); if (!g('categoria')) return erro('Escolha a categoria.');
+    if (pr && !(+pr >= 0)) return erro('Confira o preço.'); if (!/^\d+$/.test(g('quantidade'))) return erro('Informe a quantidade.'); if (g('minimo') && !/^\d+$/.test(g('minimo'))) return erro('Confira o pedido mínimo.');
+    if (!g('unidade')) return erro('Informe a unidade do preço.'); if (!g('vendedor')) return erro('Informe o vendedor.'); if (cs.length !== 1) return erro('Escolha a cidade na lista, com o estado.');
+    if (!(S.vends || []).some(x => x.nome_exibicao.toLowerCase() === g('vendedor').toLowerCase()) && g('fone').replace(/\D/g, '').length < 10) return erro('Vendedor novo: informe o WhatsApp com DDD.');
+    bt.disabled = true; bt.textContent = 'Salvando…';
+    try {
+      let foto = a ? a.foto : ''; const f = d.querySelector('#ad-foto').files[0];
+      if (f) { let im; try { im = await createImageBitmap(f); } catch (x) { throw new Error('Não consegui abrir esta foto. Use JPG ou PNG.'); }
+        const k = Math.min(1, 1400 / Math.max(im.width, im.height)), c = document.createElement('canvas'); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k); c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+        foto = await NB.foto(await new Promise(ok => c.toBlob(ok, 'image/jpeg', .82))); }
+      const at = g('det').split('\n').map(l => l.split(':')).filter(l => l.length > 1 && l[0].trim()).map(l => [l[0].trim().slice(0, 40), l.slice(1).join(':').trim().slice(0, 80)]);
+      await NB.rpc('salvar_anuncio', { d: { id: a ? a.id : null, titulo: g('titulo'), categoria: g('categoria'), raca: g('raca'), preco: pr, unidade: g('unidade'), quantidade: g('quantidade'), minimo: g('minimo'), vendedor: g('vendedor'), fone: g('fone'), cidade: cs[0].n, uf: cs[0].uf, km: kmQuixada(cs[0]), registro: g('registro'), descricao: g('descricao'), atributos: at, foto, status: g('status') } });
+      d.remove(); toast('Anúncio salvo'); admBusca(); vitrineBanco();
+    } catch (x) { erro(x.message); bt.disabled = false; bt.textContent = 'Salvar anúncio'; }
+  });
+}
 // ===== Painel administrativo com o banco ligado =====
 const ST_PED = { recebido: 'Recebido', confirmado: 'Confirmado', pago: 'Pago', em_transporte: 'Em transporte', entregue: 'Entregue', cancelado: 'Cancelado' };
 function pedidosHTML() {
@@ -1348,9 +1428,10 @@ function pedidosHTML() {
 async function admBusca() {
   if (!NB || !S.adm) return;
   try {
-    const [ps, pd, it] = await Promise.all([NB.ler('pessoas', '', 'criado_em.desc,id'), NB.ler('pedidos', '', 'criado_em.desc,id'), NB.ler('pedido_itens')]);
+    const [ads, vs, cs, ps, pd, it] = await Promise.all([NB.ler('anuncios', '', 'id.desc'), NB.ler('vendedores'), NB.ler('categorias', '', 'ordem'), NB.ler('pessoas', '', 'criado_em.desc,id'), NB.ler('pedidos', '', 'criado_em.desc,id'), NB.ler('pedido_itens')]);
     if (!S.adm) return;
     S.recs = ps.map(r => ({ _id: r.id, nome: r.nome, whats: r.whatsapp, cidade: r.cidade || '', uf: r.uf || '', faz: r.fazenda_empresa || '', perfil: r.perfil, interesses: r.interesses, reb: r.tamanho_rebanho || '', obs: r.observacoes || '', criado: Date.parse(r.criado_em) }));
+    S.vends = vs; S.ads = ads.map(x => ({ ...x, vendedor: vs.find(v => v.id === x.vendedor_id)?.nome_exibicao || '', categoria: cs.find(c => c.id === x.categoria_id)?.nome || '' }));
     S.pedidos = pd.map(p => ({ ...p, itens: it.filter(i => i.pedido_id === p.id) })); S.dbState = 'ok';
   } catch (x) { if (S.dbState !== 'ok') S.dbState = 'off'; }
   if (location.hash === '#admin' && !/^(SELECT|INPUT)$/.test(document.activeElement?.tagName)) rerender(true);
@@ -1371,7 +1452,7 @@ async function baixaBanco(b) {
   b.disabled = false; b.textContent = tx;
 }
 (async () => {
-  if (NB) { jrBusca(); admLiga(); return; }
+  if (NB) { vitrineBanco(); jrBusca(); admLiga(); return; }
   const t = setTimeout(() => { if (S.dbState === 'loading') { S.dbState = 'off'; if (location.hash === '#admin') rerender(); } }, 10000);
   try { db = await (window.claude?.use?.('db') ?? null); } catch (x) { db = null; }
   if (!db) { clearTimeout(t); S.dbState = 'off'; if (location.hash === '#admin') rerender(); return; }

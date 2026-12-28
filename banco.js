@@ -108,5 +108,11 @@ window.NGB = (() => {
     document.addEventListener('visibilitychange', olha);
     return { busca, salva, inicia: async () => { const d = await busca(); setInterval(olha, 20000); return d; } };
   }
-  return { ligado, get sessao() { return S; }, entrar, sair, rpc, ler, grava, muda, apaga, portao, espelho };
+  async function foto(blob) { // envia a foto do anúncio e devolve o endereço público
+    const nome = Date.now().toString(36) + Math.random().toString(36).slice(2, 8) + ".jpg", t = await token();
+    let r; try { r = await fetch(`${url}/storage/v1/object/anuncios/${nome}`, { method: "POST", headers: { apikey: chave, Authorization: "Bearer " + t, "Content-Type": "image/jpeg" }, body: blob }); } catch (e) { throw new Erro("Sem conexão com o banco.", 0); }
+    if (!r.ok) throw new Erro("A foto não foi aceita.", r.status);
+    return `${url}/storage/v1/object/public/anuncios/${nome}`;
+  }
+  return { ligado, get sessao() { return S; }, entrar, sair, rpc, ler, foto, grava, muda, apaga, portao, espelho };
 })();
