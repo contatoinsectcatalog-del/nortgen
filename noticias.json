@@ -1,6 +1,24 @@
 {
- "atualizado": "2026-12-27T23:47:20.914Z",
+ "atualizado": "2026-12-28T06:14:43.656Z",
  "itens": [
+  {
+   "t": "Preço do bezerro bate recorde e pode subir em 2027",
+   "fonte": "Seu Crédito Digital",
+   "link": "https://seucreditodigital.com.br/preco-do-bezerro-bate-recorde-pode-subir/",
+   "data": "2026-12-28T03:00:00.000Z",
+   "tema": "Reposição",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Queda do enxofre pode baratear fertilizantes em 2027",
+   "fonte": "Seu Crédito Digital",
+   "link": "https://seucreditodigital.com.br/queda-enxofre-baratear-fertilizantes-2027/",
+   "data": "2026-12-28T01:36:21.000Z",
+   "tema": "Insumos",
+   "img": "",
+   "resumo": ""
+  },
   {
    "t": "Etanol pode ganhar novos mercados em 2027, mas clima preocupa setor",
    "fonte": "Canal Rural",
@@ -28,16 +46,6 @@
    "tema": "Grãos",
    "img": "",
    "resumo": ""
-  },
-  {
-   "t": "Exportações de sorgo disparam com abertura do mercado chinês",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/exportacoes-de-sorgo-disparam-com-abertura-do-mercado-chines/",
-   "data": "2026-12-27T12:03:00.000Z",
-   "tema": "Grãos",
-   "resumo": "Brasil deve exportar 3,17 milhões de toneladas do cereal em 2026, com a China respondendo por cerca de 98% dos embarques nacionais",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/03/NIR-Milho-1.jpg",
-   "prev": 2
   },
   {
    "t": "Arroba a R$ 410 em 2027? Veja quanto muda a receita de um boi de 20 arrobas",
@@ -221,46 +229,6 @@
    "tema": "Insumos",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Com exportações acumuladas até novembro de US$ 164,6 bilhões, a expansão comercial alcança cinco continentes e inclui genética bovina, carnes, frutas e insumos para alimentação animal",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_abertura_mercados_grafico1_25.12.2026-768x432.jpeg",
-   "prev": 2
-  },
-  {
-   "t": "Preços do milho recuam na Índia, 25 dez. 2026: EUR 0.266/kg FOB",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milho-recuam-na-india-com-realizacao-de-lucros-e-menor-compra-para-etanol",
-   "data": "2026-12-25T05:51:15.000Z",
-   "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/267a217c-2385-45e0-c730-1db323ead000/og",
-   "resumo": "Os preços do milho na Índia recuam das máximas, com EUR 0.266/kg FOB França e estoques apertados; a realização de lucros pesa agora, mas a forte demanda por etanol e ração sustenta uma perspectiva mais firme.",
-   "prev": 2
-  },
-  {
-   "t": "Preços do milho mistos na UE, 25 dez 2026: EUR 0.266/kg FOB",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milho-mistos-com-aumento-das-importacoes-de-milho-da-ue-e-intensificacao-da-concorrencia-entre-brasil-e-eua",
-   "data": "2026-12-25T05:39:48.000Z",
-   "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/4a638f73-b621-4478-f305-b3c326993700/og",
-   "resumo": "Milho a EUR 0.266/kg FOB Paris sobe com a forte demanda de importação da UE do Brasil e dos EUA; a pressão do Mar Negro limita ganhos, com preços próximos ligeiramente mais firmes.",
-   "prev": 2
-  },
-  {
-   "t": "Preços do milheto firmes na Índia, 25 Dec 2026",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milheto-se-mantem-firmes-com-alta-da-demanda-industrial-e-oferta-restrita",
-   "data": "2026-12-25T05:22:01.000Z",
-   "tema": "Mercado",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/ef6493d8-e6d9-4d24-884f-875a0c7f8d00/og",
-   "resumo": "Preços do milheto firmes com apoio da demanda industrial e da oferta restrita; valores de referência estáveis a mais altos e perspectiva de curto prazo levemente altista.",
-   "prev": 2
-  },
-  {
-   "t": "Preços do milho estáveis na Ucrânia, 25 dez 2026: EUR 0.16/kg FCA",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milho-estaveis-na-ucrania-com-piso-de-exportacao-e-mudancas-logisticas",
-   "data": "2026-12-25T02:00:05.000Z",
-   "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/d780aae0-2a19-42a3-3507-447adfd9e800/og",
-   "resumo": "O milho em Odesa é negociado a EUR 0.16/kg FCA, estável, enquanto pisos baixos de exportação, gargalos logísticos e prêmios firmes na UE moldam uma perspectiva de curto prazo lateral.",
    "prev": 2
   },
   {
