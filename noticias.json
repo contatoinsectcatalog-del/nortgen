@@ -1,6 +1,208 @@
 {
- "atualizado": "2026-12-29T09:28:11.774Z",
+ "atualizado": "2026-12-29T17:56:30.281Z",
  "itens": [
+  {
+   "t": "Reposição no RS: gado geral à média de R$ 4.710 em Caçapava do Sul",
+   "fonte": "Portal DBO",
+   "link": "https://portaldbo.com.br/reposicao-no-rs-gado-geral-a-media-de-r-4-710-em-cacapava-do-sul/",
+   "data": "2026-12-29T17:39:03.000Z",
+   "tema": "Reposição",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Agricultura familiar baiana alcança R$ 14,5 bilhões em 2025, maior valor da série histórica",
+   "fonte": "ba.gov.br",
+   "link": "https://www.ba.gov.br/comunicacao/noticias/2026-12/386830/agricultura-familiar-baiana-alcanca-r-145-bilhoes-em-2025-maior-valor-da",
+   "data": "2026-12-29T17:20:19.000Z",
+   "tema": "Mercado",
+   "img": "https://www.ba.gov.br/comunicacao/sites/site-comunicacao/files/styles/imagem_paginabasica_380_auto/public/2026-12/54815310223_5878ae2e29_k.jpg?itok=0O7S_9rJ",
+   "resumo": "Segmento responde por 28,9% da economia agropecuária estadual",
+   "prev": 2
+  },
+  {
+   "t": "Com produção de quase R$ 2 bilhões, Bahia cria Câmara Setorial para impulsionar cadeia produtiva florestal",
+   "fonte": "Bnews",
+   "link": "https://www.bnews.com.br/noticias/bnews-agro/com-producao-de-quase-r-2-bilhoes-bahia-cria-camara-setorial-para-impulsionar-cadeia-produtiva-florestal.html",
+   "data": "2026-12-29T17:19:00.000Z",
+   "tema": "Nordeste",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Agricultura familiar da Bahia bate recorde com R$ 14,5 bilhões em 2025 e responde por 28,9% do campo",
+   "fonte": "Portal do Cerrado",
+   "link": "https://portaldocerrado.com/agricultura-familiar-bahia-2025/",
+   "data": "2026-12-29T17:15:46.000Z",
+   "tema": "Nordeste",
+   "img": "https://portaldocerrado.com/wp-content/uploads/2026/12/laranja-agricultura-familiar-bahia.jpg",
+   "resumo": "Agricultura familiar na Bahia gerou R$ 14,5 bilhões em 2025, o maior valor desde 2010, mas responde por 28,9% do agro, menos que em 2010.",
+   "prev": 2
+  },
+  {
+   "t": "Farmnews Negócios: preço futuro do boi gordo para março de 2027 renova máxima",
+   "fonte": "Farmnews",
+   "link": "https://farmnews.com.br/mercado/farmnews-negocios-preco-futuro-do-boi-gordo-para-marco-de-2027-renova-maxima/",
+   "data": "2026-12-29T16:39:24.000Z",
+   "tema": "Boi gordo",
+   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/template-208.jpg",
+   "resumo": "O preço futuro do boi gordo para março de 2027 renovou a máxima para o vencimento em dezembro (28), cotado a R$415,0 por arroba.",
+   "prev": 2
+  },
+  {
+   "t": "Preço de importação de fertilizantes pelo Brasil: 2026 perde apenas para 2022",
+   "fonte": "Farmnews",
+   "link": "https://farmnews.com.br/mercado/preco-de-importacao-de-fertilizantes-pelo-brasil-2026-perde-apenas-para-2022/",
+   "data": "2026-12-29T16:37:25.000Z",
+   "tema": "Insumos",
+   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/template-insumos-06072026.jpg",
+   "resumo": "O preço de importação de fertilizantes pelo Brasil em 2026 segue subindo e alcançou, na parcial até novembro, o patamar mais alto desde 2022.",
+   "prev": 2
+  },
+  {
+   "t": "BNDES aprova R$ 198 milhões para transformar pastagens degradadas em lavouras de cacau",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-198-milhoes-para-transformar-pastagens-degradadas-em-lavouras-de-cacau/",
+   "data": "2026-12-29T14:54:27.000Z",
+   "tema": "Insumos",
+   "resumo": "Projeto na Bahia prevê o cultivo de 1.000 hectares, o plantio de 100 mil árvores nativas e a geração de 350 empregos permanentes.",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/02/412a2dde-e237-44cf-abff-92215605a230-1.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Produção de Açúcar no Centro-Sul Sobe 104,1% na 1ª Quinzena de Dezembro",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/producao-de-acucar-no-centro-sul-sobe-1041-na-1a-quinzena-de-dezembro/",
+   "data": "2026-12-29T14:41:00.000Z",
+   "tema": "Mercado",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Resultado anual sobe 104,1%, mas fica abaixo das 540 mil toneladas esperadas por analistas e impulsiona futuros na bolsa ICE em mais de 3%",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_acucar_sacos_REUTERS_29.12.2026-1200x675.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Preço da arroba do bezerro em dezembro, de 2010 e a parcial de 2026",
+   "fonte": "Farmnews",
+   "link": "https://farmnews.com.br/mercado/preco-da-arroba-do-bezerro-em-dezembro-de-2010-e-a-parcial-de-2026/",
+   "data": "2026-12-29T14:03:58.000Z",
+   "tema": "Reposição",
+   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/boi-22072026-3.jpg",
+   "resumo": "O preço da arroba em dezembro de 2026 foi recorde, em patamares muito acima do praticado no mesmo período dos anos anteriores.",
+   "prev": 2
+  },
+  {
+   "t": "Bezerro renova recorde de preço, mas alta do boi gordo na B3 abre perspectiva de melhora na relação de troca em 2027",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433650-bezerro-renova-recorde-de-preco-mas-alta-do-boi-gordo-na-b-3-abre-perspectiva-de-melhora-na-relacao-de-troca-em-2027.html",
+   "data": "2026-12-29T14:03:17.000Z",
+   "tema": "Reposição",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Safra brasileira de soja cai para 176,7 milhões de toneladas, diz AgResource",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/soja/safra-brasileira-de-soja-cai-para-1767-milhoes-de-toneladas-diz-agresource/",
+   "data": "2026-12-29T13:44:04.000Z",
+   "tema": "Grãos",
+   "resumo": "Nova estimativa fica abaixo das projeções da Conab e do USDA; consultoria mantém cautela sobre o potencial produtivo da Argentina",
+   "img": "https://imagens-cdn.canalrural.com.br/2025/04/1-Colheita-de-soja-na-Bahia.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Custo do milho safrinha supera R$ 6 mil por hectare e sorgo ganha competitividade na safra 2026/27",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/gestao/noticias/custo-do-milho-safrinha-supera-r-6-mil-por-hectare-e-sorgo-ganha-competitividade-na-safra-2026-27",
+   "data": "2026-12-29T13:30:00.000Z",
+   "tema": "Grãos",
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b312c9cc39ce.jpg",
+   "resumo": "Alta superior a 4% nos custos de produção do milho segunda safra em novembro, impulsionada por sementes e fertilizantes, reduz margens dos produtores; sorgo exige menor investimento, apresenta maior tolerância à seca e ganha mercado com exportações para a China e produção de etanol.",
+   "prev": 2
+  },
+  {
+   "t": "Boi gordo: arroba reage em MT e volta a atingir R$ 400 em SP",
+   "fonte": "Portal DBO",
+   "link": "https://portaldbo.com.br/boi-gordo-arroba-reage-em-mt-e-volta-a-atingir-r-400-em-sp/",
+   "data": "2026-12-29T13:17:30.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Preço do cacau na Bahia cai quase 6% em novembro, aponta Faeb",
+   "fonte": "Ilhéus Eventos",
+   "link": "https://ilheuseventos.com.br/noticias/economia/preco-do-cacau-na-bahia-cai-quase-6-em-novembro-aponta-faeb/",
+   "data": "2026-12-29T13:08:46.000Z",
+   "tema": "Nordeste",
+   "img": "https://ilheuseventos.com.br/site/wp-content/uploads/2026/12/cacau.jpeg",
+   "resumo": "O mercado do cacau baiano registrou mais um recuo nas cotações. Em novembro de 2026, o preço médio da arroba caiu 5,87%, passando de R$ 263,43, em outubro, para R$ 247,97. A diferença representa uma redução de R$ 15,46 por arroba, segundo levantamento da Federação...",
+   "prev": 2
+  },
+  {
+   "t": "Safra de Soja 2026/27 do Brasil Cai 2,3 Milhões de Toneladas em Nova Projeção",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/safra-de-soja-2026-27-do-brasil-cai-23-milhoes-de-toneladas-em-nova-projecao/",
+   "data": "2026-12-29T13:04:00.000Z",
+   "tema": "Grãos",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Consultoria projeta queda de 3,7 milhões de toneladas ante o ciclo anterior e fica abaixo das estimativas da Conab e do USDA",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_soja_descarregamento_navio_REUTERS_29.12.2026-1200x675.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Boi gordo volta a ser negociado a R$ 400/@ em SP com retomada das compras pelos frigoríficos",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433638-boi-gordo-volta-a-ser-negociado-a-r-400-em-sp-com-retomada-das-compras-pelos-frigorificos.html",
+   "data": "2026-12-29T12:51:10.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Arroba do boi gordo inicia última semana do ano com altas de até R$ 15",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-inicia-ultima-semana-do-ano-com-altas-de-ate-r-15/",
+   "data": "2026-12-29T12:41:03.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Custo de produção da soja sobe 0,44% na estimativa para a safra 2027/28 em MT",
+   "fonte": "MT Econômico",
+   "link": "https://matogrossoeconomico.com.br/agronegocio-mato-grosso/custo-de-producao-da-soja-sobe-044-na-estimativa-para-a-safra-2027-28-em-mt/",
+   "data": "2026-12-29T11:03:31.000Z",
+   "tema": "Grãos",
+   "img": "https://matogrossoeconomico.com.br/mtec-og/113913-5a3f18bced21.jpg",
+   "resumo": "Custo Operacional da soja em Mato Grosso foi estimado em R$ 5.750,75 por hectare na projeção para a safra 2027/28, divulgada pelo Imea",
+   "prev": 2
+  },
+  {
+   "t": "Soja cai R$ 1 por saca e baixa em Mato Grosso passa de 2%",
+   "fonte": "bra1.com.br",
+   "link": "https://www.bra1.com.br/agronegocio/id-761434/soja_cai_r_1_por_saca_e_baixa_em_mato_grosso_passa_de_2",
+   "data": "2026-12-29T10:31:44.000Z",
+   "tema": "Grãos",
+   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/761434.webp",
+   "resumo": "O preço da soja para venda às cooperativas caiu depois do Natal. Na segunda-feira (28), a queda de mais de 22 cents em Chicago levou a...",
+   "prev": 2
+  },
+  {
+   "t": "Boi gordo volta a R$ 405/@, frigoríficos enfrentam escalas curtas e mercado ganha força na virada do ano",
+   "fonte": "CompreRural",
+   "link": "https://www.comprerural.com/boi-gordo-arroba-405-reais-janeiro-2027/",
+   "data": "2026-12-29T10:21:10.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Agropecuária baiana registra alta de 10,2% e supera crescimento da economia estadual",
+   "fonte": "deolhonacidade.net",
+   "link": "https://www.deolhonacidade.net/agropecuaria-baiana-registra-alta-de-10-2-e-supera-crescimento-da-economia-estadual",
+   "data": "2026-12-29T09:55:15.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": ""
+  },
   {
    "t": "Preços da cevada estáveis na Austrália, 29 dez. 2026",
    "fonte": "CMB News",
@@ -14,11 +216,12 @@
   {
    "t": "Preços da aveia sobem na CBoT; ração na UE estável",
    "fonte": "CMB News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdEtjYk9pcHZBczZoVWprUTRKTUlnVmhSNjNNLWN1NmFXRkExZnpVeVpQSTNrV0JRQ1djb0VjUEVQVWpsUDdkMkR1c2RjWWFmZm5oelQyM2ltYk9sV3BleFRZaGNFTmw5ejR0UW15Um00Z1E4MlY3c1cyUzlNT05hV3B0Q3l1OGtURXBVbXNEbXNzV2xtT3lFOUlITHJZX29GVTJpWmZBSFhxQ3VvZmlKZ2U3X2RPX05GUGhj?oc=5",
+   "link": "https://commodity-board.com/precos-da-aveia-sobem-levemente-na-cbot-enquanto-os-valores-para-racao-na-ue-ficam-estaveis",
    "data": "2026-12-29T08:04:02.000Z",
    "tema": "Insumos",
-   "img": "",
-   "resumo": ""
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/45385858-95b2-440c-2686-959d721efc00/og",
+   "resumo": "A aveia é negociada a EUR 0.225/kg EXW na Alemanha e EUR 0.20/kg FCA na Ucrânia, com futuros levemente mais altos, oferta estável e perspectiva de curto prazo moderadamente mais firme.",
+   "prev": 2
   },
   {
    "t": "Brasil — Preço do milho sofre pressão com safra recorde prevista para 2026",
@@ -41,63 +244,33 @@
    "prev": 2
   },
   {
-   "t": "Brasil pode ganhar espaço no mercado global de etanol com avanço do E15 nos EUA",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/nacional/brasil-pode-ganhar-espaco-no-mercado-global-de-etanol-com-avanco-do-e15-nos-eua/",
-   "data": "2026-12-28T23:34:21.000Z",
-   "tema": "Mercado",
-   "resumo": "Estudo da StoneX aponta que o aumento do consumo norte-americano pode reduzir a oferta global do biocombustível",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/12/exportacoes-mundiais-de-etanol.webp",
-   "prev": 2
-  },
-  {
-   "t": "Arroba do boi gordo inicia a semana em movimento de alta; veja cotações",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-inicia-a-semana-em-movimento-de-alta-veja-cotacoes/",
-   "data": "2026-12-28T22:12:15.000Z",
-   "tema": "Boi gordo",
-   "resumo": "Escalas de abate seguem curtas, posicionadas entre cinco e sete dias úteis na média nacional, com oferta restrita de animais terminados",
-   "img": "https://imagens-cdn.canalrural.com.br/2024/10/bPoAGNIg-gado0021.jpg",
-   "prev": 2
-  },
-  {
-   "t": "Ibovespa fecha estável e dólar comercial sobe 0,57%",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/ibovespa-fecha-estavel-e-dolar-comercial-sobe-057/",
-   "data": "2026-12-28T22:07:08.000Z",
-   "tema": "Mercado",
-   "resumo": "Sessão terminou com o principal índice da B3 em 166.996,88 pontos, enquanto o dólar no balcão foi vendido a R$ 5,6796.",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/12/dolar-sobe-e-volta-ao-radar-do-mercado-com-aversao-a-risco-no-exterior.png",
-   "prev": 2
-  },
-  {
-   "t": "Juros futuros sobem com foco em gasolina e repercussão de ataque dos EUA a Cuba",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/juros-futuros-sobem-com-foco-em-gasolina-e-repercussao-de-ataque-dos-eua-a-cuba/",
-   "data": "2026-12-28T21:58:11.000Z",
-   "tema": "Insumos",
-   "resumo": "Taxas tiveram alta modesta ao longo da tarde e ganharam força no fim dos negócios, enquanto o mercado acompanhou o câmbio, o petróleo e a possibilidade de retirada da desoneração sobre a gasolina.",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/12/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina.png",
-   "prev": 2
-  },
-  {
-   "t": "Queda de energia mata centenas de tilápias e causa prejuízo de R$ 400 mil a produtores",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/parana/queda-de-energia-mata-centenas-de-tilapias-e-causa-prejuizo-de-r-400-mil-a-produtores/",
-   "data": "2026-12-28T21:39:09.000Z",
-   "tema": "Mercado",
-   "resumo": "Problemas ocorreram em 23 e 25 de dezembro em Nova Aurora; Ministério Público instaurou inquérito para apurar as falhas da Copel",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/10/WhatsApp-Image-2026-10-03-at-09.41.02-1.jpeg",
-   "prev": 2
-  },
-  {
-   "t": "Soja despenca em Chicago após ameaça de Trump sobre compras da China e derruba preços no Brasil",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-despenca-em-chicago-apos-ameaca-de-trump-sobre-compras-da-china-e-derruba-precos-no-brasil/",
-   "data": "2026-12-28T21:30:57.000Z",
+   "t": "Preço da soja recua a R$ 159,44 em Paranaguá (PR) e trigo sobe no RS",
+   "fonte": "Brasil 61",
+   "link": "https://brasil61.com/n/preco-da-soja-recua-a-r-159-44-em-paranagua-pr-e-trigo-sobe-no-rs-pagr266735",
+   "data": "2026-12-29T00:00:00.000Z",
    "tema": "Grãos",
-   "resumo": "Mercado brasileiro registra baixa nas cotações e poucos negócios após o feriado de Natal; tensões comerciais entre EUA e China pressionam o cenário",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/11/WhatsApp-Image-2026-11-27-at-11.32.45.jpeg",
+   "img": "https://cdn.brasil61.com/1XmHPuqcekNmskyR15sSMuNi?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Demanda sustenta preços da oleaginosa em 2026 mesmo com safra recorde enquanto mercado acompanha fechamento do cereal",
+   "prev": 2
+  },
+  {
+   "t": "Preço do milho cai a R$ 65,88 enquanto café robusta sobe",
+   "fonte": "SiteBarra",
+   "link": "https://sitebarra.com.br/v8/preco-do-milho-cai-a-r-6588-enquanto-cafe-robusta-sobe/",
+   "data": "2026-12-28T23:00:00.000Z",
+   "tema": "Grãos",
+   "img": "https://sitebarra.com.br/wp-content/uploads/2026/12/Preco-do-milho-cai-a-R-6588-enquanto-cafe-robusta.webp",
+   "resumo": "O mercado agrícola brasileiro encerrou esta segunda-feira (28) com variações distintas entre os indicadores acompanhados pelo Centro de Estudos Avançados em Economia Aplicada (Cepea). No balanço anual do setor de grãos divulgado pelo centro de pesquisas, o mercado brasileiro de milho foi marcado…",
+   "prev": 2
+  },
+  {
+   "t": "Preço do boi registra alta; cotação do frango congelado cai em SP",
+   "fonte": "Brasil 61",
+   "link": "https://brasil61.com/n/preco-do-boi-registra-alta-cotacao-do-frango-congelado-cai-em-sp-pagr266737",
+   "data": "2026-12-28T22:00:00.000Z",
+   "tema": "Mercado",
+   "img": "https://cdn.brasil61.com/sWZEJ1vR8SL3rKHxSbNhMKqv?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Cotações das proteínas animais encerram com alta para a arroba bovina e movimentos distintos nas carnes de frango e suína",
    "prev": 2
   },
   {
@@ -111,16 +284,6 @@
    "prev": 2
   },
   {
-   "t": "BNDES aprova R$ 40 milhões para tecnologias que prometem reduzir perdas no campo",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-40-milhoes-para-tecnologias-que-prometem-reduzir-perdas-no-campo/",
-   "data": "2026-12-28T21:21:13.000Z",
-   "tema": "Grãos",
-   "resumo": "Projeto da Indústrias Colombo prevê quatro equipamentos para as culturas de café, amendoim e feijão, com foco na redução de perdas",
-   "img": "https://imagens-cdn.canalrural.com.br/2025/11/edificio_sede_do_bndes250620211187.webp",
-   "prev": 2
-  },
-  {
    "t": "Temor de nova guerra comercial derruba preço da soja em Chicago",
    "fonte": "The AgriBiz",
    "link": "https://www.theagribiz.com/dentro-da-porteira/temor-de-nova-guerra-comercial-derruba-preco-da-soja-em-chicago/",
@@ -131,9 +294,18 @@
    "prev": 2
   },
   {
+   "t": "Com a valorização do boi gordo e dos animais de reposição, o pecuarista precisa",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/videos-curtos/com-a-valorizao-do-boi-gordo-e-dos-animais-de-reposio-o-pecuarista-precisa-_90659",
+   "data": "2026-12-28T20:14:10.000Z",
+   "tema": "Reposição",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Mercado paulista inicia a semana sem alterações nas cotações da arroba do boi gordo",
    "fonte": "Portal DBO",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOTN5NmxMazIwNXFmVUZmbGpDQzdVMmhyNlVDcDBRQVRUYllranpDbEFvTnJVdF94MWw4aXhka2FnQkVENEFCZXE2Unk1NlVVc0M5cEdMWU1semNZNXZ6V3hPdnJoZDlnTUpUNEdzNldnOE5TdmJHdG1RZmdJWGw2cElYeTJXYWhTcWUyTnZnb293eVpGOWFNYXBVZUw1RHpYTXBpbUpzZVhnWW9LaHc?oc=5",
+   "link": "https://portaldbo.com.br/mercado-paulista-inicia-a-semana-sem-alteracoes-nas-cotacoes-da-arroba-do-boi-gordo/",
    "data": "2026-12-28T19:41:21.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -198,15 +370,6 @@
    "resumo": ""
   },
   {
-   "t": "Arroba sobe 24% e milho cai: por que o confinador ainda precisa ter cautela?",
-   "fonte": "CompreRural",
-   "link": "https://www.comprerural.com/arroba-sobe-24-e-milho-cai-por-que-o-confinador-ainda-precisa-ter-cautela/",
-   "data": "2026-12-28T17:07:55.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "PREÇO DO CACAU RECUA 5,87% NA BAHIA EM UM MÊS, APONTA FAEB",
    "fonte": "Pimenta Blog",
    "link": "https://pimenta.blog.br/2026/12/28/preco-do-cacau-recua-587-na-bahia-em-um-mes-aponta-faeb/",
@@ -235,15 +398,6 @@
    "resumo": ""
   },
   {
-   "t": "Bahia cria Câmara Setorial Florestal para fortalecer setor que movimenta quase R$ 2 bilhões",
-   "fonte": "Blog do Valente",
-   "link": "https://blogdovalente.com.br/bahia/2026/12/bahia-cria-camara-setorial-florestal-para-fortalecer-setor-que-movimenta-quase-r-2-bilhoes/",
-   "data": "2026-12-28T15:53:07.000Z",
-   "tema": "Nordeste",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Mapa publica preços mínimos da uva industrial e do suco de uva integral tinto a granel para a safra 2027",
    "fonte": "Governo Federal",
    "link": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-integral-tinto-a-granel-para-a-safra-2027",
@@ -254,13 +408,13 @@
    "prev": 2
   },
   {
-   "t": "Crédito para agropecuária de baixo carbono cresce 600% na Bahia e chega a R$ 217 milhões",
-   "fonte": "Relata Bahia",
-   "link": "https://www.relatabahia.com.br/noticias/bahia-bnb-credito-agropecuaria-baixo-carbono-217-milhoes-2026",
-   "data": "2026-12-28T15:36:00.000Z",
-   "tema": "Nordeste",
-   "img": "https://www.relatabahia.com.br/arquivos_personalizados/gera_foto/metatag_redes_sociais/arquivos_personalizados/uploads/noticias/fotos/credito-para-agropecuaria-de-baixo-carbono-cresce-600-na-bahia-e-chega-a-r-217-milhoes-941a54daf9.jpg?v=3",
-   "resumo": "O financiamento para projetos de agropecu&aacute;ria de baixo carbono na Bahia alcan&ccedil;ou aproximadamente R$ 217 milh&otilde;es entre janeiro e novembro de 2026, segundo...",
+   "t": "Com produção de quase R$ 2 bilhões, setor florestal baiano ganha Câmara Setorial",
+   "fonte": "Itamaraju Notícias",
+   "link": "https://www.ba.gov.br/comunicacao/noticias/2026-12/386790/com-producao-de-quase-r-2-bilhoes-setor-florestal-baiano-ganha-camara",
+   "data": "2026-12-28T15:26:17.000Z",
+   "tema": "Mercado",
+   "img": "https://www.ba.gov.br/comunicacao/sites/site-comunicacao/files/styles/imagem_paginabasica_380_auto/public/2026-12/Nativas-e-eucalipto_mosaico-DivulgacaoABAF.jpg?itok=Nbg8bzJY",
+   "resumo": "Com uma produção avaliada em quase R$ 2 bilhões e ocupando a oitava posição no ranking nacional do valor da produção primária florestal, a Bahia passa a contar com um novo instrumento de articulação e planejamento para o desenvolvimento do setor. Instituída pela Secretaria da Agricultura, Pecuária,",
    "prev": 2
   },
   {
@@ -283,31 +437,11 @@
    "prev": 2
   },
   {
-   "t": "Boi gordo, milho e soja: cotações em alta em 2027? Scot Consultoria",
-   "fonte": "Portal do Agronegócio",
-   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/analise-de-mercado/videos/boi-gordo-milho-e-soja-cotacoes-em-alta-em-2027-scot-consultoria",
-   "data": "2026-12-28T14:52:27.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.portaldoagronegocio.com.br/storage/images/videos/6b3276bfbd4ee.jpg",
-   "resumo": "Empresa de agronegócio, que atua nas áreas de comunicação na web, consultorias, treinamentos e cursos para o Agronegócio, presencial e a distância.",
-   "prev": 2
-  },
-  {
-   "t": "Com produção de quase R$ 2 bilhões, setor florestal baiano ganha Câmara Setorial",
-   "fonte": "ba.gov.br",
-   "link": "https://www.ba.gov.br/comunicacao/noticias/2026-12/386790/com-producao-de-quase-r-2-bilhoes-setor-florestal-baiano-ganha-camara",
-   "data": "2026-12-28T14:34:08.000Z",
-   "tema": "Mercado",
-   "img": "https://www.ba.gov.br/comunicacao/sites/site-comunicacao/files/styles/imagem_paginabasica_380_auto/public/2026-12/Nativas-e-eucalipto_mosaico-DivulgacaoABAF.jpg?itok=Nbg8bzJY",
-   "resumo": "Com uma produção avaliada em quase R$ 2 bilhões e ocupando a oitava posição no ranking nacional do valor da produção primária florestal, a Bahia passa a contar com um novo instrumento de articulação e planejamento para o desenvolvimento do setor. Instituída pela Secretaria da Agricultura, Pecuária,",
-   "prev": 2
-  },
-  {
-   "t": "Com reposição em preços recordes, boi magro garante maior retorno mensal sobre o capital em simulação da Scot",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/analises/boi-scot/433580-com-reposicao-em-precos-recordes-boi-magro-garante-maior-retorno-mensal-sobre-o-capital-em-simulacao-da-scot.html",
+   "t": "Leite do Sertão rende R$ 445,6 milhões e enfrenta desafio do calor",
+   "fonte": "Paraíba Business",
+   "link": "https://paraibabusiness.com.br/leite-do-sertao-rende-r-4456-milhoes-e-enfrenta-desafio-do-calor/",
    "data": "2026-12-28T14:30:00.000Z",
-   "tema": "Reposição",
+   "tema": "Leite",
    "img": "",
    "resumo": ""
   },
@@ -329,26 +463,6 @@
    "tema": "Grãos",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. O risco de novas tensões comerciais entre Washington e Pequim também pesou sobre o milho e o trigo",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/2026-12-28T114756Z_1_LYNXMPEMBR0T1_RTROPTP_4_ARGENTINA-GRAINS-SOYBEANS-1-1200x675.jpg",
-   "prev": 2
-  },
-  {
-   "t": "Arroba do boi gordo fecha semana do Natal a R$ 384 em Campo Grande e Dourados",
-   "fonte": "InfocoMS",
-   "link": "https://www.infocoms.com.br/content/arroba-do-boi-gordo-fecha-semana-do-natal-r-384-em-campo-grande-e-dourados",
-   "data": "2026-12-28T12:50:33.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.infocoms.com.br/sites/default/files/noticias/boi-gordo-ms_0.jpg",
-   "resumo": "",
-   "prev": 2
-  },
-  {
-   "t": "Boi gordo fecha 2026 com ofertas pontuais de R$ 5 a mais por arroba em São Paulo",
-   "fonte": "www.radio96fmns.com.br",
-   "link": "https://www.radio96fmns.com.br/noticia/boi-gordo-fecha-2026-com-ofertas-pontuais-de-r-5-a-mais-por-arroba-em-sao-paulo-kf55943",
-   "data": "2026-12-28T12:49:16.000Z",
-   "tema": "Boi gordo",
-   "img": "https://cdrchsokraluedvsmsic.supabase.co/storage/v1/object/public/sm-conteudos/news2/final/f6415409d132508e333e00b536363bf727a6e52e-site.jpg",
-   "resumo": "O mercado do boi gordo entra na última semana de 2026 com um movimento que chamou atenção dos pecuaristas: frigoríficos de médio porte em São Paulo chegaram a oferecer R$ 5 a mais",
    "prev": 2
   },
   {
@@ -409,25 +523,6 @@
    "prev": 2
   },
   {
-   "t": "Boi gordo entra na última semana de 2026 após ofertas pontuais de até R$ 5 a mais por arroba em SP",
-   "fonte": "CompreRural",
-   "link": "https://www.comprerural.com/boi-gordo-escalas-ultima-semana-2026/",
-   "data": "2026-12-28T10:00:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Altas temperaturas ameaçam elevar custos da pecuária baiana",
-   "fonte": "A TARDE",
-   "link": "https://atarde.com.br/agro/altas-temperaturas-ameacam-elevar-custos-da-pecuaria-baiana-1414061",
-   "data": "2026-12-28T09:45:09.000Z",
-   "tema": "Mercado",
-   "img": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/altas-temperaturas-ameacam-elevar-custos-da-pecuar0141406100202612280645.jpg?xid=7536527",
-   "resumo": "Altas temperaturas e falta de chuva prejudicam pastagens, afetam o desenvolvimento dos bovinos e aumentam os custos dos pecuaristas baianos.",
-   "prev": 2
-  },
-  {
    "t": "Jaru produz mais de 93 mil litros de leite por dia; preço pago ao produtor sobe 31,7% em um ano",
    "fonte": "Portal P1",
    "link": "https://portalp1.com.br/preco-leite-jaru-producao-leiteira-rondonia-2026/",
@@ -448,96 +543,13 @@
    "prev": 2
   },
   {
-   "t": "Boi magro registra alta de até 58% em dezembro; boi gordo, de 25%",
-   "fonte": "SBA1",
-   "link": "https://sba1.com/noticias/noticia/87310/Boi-magro-registra-alta-de-ate-58-em-dezembro-boi-gordo-de-25-",
-   "data": "2026-12-28T07:32:00.000Z",
-   "tema": "Reposição",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preços do milho na Índia estáveis: EUR 1.319/kg FOB",
+   "t": "Preços do milho divergem na Ucrânia e UE, 28 Dec 2026: EUR 0.103/kg FOB",
    "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milho-estaveis-na-india-com-cautela-dos-compradores-industriais",
-   "data": "2026-12-28T05:46:22.000Z",
+   "link": "https://commodity-board.com/precos-do-milho-divergem-com-mercado-fisico-ucraniano-enfraquecido-e-futuros-em-alta",
+   "data": "2026-12-28T08:15:11.000Z",
    "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/c09eb532-0f69-4ac8-33a6-865698b2c100/og",
-   "resumo": "Preços do milho na Índia permanecem estáveis com compradores industriais cautelosos limitando ganhos. Amido de milho orgânico a EUR 1.319/kg FOB; demanda de ração e etanol indica perspectiva levemente mais firme.",
-   "prev": 2
-  },
-  {
-   "t": "Preço do bezerro bate recorde e pode subir em 2027",
-   "fonte": "Seu Crédito Digital",
-   "link": "https://seucreditodigital.com.br/economia/preco-do-bezerro-bate-recorde-pode-subir/",
-   "data": "2026-12-28T03:00:00.000Z",
-   "tema": "Reposição",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Queda do enxofre pode baratear fertilizantes em 2027",
-   "fonte": "Seu Crédito Digital",
-   "link": "https://seucreditodigital.com.br/economia/queda-enxofre-baratear-fertilizantes-2027/",
-   "data": "2026-12-28T01:36:21.000Z",
-   "tema": "Insumos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Subida do preço da soja pressiona produtores de tempeh na Indonésia e reduz as margens",
-   "fonte": "IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaU0tMFpWMUVVNU9QbDRBVzJqUUp2bkNRVHpkNkpfMHZUYzNYeFFtOVFCVmQ4a0pVak9tZGs4TnlidkFXMV9Tb2FuNUFRU1hRcEpMbERYZkI1UUlKOG1jYm5ZTDFjbGwxNS1zT3ZyTTVRbkVvSUhKS3ZnalJGdlZMbzUyYnFPdjk2dGNIY1RST3ZsRXVFNUZZbDg4eVgzalotRVljY2M0VF80ams5M3Y5amFtcm14ZmZzTXJpUW53ejNkWVpvb0pDVVAzellfWlVSbmFsMTBobw?oc=5",
-   "data": "2026-12-28T01:00:00.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preço da soja em 2027 depende de três números que podem anular uma alta em Chicago",
-   "fonte": "CompreRural",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43X2VRR083V2NPUFFBNjNrZ2RBb291dlhvSDZoN3BmY1M3TXhDN3dEWjF4WTVoSWxxeGtPeDgyTzVsbno4UWpwWFlPTHVZUVk2MWQtSUZuQ0V1TXpGekp4Tk9WN1M4dF9zRVhVZ0Rn?oc=5",
-   "data": "2026-12-27T16:12:58.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preço do milho pode cair em 2027? Conab alerta para pressão sobre produtores",
-   "fonte": "Agro Noticia",
-   "link": "https://agronoticia.com.br/noticia/30001/preco-do-milho-pode-cair-em-2027-conab-alerta-para-pressao-sobre-produtores.html",
-   "data": "2026-12-27T12:43:50.000Z",
-   "tema": "Grãos",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Calor no Brasil faz preço da soja disparar na bolsa de Chicago",
-   "fonte": "TV Sim Brasil",
-   "link": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/27/calor-brasil-preco-soja-dispara-bolsa-chicago",
-   "data": "2026-12-27T10:09:38.000Z",
-   "tema": "Grãos",
-   "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2Fa0226e12-61d6-4e7f-8245-c8a50b104820.webp&w=1200&q=75",
-   "resumo": "O calor acima da média no Brasil levou o preço da soja a fechar em US$ 12,98 por bushel em Chicago, maior valor desde outubro.",
-   "prev": 2
-  },
-  {
-   "t": "Retrospectiva 2026: oferta limitada eleva preços do boi gordo",
-   "fonte": "Conexão Safra",
-   "link": "https://conexaosafra.com/retrospectiva/retrospectiva-2026-oferta-limitada-eleva-precos-do-boi-gordo/",
-   "data": "2026-12-27T06:58:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preços do feijão recuam na Grã-Bretanha, 27 dez 2026: EUR 1.12/kg FOB",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-feijao-recuam-na-gra-bretanha-com-recomposicao-dos-estoques-via-importacoes",
-   "data": "2026-12-27T02:00:12.000Z",
-   "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/89027b8e-0df5-4fe6-7e73-834e4e7b4300/og",
-   "resumo": "Feijão britânico a EUR 1.12/kg FOB recua ligeiramente com importações recompondo a oferta restrita; a área doméstica permanece baixa e a logística traz riscos, mantendo perspectivas de curto prazo majoritariamente estáveis.",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/0d6d0eac-1721-4cff-8d4c-3b27a6f84100/og",
+   "resumo": "Milho FOB Odesa a EUR 0.103/kg enfraquece com oferta e logística ucranianas, enquanto os futuros sobem devido aos riscos climáticos no Brasil; perspectiva global de curto prazo ligeiramente mais firme.",
    "prev": 2
   }
  ],

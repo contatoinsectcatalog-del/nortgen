@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T09:28:11.774Z",
+ "atualizado": "2026-12-29T17:56:30.281Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -11,34 +11,34 @@
    "erro": "sem status",
    "recentes": [
     {
-     "v": "1XNfguccp0w",
-     "t": "Chuva retorna em janeiro, mas calor acima da média preocupa cafeicultores | Será Que Chove?",
-     "d": "2026-12-28T23:16:15+00:00"
+     "v": "c8p52AWhzt8",
+     "t": "Plantio da soja entra na reta final, mas segue lento na Bahia",
+     "d": "2026-12-29T17:41:17+00:00"
     },
     {
-     "v": "brPfbCIFsZA",
-     "t": "Filipinas prorrogam suspensão das importações de carne suína até 25 de fevereiro",
-     "d": "2026-12-28T23:14:17+00:00"
+     "v": "NRfFdMX2ko4",
+     "t": "| RN 29/12/2026",
+     "d": "2026-12-29T17:40:47+00:00"
     },
     {
-     "v": "6zHA6s6k0Ys",
-     "t": "Dias com ondas de calor no Brasil sobem de 7 para 52 em três décadas, aponta INPE",
-     "d": "2026-12-28T23:12:28+00:00"
+     "v": "MFgaTOVMZNs",
+     "t": "Crise do crédito rural pode levar produtores a entregar terras aos credores em 2027",
+     "d": "2026-12-29T17:40:20+00:00"
     },
     {
-     "v": "wsEi2YF0osc",
-     "t": "Ataque dos EUA a Cuba amplia tensão geopolítica e preocupa abastecimento de alimentos",
-     "d": "2026-12-28T23:11:19+00:00"
+     "v": "kMWVjXqTWgY",
+     "t": "Cooperativismo do Paraná fatura R$ 250 bilhões e cresce 12% em 2026",
+     "d": "2026-12-29T17:39:29+00:00"
     },
     {
-     "v": "cy8ug10_lcY",
-     "t": "Domingos Neto é cotado para assumir o Ministério da Agricultura no governo Lula",
-     "d": "2026-12-28T23:09:40+00:00"
+     "v": "1FW5ODYzssE",
+     "t": "Crédito presumido da reforma tributária pode afetar preço pago ao produtor",
+     "d": "2026-12-29T17:38:38+00:00"
     },
     {
-     "v": "pmCVsopfL54",
-     "t": "Lula sinaliza deputado Domingos Neto para o Ministério da Agricultura e Pecuária | RN 28/12/2026",
-     "d": "2026-12-28T22:32:52+00:00"
+     "v": "faMdyqU_Uc8",
+     "t": "Crise em Cuba pode ampliar fluxo migratório na América Latina",
+     "d": "2026-12-29T17:37:41+00:00"
     }
    ]
   },
@@ -51,6 +51,11 @@
    "titulo": "",
    "erro": "sem status",
    "recentes": [
+    {
+     "v": "ngPzCwvQwss",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
+     "d": "2026-12-17T14:20:26+00:00"
+    },
     {
      "v": "PlaeNu_EY8g",
      "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 28/12/2026",
@@ -75,11 +80,6 @@
      "v": "Py_Vq95IKio",
      "t": "Íntegra Dia Dia Rural - 28/12/2026",
      "d": "2026-12-28T17:40:03+00:00"
-    },
-    {
-     "v": "jH1Al53A0l8",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 28/12/2026",
-     "d": "2026-12-28T16:41:30+00:00"
     }
    ]
   },
@@ -134,34 +134,34 @@
    "erro": "sem status",
    "recentes": [
     {
-     "v": "tb-K8SIx86E",
-     "t": "Agricultura BR 2ª Edição | 28/12/2026",
-     "d": "2026-12-29T04:46:54+00:00"
+     "v": "7Zm7HSbbX8E",
+     "t": "Agricultura BR 3ª Edição | 29/12/2026",
+     "d": "2026-12-29T16:30:41+00:00"
     },
     {
-     "v": "aPa9gfmndbE",
-     "t": "Calor predomina no Brasil, enquanto temporais atingem áreas do Sul nesta terça-feira | 29/12/2026",
-     "d": "2026-12-29T04:00:20+00:00"
+     "v": "34UzNR0y5G0",
+     "t": "AgriculturaBR 2 | 29/12/2026",
+     "d": "2026-12-29T15:19:00+00:00"
     },
     {
-     "v": "SEtzKYs3mmg",
-     "t": "Canal do Boi News | 28/12/2026",
-     "d": "2026-12-29T03:19:50+00:00"
+     "v": "oGB0rnOcmKg",
+     "t": "Canal do Boi News | 29/12/2026",
+     "d": "2026-12-29T14:51:33+00:00"
     },
     {
-     "v": "PzEwmwV73jQ",
-     "t": "Bom Dia Produtor | 28/12/2026",
-     "d": "2026-12-29T01:00:02+00:00"
+     "v": "P0yULG_K3j0",
+     "t": "Soja com abelhas pode aumentar a produtividade da lavoura",
+     "d": "2026-12-29T14:40:31+00:00"
     },
     {
-     "v": "sam1cc-E9s8",
-     "t": "Mais Pecuária | 28/12/2026",
-     "d": "2026-12-28T22:32:06+00:00"
+     "v": "qS2BWV6CVrs",
+     "t": "Dezembro termina com o mercado do boi gordo estabilizado nas cotações",
+     "d": "2026-12-29T14:36:39+00:00"
     },
     {
-     "v": "j0YUGJE1avQ",
-     "t": "Mudanças no imposto de renda preocupam produtores",
-     "d": "2026-12-28T19:58:57+00:00"
+     "v": "kC2RGiUcW8M",
+     "t": "Bom Dia Produtor | 29/12/2026",
+     "d": "2026-12-29T10:27:42+00:00"
     }
    ]
   }
