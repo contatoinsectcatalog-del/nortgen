@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T17:56:30.281Z",
+ "atualizado": "2026-12-29T23:30:31.706Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -11,14 +11,14 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "NRfFdMX2ko4",
+     "t": "Brasil atinge menor taxa de desemprego, mas agropecuária perde mais de 200 mil vagas | RN 29/12/2026",
+     "d": "2026-12-29T22:34:06+00:00"
+    },
+    {
      "v": "c8p52AWhzt8",
      "t": "Plantio da soja entra na reta final, mas segue lento na Bahia",
      "d": "2026-12-29T17:41:17+00:00"
-    },
-    {
-     "v": "NRfFdMX2ko4",
-     "t": "| RN 29/12/2026",
-     "d": "2026-12-29T17:40:47+00:00"
     },
     {
      "v": "MFgaTOVMZNs",
@@ -52,34 +52,34 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "OYtooW0JbP4",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
+     "d": "2026-12-29T23:28:19+00:00"
+    },
+    {
      "v": "ngPzCwvQwss",
      "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
-     "d": "2026-12-17T14:20:26+00:00"
+     "d": "2026-12-29T20:27:30+00:00"
+    },
+    {
+     "v": "I1LhBRqGiOE",
+     "t": "Rochagem: remineralização do solo pode nutrir lavouras e contribuir para captura de carbono",
+     "d": "2026-12-29T19:30:50+00:00"
+    },
+    {
+     "v": "wzplBjTE5ro",
+     "t": "Queimadas em Santarém: fumaça cancela voos e eleva poluição do ar",
+     "d": "2026-12-29T18:58:24+00:00"
+    },
+    {
+     "v": "kaUnB1XxB2I",
+     "t": "Íntegra Jornal Terraviva 1ª Edição - 29/12/2026",
+     "d": "2026-12-29T18:49:18+00:00"
     },
     {
      "v": "PlaeNu_EY8g",
      "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 28/12/2026",
      "d": "2026-12-29T04:49:09+00:00"
-    },
-    {
-     "v": "X0uSoPHNxug",
-     "t": "Arroz: produção em Sergipe deve alcançar 43 mil toneladas e movimentar R$ 72 milhões",
-     "d": "2026-12-28T19:31:39+00:00"
-    },
-    {
-     "v": "CJa3_okBE6c",
-     "t": "Mato Grosso do Sul: 35 pontos de rodovias seguem interditados ou com restrições após enchentes",
-     "d": "2026-12-28T18:29:09+00:00"
-    },
-    {
-     "v": "bcmly_MNDzA",
-     "t": "Íntegra Jornal Terraviva 1ª Edição - 28/12/2026",
-     "d": "2026-12-28T18:00:28+00:00"
-    },
-    {
-     "v": "Py_Vq95IKio",
-     "t": "Íntegra Dia Dia Rural - 28/12/2026",
-     "d": "2026-12-28T17:40:03+00:00"
     }
    ]
   },
@@ -134,34 +134,34 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "qRjHEwT5MrU",
+     "t": "Mais Pecuária | 29/12/2026",
+     "d": "2026-12-29T23:03:07+00:00"
+    },
+    {
+     "v": "hXlgNGP6fxA",
+     "t": "Agroclima | 29/12/2026",
+     "d": "2026-12-29T19:51:52+00:00"
+    },
+    {
      "v": "7Zm7HSbbX8E",
      "t": "Agricultura BR 3ª Edição | 29/12/2026",
      "d": "2026-12-29T16:30:41+00:00"
     },
     {
+     "v": "ZqasriIBSWU",
+     "t": "2026 encerra com forte valorização para os mercados de reposição e do boi gordo",
+     "d": "2026-12-29T18:49:35+00:00"
+    },
+    {
+     "v": "wJpTfQsjneU",
+     "t": "Banco do Brasil libera apoio financeiro após enchentes em Mato Grosso do Sul",
+     "d": "2026-12-29T18:45:41+00:00"
+    },
+    {
      "v": "34UzNR0y5G0",
      "t": "AgriculturaBR 2 | 29/12/2026",
      "d": "2026-12-29T15:19:00+00:00"
-    },
-    {
-     "v": "oGB0rnOcmKg",
-     "t": "Canal do Boi News | 29/12/2026",
-     "d": "2026-12-29T14:51:33+00:00"
-    },
-    {
-     "v": "P0yULG_K3j0",
-     "t": "Soja com abelhas pode aumentar a produtividade da lavoura",
-     "d": "2026-12-29T14:40:31+00:00"
-    },
-    {
-     "v": "qS2BWV6CVrs",
-     "t": "Dezembro termina com o mercado do boi gordo estabilizado nas cotações",
-     "d": "2026-12-29T14:36:39+00:00"
-    },
-    {
-     "v": "kC2RGiUcW8M",
-     "t": "Bom Dia Produtor | 29/12/2026",
-     "d": "2026-12-29T10:27:42+00:00"
     }
    ]
   }
