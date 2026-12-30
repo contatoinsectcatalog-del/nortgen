@@ -1,12 +1,61 @@
 {
- "atualizado": "2026-12-29T23:30:31.706Z",
+ "atualizado": "2026-12-30T06:11:05.753Z",
  "itens": [
+  {
+   "t": "BBAS3 - Banco Do Brasil - Resultados, Dividendos, Cotação e Indicadores",
+   "fonte": "Investidor10",
+   "link": "https://investidor10.com.br/acoes/bbas3/",
+   "data": "2026-12-30T04:32:19.000Z",
+   "tema": "Mercado",
+   "img": "https://investidor10.com.br/images/logo_share.jpg",
+   "resumo": "Tudo sobre as ações BBAS3 - Banco Do Brasil, resultados, dividendos (Dividend Yield - DY), cotação, indicadores fundamentalistas, balanços, gráficos e muito mais.",
+   "prev": 2
+  },
+  {
+   "t": "Preço do boi e do frango sobem, enquanto suíno cai",
+   "fonte": "Brasil 61",
+   "link": "https://brasil61.com/n/preco-do-boi-e-do-frango-sobem-enquanto-suino-cai-pagr266738",
+   "data": "2026-12-30T01:57:31.000Z",
+   "tema": "Mercado",
+   "img": "https://cdn.brasil61.com/rbuMiWgVC1XPGDtFAZnDRRLK?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Cotações das proteínas animais acompanham pedido do Brasil para acionar Lei de Reciprocidade Econômica contra a União Europeia",
+   "prev": 2
+  },
+  {
+   "t": "BNDES aprova R$ 198,4 milhões para projeto de cacau sustentável na Bahia",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-1984-milhoes-para-projeto-de-cacau-sustentavel-na-bahia/",
+   "data": "2026-12-30T01:17:10.000Z",
+   "tema": "Nordeste",
+   "resumo": "Financiamento com recursos do Fundo Clima será destinado à implantação de 1.000 hectares de sistemas agroflorestais em áreas degradadas no oeste baiano.",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/12/bndes-aprova-r-198-4-milhoes-para-projeto-de-cacau-sustentavel-na-bahia.png",
+   "prev": 2
+  },
+  {
+   "t": "BNDES aprova R$ 40,42 milhões para novos implementos agrícolas",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-4042-milhoes-para-novos-implementos-agricolas/",
+   "data": "2026-12-30T00:56:07.000Z",
+   "tema": "Grãos",
+   "resumo": "Financiamento à Indústrias Colombo contempla quatro plataformas para café, amendoim e feijão no âmbito do programa BNDES Mais Inovação.",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/12/bndes-aprova-r-40-42-milhoes-para-novos-implementos-agricolas.png",
+   "prev": 2
+  },
   {
    "t": "Arroba do boi gordo vai se despedindo de 2026 em alta; veja as cotações",
    "fonte": "Canal Rural",
    "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-vai-se-despedindo-de-2026-em-alta-veja-as-cotacoes/",
    "data": "2026-12-29T22:31:02.000Z",
    "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Reposição no RS: gado geral à média de R$ 4.710 em Caçapava do Sul",
+   "fonte": "Portal DBO",
+   "link": "https://portaldbo.com.br/reposicao-no-rs-gado-geral-a-media-de-r-4-710-em-cacapava-do-sul/",
+   "data": "2026-12-29T21:32:13.000Z",
+   "tema": "Reposição",
    "img": "",
    "resumo": ""
   },
@@ -21,16 +70,6 @@
    "prev": 2
   },
   {
-   "t": "Mapa inclui suco de uva integral tinto na política de preços mínimos",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/mapa-inclui-suco-de-uva-integral-tinto-na-politica-de-precos-minimos/",
-   "data": "2026-12-29T20:25:30.000Z",
-   "tema": "Mercado",
-   "resumo": "Portaria fixa valor de R$ 4,50 por litro para o produto a granel e mantém em R$ 1,80 por quilo o preço mínimo da uva industrial na safra 2027.",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/12/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-para-a-safra-2027.png",
-   "prev": 2
-  },
-  {
    "t": "Arroba do boi encerra 2026 a R$ 395 em Feira de Santana, alta em todo ano foi de 27,4%",
    "fonte": "Grupo Lomes de Comunicação",
    "link": "https://glomes.com.br/arroba-do-boi-encerra-2026-a-r-395-em-feira-de-santana-alta-em-todo-ano-foi-de-274/",
@@ -38,16 +77,6 @@
    "tema": "Boi gordo",
    "img": "https://glomes.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-08.15.50.jpeg",
    "resumo": "O preço da arroba do boi gordo encerra 2026 cotado a R$ 395 em Feira de Santana, segundo o último levantamento semanal",
-   "prev": 2
-  },
-  {
-   "t": "Preço do etanol sobe em 17 estados e no Distrito Federal, aponta ANP",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/preco-do-etanol-sobe-em-17-estados-e-no-distrito-federal-aponta-anp/",
-   "data": "2026-12-29T20:07:10.000Z",
-   "tema": "Mercado",
-   "resumo": "Na média nacional, o valor do etanol hidratado ficou estável em R$ 4,38 por litro na semana de 20 a 26 de dezembro.",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/12/etanol-sobe-em-19-estados-e-perde-competitividade-ante-a-gasolina-em-novembro.png",
    "prev": 2
   },
   {
@@ -63,41 +92,11 @@
   {
    "t": "Bezerro sobe até 40% em 2026: o que esperar dos preços em 2027?",
    "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/bezerro-sobe-ate-40-em-2026-o-que-esperar-dos-precos-em-2027/",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2FuWml3UTBwaUQwdHpNdEZILWo5Zzd5dk1IeFhSdUt2TVhUWnF3bFJ1NHIyRkNPd0NRdDBlT0pzbk1HSHBoeFItY2x0dmQxc0swZ2NKZWpmT0xPWjdFRHpMcFhUX01MN3VhOXlPdVJMWUdrcmVPZDE4ZU1UQS1MOVg3eXBwVG9uYldndEZUTQ?oc=5",
    "data": "2026-12-29T20:00:00.000Z",
    "tema": "Reposição",
    "img": "",
    "resumo": ""
-  },
-  {
-   "t": "Petróleo fecha em queda com foco em tensões geopolíticas",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-com-foco-em-tensoes-geopoliticas/",
-   "data": "2026-12-29T19:51:33.000Z",
-   "tema": "Mercado",
-   "resumo": "WTI recuou 1,20% e Brent caiu 0,92% nesta terça-feira (29), em meio a eventos em Cuba e no Oriente Médio.",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/05/petroleo-sobe-com-impasse-entre-eua-e-ira-e-repercussao-de-cupula-entre-xi-e-tru.png",
-   "prev": 2
-  },
-  {
-   "t": "Contratação de caminhoneiro autônomo pode gerar crédito de R$ 434 a cada R$ 10 mil em frete",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/contratacao-de-caminhoneiro-autonomo-pode-gerar-credito-de-r-434-a-cada-r-10-mil-em-frete/",
-   "data": "2026-12-29T19:28:10.000Z",
-   "tema": "Mercado",
-   "resumo": "Benefício busca evitar que a Reforma Tributária desestimule a contratação desses profissionais",
-   "img": "https://imagens-cdn.canalrural.com.br/wp-content/uploads/fretes-rodoviarios-camara-dos-deputados.jpg",
-   "prev": 2
-  },
-  {
-   "t": "BBAS3 - Banco Do Brasil - Resultados, Dividendos, Cotação e Indicadores",
-   "fonte": "Investidor10",
-   "link": "https://investidor10.com.br/acoes/bbas3/",
-   "data": "2026-12-29T19:26:55.000Z",
-   "tema": "Mercado",
-   "img": "https://investidor10.com.br/images/logo_share.jpg",
-   "resumo": "Tudo sobre as ações BBAS3 - Banco Do Brasil, resultados, dividendos (Dividend Yield - DY), cotação, indicadores fundamentalistas, balanços, gráficos e muito mais.",
-   "prev": 2
   },
   {
    "t": "Exportação de Soja do Brasil Deve Fechar 2026 com Alta de 4,8%; Farelo Avança 11,7%, Diz Anec",
@@ -120,13 +119,14 @@
    "prev": 2
   },
   {
-   "t": "Reposição no RS: gado geral à média de R$ 4.710 em Caçapava do Sul",
-   "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/reposicao-no-rs-gado-geral-a-media-de-r-4-710-em-cacapava-do-sul/",
-   "data": "2026-12-29T17:39:03.000Z",
-   "tema": "Reposição",
-   "img": "",
-   "resumo": ""
+   "t": "Preços do boi gordo firmes em São Paulo",
+   "fonte": "Scot Consultoria",
+   "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61231/precos-do-boi-gordo-firmes-em-sao-paulo.htm",
+   "data": "2026-12-29T18:00:00.000Z",
+   "tema": "Boi gordo",
+   "img": "https://www.scotconsultoria.com.br/bancoImagensUP/1798566656_220615_noticia37.jpg",
+   "resumo": "Os preços permaneceram estáveis para todas as categorias, mas houve relatos pontuais de R$405,00/@ para o boi gordo.",
+   "prev": 2
   },
   {
    "t": "Agricultura familiar baiana alcança R$ 14,5 bilhões em 2025, maior valor da série histórica",
@@ -246,6 +246,16 @@
    "resumo": ""
   },
   {
+   "t": "Custo de produção da soja sobe 0,44% na estimativa para a safra 2027/28 em MT",
+   "fonte": "MT Econômico",
+   "link": "https://matogrossoeconomico.com.br/agronegocio-mato-grosso/custo-de-producao-da-soja-sobe-044-na-estimativa-para-a-safra-2027-28-em-mt/",
+   "data": "2026-12-29T11:03:31.000Z",
+   "tema": "Grãos",
+   "img": "https://matogrossoeconomico.com.br/mtec-og/113913-5a3f18bced21.jpg",
+   "resumo": "Custo Operacional da soja em Mato Grosso foi estimado em R$ 5.750,75 por hectare na projeção para a safra 2027/28, divulgada pelo Imea",
+   "prev": 2
+  },
+  {
    "t": "Soja cai R$ 1 por saca e baixa em Mato Grosso passa de 2%",
    "fonte": "bra1.com.br",
    "link": "https://www.bra1.com.br/agronegocio/id-761434/soja_cai_r_1_por_saca_e_baixa_em_mato_grosso_passa_de_2",
@@ -261,15 +271,6 @@
    "link": "https://www.comprerural.com/boi-gordo-arroba-405-reais-janeiro-2027/",
    "data": "2026-12-29T10:21:10.000Z",
    "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Agropecuária baiana registra alta de 10,2% e supera crescimento da economia estadual",
-   "fonte": "deolhonacidade.net",
-   "link": "https://www.deolhonacidade.net/agropecuaria-baiana-registra-alta-de-10-2-e-supera-crescimento-da-economia-estadual",
-   "data": "2026-12-29T09:55:15.000Z",
-   "tema": "Mercado",
    "img": "",
    "resumo": ""
   },
@@ -362,15 +363,6 @@
    "img": "https://sitebarra.com.br/wp-content/uploads/2026/12/Preco-do-milho-cai-a-R-6588-enquanto-cafe-robusta.webp",
    "resumo": "O mercado agrícola brasileiro encerrou esta segunda-feira (28) com variações distintas entre os indicadores acompanhados pelo Centro de Estudos Avançados em Economia Aplicada (Cepea). No balanço anual do setor de grãos divulgado pelo centro de pesquisas, o mercado brasileiro de milho foi marcado…",
    "prev": 2
-  },
-  {
-   "t": "Arroba do boi gordo inicia a semana em movimento de alta; veja cotações",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-inicia-a-semana-em-movimento-de-alta-veja-cotacoes/",
-   "data": "2026-12-28T22:12:15.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
   },
   {
    "t": "Preço do boi registra alta; cotação do frango congelado cai em SP",
@@ -508,15 +500,6 @@
    "prev": 2
   },
   {
-   "t": "Preço do leite ao produtor cai 5,28% e deve seguir pressionado no início de 2027",
-   "fonte": "RADAR DIGITAL BRASÍLIA",
-   "link": "https://radardigitalbrasilia.com.br/agronegocio/preco-do-leite-ao-produtor-cai-528-e-deve-seguir-pressionado-no-inicio-de-2027/",
-   "data": "2026-12-28T15:09:37.000Z",
-   "tema": "Leite",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Boi gordo sobe a R$ 395,20 por arroba, e chuvas restringem oferta de animais terminados em São Paulo",
    "fonte": "Portal do Agronegócio",
    "link": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/boi-gordo-sobe-a-r-395-20-por-arroba-e-chuvas-restringem-oferta-de-animais-terminados-em-sao-paulo",
@@ -525,6 +508,15 @@
    "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b327330baaac.jpg",
    "resumo": "Mesmo com baixa liquidez na reta final de 2026, arroba registra alta semanal de 0,23%; frigoríficos enfrentam dificuldades para completar escalas de abate, enquanto reposição e carne bovina acumulam valorização em dezembro",
    "prev": 2
+  },
+  {
+   "t": "Soja em Chicago cai mais de 22 pontos com nova tensão entre China e EUA",
+   "fonte": "CompreRural",
+   "link": "https://www.comprerural.com/?p",
+   "data": "2026-12-28T14:30:00.000Z",
+   "tema": "Grãos",
+   "img": "",
+   "resumo": ""
   },
   {
    "t": "Preço da soja cai no Brasil e saca chega a R$ 175,48 no RJ",
@@ -547,18 +539,9 @@
    "prev": 2
   },
   {
-   "t": "Arroba do boi gordo acumula queda de 0,73% em dezembro, aponta Cepea",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-acumula-queda-de-073-em-dezembro-aponta-cepea/",
-   "data": "2026-12-28T12:36:06.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Boi gordo mantém preços firmes na reta final de 2026, e chuvas dificultam oferta de animais terminados em SP",
    "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433577-boi-gordo-mantem-precos-firmes-na-reta-final-de-2026-e-chuvas-dificultam-oferta-de-animais-terminados-em-sp.html",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd3pZZ2JlZFJWcTEyTW12WFpzTmhQSTBySTNkSEFHVDM1MGFyMFRSdS1VVTljejdvMHBjZl9rZkpBeGdGVm8wREdqTWdGelBadG9TNW5WNGlUZGRwNUVraTVpWktQTnBhQl9NZTM0WURUcEw2bFFnd0FmSl9XSC1NcFdMZ1pYV3c3M1lCY2NrX3Nsc3NOQjdBY0t1d3hveGZPWlFucl9nYV9UTENpXzlDdmQwOGoxbHBiU0JLb0lOUVBqemM2SzhYR1lMdENBVjVkTXRnMDFqcE9hS0pKNFRzQ0V0UG9iOXFsS0hWR0thOFQtVmFxRXc0aEh0QVBEd9IBgwJBVV95cUxQbXhQUTN6R2hyRW1ENlhRN0RUUVRpbUUxdWZSdmtBYXRrTXdOR1V3LVhzX0p3SGRuaGhVRTV1MnF1LVp0TlktZzFaekM1RnpsbzJqMlQ5d1Q1eU9tcUxpQ0Nsbmxpd2hSbVotdktBdkppRmZ3VDZCWnY1RHBNaEIyR29xNlQ4Qjg3el84ZDg1S2IyOEpFZ3U4cm1sRURDcmxrY2lnU2dSSTZaTVpqN2dEV2NiMG9QajhlaWNyMzhNWU9qQVJJcUtKQXNlWmxVTlJ0bVRoZ2NEYldQVXRVeXJnS205TW0tdHFfZTRib2dxVWRmYjlRd3Ewcl9wcW5icWYtRWFv?oc=5",
    "data": "2026-12-28T12:19:43.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -573,9 +556,29 @@
    "img": "https://farmnews.com.br/wp-content/uploads/2026/12/modelo-41-1.jpg",
    "resumo": "A curva futura do preço do boi gordo para 2027 se mantém em torno de R$400,0 por arroba para os contratos com vencimento até julho.",
    "prev": 2
+  },
+  {
+   "t": "Preço do boi gordo em dezembro, de 2010 a 2026",
+   "fonte": "Farmnews",
+   "link": "https://www.farmnews.com.br/mercado/preco-do-boi-gordo-em-dezembro-de-2010-a-2026/",
+   "data": "2026-12-28T11:46:42.000Z",
+   "tema": "Boi gordo",
+   "img": "https://www.farmnews.com.br/wp-content/uploads/2026/12/boi-10122026-2.jpg",
+   "resumo": "O preço do boi gordo em dezembro de 2026 ficou praticamente estável frente ao mês anterior, mas voltou a subir forte em relação a 2025.",
+   "prev": 2
+  },
+  {
+   "t": "Boi gordo: frigoríficos reduzem abates na última semana do ano e arroba pode voltar a subir em janeiro",
+   "fonte": "CompreRural",
+   "link": "https://www.comprerural.com/preco-da-arroba-do-boi-gordo-janeiro/",
+   "data": "2026-12-28T10:58:26.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
   }
  ],
  "erros": [
+  "Leite: 429 https://news.google.com/rss/search?q=%22pre%C3%A7o%20do%20leite%22%20produtor%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
   "Compre Rural: 403 https://www.comprerural.com/feed/"
  ]
 }

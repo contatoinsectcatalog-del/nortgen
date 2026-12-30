@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T23:30:31.706Z",
+ "atualizado": "2026-12-30T06:11:05.753Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -9,38 +9,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "NRfFdMX2ko4",
-     "t": "Brasil atinge menor taxa de desemprego, mas agropecuária perde mais de 200 mil vagas | RN 29/12/2026",
-     "d": "2026-12-29T22:34:06+00:00"
-    },
-    {
-     "v": "c8p52AWhzt8",
-     "t": "Plantio da soja entra na reta final, mas segue lento na Bahia",
-     "d": "2026-12-29T17:41:17+00:00"
-    },
-    {
-     "v": "MFgaTOVMZNs",
-     "t": "Crise do crédito rural pode levar produtores a entregar terras aos credores em 2027",
-     "d": "2026-12-29T17:40:20+00:00"
-    },
-    {
-     "v": "kMWVjXqTWgY",
-     "t": "Cooperativismo do Paraná fatura R$ 250 bilhões e cresce 12% em 2026",
-     "d": "2026-12-29T17:39:29+00:00"
-    },
-    {
-     "v": "1FW5ODYzssE",
-     "t": "Crédito presumido da reforma tributária pode afetar preço pago ao produtor",
-     "d": "2026-12-29T17:38:38+00:00"
-    },
-    {
-     "v": "faMdyqU_Uc8",
-     "t": "Crise em Cuba pode ampliar fluxo migratório na América Latina",
-     "d": "2026-12-29T17:37:41+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcmbSgSpK0dQhw3IBaBGo-g"
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -50,38 +19,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "OYtooW0JbP4",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
-     "d": "2026-12-29T23:28:19+00:00"
-    },
-    {
-     "v": "ngPzCwvQwss",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
-     "d": "2026-12-29T20:27:30+00:00"
-    },
-    {
-     "v": "I1LhBRqGiOE",
-     "t": "Rochagem: remineralização do solo pode nutrir lavouras e contribuir para captura de carbono",
-     "d": "2026-12-29T19:30:50+00:00"
-    },
-    {
-     "v": "wzplBjTE5ro",
-     "t": "Queimadas em Santarém: fumaça cancela voos e eleva poluição do ar",
-     "d": "2026-12-29T18:58:24+00:00"
-    },
-    {
-     "v": "kaUnB1XxB2I",
-     "t": "Íntegra Jornal Terraviva 1ª Edição - 29/12/2026",
-     "d": "2026-12-29T18:49:18+00:00"
-    },
-    {
-     "v": "PlaeNu_EY8g",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 28/12/2026",
-     "d": "2026-12-29T04:49:09+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCg7OGZm5onXJ-RDeGW6c7YQ"
   },
   {
    "id": "UCTQ3gFTy-6jTITsWXsYuMnA",
@@ -91,38 +29,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "HTs0Ovfcsvg",
-     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
-     "d": "2026-12-23T04:01:33+00:00"
-    },
-    {
-     "v": "MFgrl0NPnu8",
-     "t": "22/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
-     "d": "2026-12-23T01:47:14+00:00"
-    },
-    {
-     "v": "2oj-u_m5OJQ",
-     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-22T06:02:45+00:00"
-    },
-    {
-     "v": "MG1va91eLo4",
-     "t": "21/12/2026 - MASSA LEILÕES AO VIVO em JOSÉ BONIFÁCIO/SP | LEILÃO DE GADO",
-     "d": "2026-12-22T01:46:33+00:00"
-    },
-    {
-     "v": "U3-slzQv0LI",
-     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-20T06:50:40+00:00"
-    },
-    {
-     "v": "lx56FgWXmKw",
-     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
-     "d": "2026-12-19T01:39:00+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCTQ3gFTy-6jTITsWXsYuMnA"
   },
   {
    "id": "UCumKvcgpO2MCQ45pi-fXf_g",
@@ -132,38 +39,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "qRjHEwT5MrU",
-     "t": "Mais Pecuária | 29/12/2026",
-     "d": "2026-12-29T23:03:07+00:00"
-    },
-    {
-     "v": "hXlgNGP6fxA",
-     "t": "Agroclima | 29/12/2026",
-     "d": "2026-12-29T19:51:52+00:00"
-    },
-    {
-     "v": "7Zm7HSbbX8E",
-     "t": "Agricultura BR 3ª Edição | 29/12/2026",
-     "d": "2026-12-29T16:30:41+00:00"
-    },
-    {
-     "v": "ZqasriIBSWU",
-     "t": "2026 encerra com forte valorização para os mercados de reposição e do boi gordo",
-     "d": "2026-12-29T18:49:35+00:00"
-    },
-    {
-     "v": "wJpTfQsjneU",
-     "t": "Banco do Brasil libera apoio financeiro após enchentes em Mato Grosso do Sul",
-     "d": "2026-12-29T18:45:41+00:00"
-    },
-    {
-     "v": "34UzNR0y5G0",
-     "t": "AgriculturaBR 2 | 29/12/2026",
-     "d": "2026-12-29T15:19:00+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCumKvcgpO2MCQ45pi-fXf_g"
   }
  ]
 }
