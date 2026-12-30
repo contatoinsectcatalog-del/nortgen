@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T06:11:05.753Z",
+ "atualizado": "2026-12-30T14:12:26.044Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -9,7 +9,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcmbSgSpK0dQhw3IBaBGo-g"
+   "recentes": [
+    {
+     "v": "UCTdUD0kPbo",
+     "t": "Chuva retorna em janeiro, mas calor intenso preocupa produtores na Bahia | Será Que Chove?",
+     "d": "2026-12-29T23:33:21+00:00"
+    },
+    {
+     "v": "hjNW-dA3ey4",
+     "t": "Safra brasileira de soja é estimada em 176,7 milhões de toneladas, diz AgResource",
+     "d": "2026-12-29T23:31:40+00:00"
+    },
+    {
+     "v": "gCxBrZn5qAk",
+     "t": "Falta de chuva prejudica áreas de soja já semeadas no Pará",
+     "d": "2026-12-29T23:26:40+00:00"
+    },
+    {
+     "v": "41C-bjELpts",
+     "t": "Estiagem em Santarém eleva poluição do ar e impede início do plantio da soja",
+     "d": "2026-12-29T23:25:32+00:00"
+    },
+    {
+     "v": "K_LNxvA8I98",
+     "t": "Cheia do rio Ivinhema deixa 500 famílias sem energia em Mato Grosso do Sul",
+     "d": "2026-12-29T23:24:26+00:00"
+    },
+    {
+     "v": "Y-AudzoJabk",
+     "t": "Lavouras de verão têm bom potencial no RS, apesar de El Niño e baixo investimento",
+     "d": "2026-12-29T23:23:22+00:00"
+    }
+   ]
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -19,7 +50,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCg7OGZm5onXJ-RDeGW6c7YQ"
+   "recentes": [
+    {
+     "v": "OYtooW0JbP4",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
+     "d": "2026-12-29T23:28:19+00:00"
+    },
+    {
+     "v": "ngPzCwvQwss",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
+     "d": "2026-12-29T20:27:30+00:00"
+    },
+    {
+     "v": "I1LhBRqGiOE",
+     "t": "Rochagem: remineralização do solo pode nutrir lavouras e contribuir para captura de carbono",
+     "d": "2026-12-29T19:30:50+00:00"
+    },
+    {
+     "v": "wzplBjTE5ro",
+     "t": "Queimadas em Santarém: fumaça cancela voos e eleva poluição do ar",
+     "d": "2026-12-29T18:58:24+00:00"
+    },
+    {
+     "v": "kaUnB1XxB2I",
+     "t": "Íntegra Jornal Terraviva 1ª Edição - 29/12/2026",
+     "d": "2026-12-29T18:49:18+00:00"
+    },
+    {
+     "v": "PlaeNu_EY8g",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 28/12/2026",
+     "d": "2026-12-29T04:49:09+00:00"
+    }
+   ]
   },
   {
    "id": "UCTQ3gFTy-6jTITsWXsYuMnA",
@@ -29,7 +91,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCTQ3gFTy-6jTITsWXsYuMnA"
+   "recentes": [
+    {
+     "v": "HTs0Ovfcsvg",
+     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
+     "d": "2026-12-23T04:01:33+00:00"
+    },
+    {
+     "v": "MFgrl0NPnu8",
+     "t": "22/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
+     "d": "2026-12-23T01:47:14+00:00"
+    },
+    {
+     "v": "2oj-u_m5OJQ",
+     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-22T06:02:45+00:00"
+    },
+    {
+     "v": "MG1va91eLo4",
+     "t": "21/12/2026 - MASSA LEILÕES AO VIVO em JOSÉ BONIFÁCIO/SP | LEILÃO DE GADO",
+     "d": "2026-12-22T01:46:33+00:00"
+    },
+    {
+     "v": "U3-slzQv0LI",
+     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-20T06:50:40+00:00"
+    },
+    {
+     "v": "lx56FgWXmKw",
+     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
+     "d": "2026-12-19T01:39:00+00:00"
+    }
+   ]
   },
   {
    "id": "UCumKvcgpO2MCQ45pi-fXf_g",
@@ -39,7 +132,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCumKvcgpO2MCQ45pi-fXf_g"
+   "recentes": [
+    {
+     "v": "ui_JaTuLGuA",
+     "t": "Bom Dia Produtor | 30/12/2026",
+     "d": "2026-12-30T12:35:34+00:00"
+    },
+    {
+     "v": "p3FdFPXI9sg",
+     "t": "Bom Dia Produtor | 30/12/2026",
+     "d": "2026-12-30T10:27:41+00:00"
+    },
+    {
+     "v": "7Zm7HSbbX8E",
+     "t": "Agricultura BR 3ª Edição | 29/12/2026",
+     "d": "2026-12-30T07:32:48+00:00"
+    },
+    {
+     "v": "34UzNR0y5G0",
+     "t": "AgriculturaBR 2 | 29/12/2026",
+     "d": "2026-12-30T04:34:59+00:00"
+    },
+    {
+     "v": "KuFEvoVJXl0",
+     "t": "Ciclone e frente fria colocam Região Sul em alerta para temporais nesta quarta-feira | 30/12/2026",
+     "d": "2026-12-30T04:00:03+00:00"
+    },
+    {
+     "v": "oGB0rnOcmKg",
+     "t": "Canal do Boi News | 29/12/2026",
+     "d": "2026-12-30T03:21:44+00:00"
+    }
+   ]
   }
  ]
 }
