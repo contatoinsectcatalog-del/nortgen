@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T14:12:26.044Z",
+ "atualizado": "2026-12-30T20:45:50.546Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -11,34 +11,34 @@
    "erro": "sem status",
    "recentes": [
     {
-     "v": "UCTdUD0kPbo",
-     "t": "Chuva retorna em janeiro, mas calor intenso preocupa produtores na Bahia | Será Que Chove?",
-     "d": "2026-12-29T23:33:21+00:00"
+     "v": "aAyFe3m71Sk",
+     "t": "Crédito rural: quando o financiamento deixa de ser solução e vira armadilha| M&C – 01/01/2027",
+     "d": "2026-12-30T19:27:50+00:00"
     },
     {
-     "v": "hjNW-dA3ey4",
-     "t": "Safra brasileira de soja é estimada em 176,7 milhões de toneladas, diz AgResource",
-     "d": "2026-12-29T23:31:40+00:00"
+     "v": "sOEzwnZIdm0",
+     "t": "Clima Campo: acompanhe a previsão do tempo",
+     "d": "2026-12-30T19:14:32+00:00"
     },
     {
-     "v": "gCxBrZn5qAk",
-     "t": "Falta de chuva prejudica áreas de soja já semeadas no Pará",
-     "d": "2026-12-29T23:26:40+00:00"
+     "v": "zUmuGCC9X4E",
+     "t": "Frente fria avança e provoca temporais em parte do país",
+     "d": "2026-12-30T17:06:02+00:00"
     },
     {
-     "v": "41C-bjELpts",
-     "t": "Estiagem em Santarém eleva poluição do ar e impede início do plantio da soja",
-     "d": "2026-12-29T23:25:32+00:00"
+     "v": "6kq-EAYUcpA",
+     "t": "Fertilizantes de menor pegada de carbono ganham espaço na produção de soja",
+     "d": "2026-12-30T17:05:01+00:00"
     },
     {
-     "v": "K_LNxvA8I98",
-     "t": "Cheia do rio Ivinhema deixa 500 famílias sem energia em Mato Grosso do Sul",
-     "d": "2026-12-29T23:24:26+00:00"
+     "v": "ocMYAQE_inI",
+     "t": "Fetaep busca ampliar apoio à agricultura familiar do Paraná em 2027",
+     "d": "2026-12-30T17:03:42+00:00"
     },
     {
-     "v": "Y-AudzoJabk",
-     "t": "Lavouras de verão têm bom potencial no RS, apesar de El Niño e baixo investimento",
-     "d": "2026-12-29T23:23:22+00:00"
+     "v": "5duKY6nUEP8",
+     "t": "Soja em 2027: preços, demanda e desafios para o produtor",
+     "d": "2026-12-30T17:02:37+00:00"
     }
    ]
   },
@@ -52,6 +52,26 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "cUfheJVVzo0",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 30/12/2026",
+     "d": "2026-12-17T14:25:15+00:00"
+    },
+    {
+     "v": "ffw8XWePdKc",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 08/01/2027",
+     "d": "2026-12-30T15:39:58+00:00"
+    },
+    {
+     "v": "o40oqWNcS9Y",
+     "t": "LIVE 04/01/2027",
+     "d": "2026-12-30T15:38:36+00:00"
+    },
+    {
+     "v": "Fu3uMD4Vxas",
+     "t": "LIVE 03/02/2027",
+     "d": "2026-12-30T15:37:22+00:00"
+    },
+    {
      "v": "OYtooW0JbP4",
      "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
      "d": "2026-12-29T23:28:19+00:00"
@@ -60,26 +80,6 @@
      "v": "ngPzCwvQwss",
      "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
      "d": "2026-12-29T20:27:30+00:00"
-    },
-    {
-     "v": "I1LhBRqGiOE",
-     "t": "Rochagem: remineralização do solo pode nutrir lavouras e contribuir para captura de carbono",
-     "d": "2026-12-29T19:30:50+00:00"
-    },
-    {
-     "v": "wzplBjTE5ro",
-     "t": "Queimadas em Santarém: fumaça cancela voos e eleva poluição do ar",
-     "d": "2026-12-29T18:58:24+00:00"
-    },
-    {
-     "v": "kaUnB1XxB2I",
-     "t": "Íntegra Jornal Terraviva 1ª Edição - 29/12/2026",
-     "d": "2026-12-29T18:49:18+00:00"
-    },
-    {
-     "v": "PlaeNu_EY8g",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 28/12/2026",
-     "d": "2026-12-29T04:49:09+00:00"
     }
    ]
   },
@@ -134,34 +134,34 @@
    "erro": "sem status",
    "recentes": [
     {
-     "v": "ui_JaTuLGuA",
-     "t": "Bom Dia Produtor | 30/12/2026",
-     "d": "2026-12-30T12:35:34+00:00"
+     "v": "59LP3d58F24",
+     "t": "Mais Pecuária | 30/12/2026",
+     "d": "2026-12-30T19:48:45+00:00"
     },
     {
-     "v": "p3FdFPXI9sg",
-     "t": "Bom Dia Produtor | 30/12/2026",
-     "d": "2026-12-30T10:27:41+00:00"
+     "v": "Pz7-GDs-A8g",
+     "t": "Agroclima | 30/12/2026",
+     "d": "2026-12-30T19:50:32+00:00"
     },
     {
-     "v": "7Zm7HSbbX8E",
-     "t": "Agricultura BR 3ª Edição | 29/12/2026",
-     "d": "2026-12-30T07:32:48+00:00"
+     "v": "FLoQJc7lNaQ",
+     "t": "Agricultura BR 3ª Edição | 30/12/2026",
+     "d": "2026-12-30T16:25:57+00:00"
     },
     {
-     "v": "34UzNR0y5G0",
-     "t": "AgriculturaBR 2 | 29/12/2026",
-     "d": "2026-12-30T04:34:59+00:00"
+     "v": "p4VNGplYBb8",
+     "t": "IRGA monitora El Niño e alerta produtores de arroz",
+     "d": "2026-12-30T18:06:03+00:00"
     },
     {
-     "v": "KuFEvoVJXl0",
-     "t": "Ciclone e frente fria colocam Região Sul em alerta para temporais nesta quarta-feira | 30/12/2026",
-     "d": "2026-12-30T04:00:03+00:00"
+     "v": "PWmGwoCJyww",
+     "t": "Governo de MS lança aplicativo para indicar melhores rotas e alertar sobre estragos nas rodovias",
+     "d": "2026-12-30T18:01:33+00:00"
     },
     {
-     "v": "oGB0rnOcmKg",
-     "t": "Canal do Boi News | 29/12/2026",
-     "d": "2026-12-30T03:21:44+00:00"
+     "v": "beF7dWSwCdg",
+     "t": "AgriculturaBR 2 | 30/12/2026",
+     "d": "2026-12-30T15:20:06+00:00"
     }
    ]
   }
