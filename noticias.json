@@ -1,6 +1,45 @@
 {
- "atualizado": "2026-12-31T12:14:40.298Z",
+ "atualizado": "2026-12-31T19:50:58.708Z",
  "itens": [
+  {
+   "t": "Uva industrial terá preço mínimo de R$ 1,80 em 2027",
+   "fonte": "Jornal de Beltrão",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEZ2SDNJYUkwMG1kZnIteG1Oa045anBSWEJhVUVKOXZveW9Jc2tNNk1nTTludDlxYUhCS3hNdzlNQnZFUTFOVExsMWs1LVVGbEZ3aTgyUXNYdmpTUVFmQ0RMbjZUVU5raGp1RWlMZ2pVcmtheTVtLVZCRVBOczgtblcweGVoUU5PdWhzanI3TnY?oc=5",
+   "data": "2026-12-31T16:07:03.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Preço da soja sobe no Paraná",
+   "fonte": "Conexão Itajubá",
+   "link": "https://brasil61.com/n/preco-da-soja-sobe-no-parana-pagr266741",
+   "data": "2026-12-31T16:03:37.000Z",
+   "tema": "Grãos",
+   "img": "https://cdn.brasil61.com/44nAJvgdk5sdDEDQBjZrP61C?width=1200&height=630&format=webp&quality=85",
+   "resumo": "Portaria reconhece certificadoras de produção sustentável e orgânica para crédito rural enquanto mercado acompanha fechamento da soja e do trigo",
+   "prev": 2
+  },
+  {
+   "t": "Brasil abre mercados na Argélia, Namíbia, Gabão e Costa Rica",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/economia/brasil-abre-mercados-na-argelia-namibia-gabao-e-costa-rica/",
+   "data": "2026-12-31T15:39:55.000Z",
+   "tema": "Mercado",
+   "resumo": "Novas autorizações envolvem feno, malte de cevada, ovos férteis, pintos de um dia e uvas frescas, segundo Mapa e MRE.",
+   "img": "https://imagens-cdn.canalrural.com.br/2026/11/anea-diz-que-exportacao-de-algodao-ainda-esta-distante-da-meta-da-safra-2026-27.png",
+   "prev": 2
+  },
+  {
+   "t": "Soja sobe na bolsa de Chicago após compras chinesas",
+   "fonte": "Globo Rural",
+   "link": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-sobe-na-bolsa-de-chicago-apos-compras-chinesas.ghtml",
+   "data": "2026-12-31T14:53:16.000Z",
+   "tema": "Grãos",
+   "img": "https://s2-globorural.glbimg.com/vs0fBCDTIcRvniraUCJ11ethKQY=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/u/m/BUq90DR8uRJ2RBBxcrpg/whatsapp-image-2026-10-14-at-16.01.55.jpeg",
+   "resumo": "Oleaginosa acumula alta de cerca de 20,7% em 2027",
+   "prev": 2
+  },
   {
    "t": "Preço do boi gordo, bezerro, milho e soja em 2026",
    "fonte": "Farmnews",
@@ -12,16 +51,6 @@
    "prev": 2
   },
   {
-   "t": "Aumento na produção de ovos deve manter cotação baixa em 2027",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/aves-e-suinos/aumento-na-producao-de-ovos-deve-manter-cotacao-baixa-em-2027/",
-   "data": "2026-12-31T11:30:00.000Z",
-   "tema": "Mercado",
-   "resumo": "Segundo estimativas do Cepea, o volume pode ser 2,6% maior que o de 2026, alcançando 4,26 bilhões de dúzias",
-   "img": "https://imagens-cdn.canalrural.com.br/2025/07/producao-ovos-industria.jpg",
-   "prev": 2
-  },
-  {
    "t": "Leite/Cepea: preço do leite ao produtor cai em novembro e chega a R$ 2,4915/litro",
    "fonte": "MilkPoint",
    "link": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/leitecepea-preco-do-leite-ao-produtor-cai-em-novembro-e-chega-a-r-24915litro-243449/",
@@ -29,16 +58,6 @@
    "tema": "Leite",
    "img": "https://www.milkpoint.com.br/img/artigo/128298/?w=1200&h=630&cf=1&vs=31122026075413",
    "resumo": "O preço do leite ao produtor caiu em novembro frente ao de outubro. Segundo o Cepea, trata-se do terceiro mês consecutivo de baixa.",
-   "prev": 2
-  },
-  {
-   "t": "Preço da carne suína pode se recuperar em 2027, aponta Cepea",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/aves-e-suinos/preco-da-carne-suina-pode-se-recuperar-em-2027-aponta-cepea/",
-   "data": "2026-12-31T10:31:00.000Z",
-   "tema": "Mercado",
-   "resumo": "Após um ano de baixa rentabilidade, setor aposta na competitividade da carne suína e nas exportações",
-   "img": "https://imagens-cdn.canalrural.com.br/2025/04/ham-3130701_1280.jpg",
    "prev": 2
   },
   {
@@ -82,21 +101,20 @@
    "prev": 2
   },
   {
-   "t": "Preço da soja sobe no Paraná",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/preco-da-soja-sobe-no-parana-pagr266741",
-   "data": "2026-12-31T00:30:00.000Z",
-   "tema": "Grãos",
-   "img": "https://cdn.brasil61.com/44nAJvgdk5sdDEDQBjZrP61C?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Portaria reconhece certificadoras de produção sustentável e orgânica para crédito rural enquanto mercado acompanha fechamento da soja e do trigo",
-   "prev": 2
-  },
-  {
    "t": "Arroba do boi gordo volta a registrar média de R$ 400; confira as cotações",
    "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-volta-a-registrar-media-de-r-400-confira-as-cotacoes/",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM1Q3WEFUbUtCOUN6MFdfTUhIakNHbTV1WGRQV1lHaDVNQkRnU09GZ1lTcWpEWkc1ZC1tY2VsTWZGSjdOQ1pfbF9DeUd1eU8wejJpREllVFZPd0pEZDFZX0tDcHEyMTdyNWRNcWJRZlB4czRiVzRWWU91empNVThIT3AyeDh5MFQzUTUwaTJiQTU1VlRfZWFEUi1sZmQ1eUhlTlBxSkVzd3NTaF9XanZXaFNR?oc=5",
    "data": "2026-12-30T22:53:04.000Z",
    "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Preço do boi e do frango sobem, e suíno varia no país",
+   "fonte": "Brasil 61",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVR0dk1FNGItNEttcDdvbDNsYzhBUHJIRTB3Qlp5R0puOEt2dzBHU09LYTM3RVJoOTFVLXhhd1VHYlZtSTFJc1VRTnJQdDc2MXZ1ZDdkOFpvYmZYTU5TZjZhMGtkVFFKTlMxcU9XMFVkVW5QQ3kwbHFSWEJUWjNMbFVtaUJRMzNfOF95WFhlb9IBlAFBVV95cUxOcWZ4akFkcWdueUFUSWpkMzZSMm11MmdUWmRxU184NmpIWXExeHNWaDd1QzlNYW84OHB3UFhMS1JFU1NHc2ozRWFiZ1B2UmpCeWR3eXd3V1dldnNQdWpOcGNKMzhSNEtfMFd4MEpUd1dTWVNvRkgzaEM5b0NmYlJxQTRvNkVkMVA4Nk1MZ3VvX1ZqZXZ1?oc=5",
+   "data": "2026-12-30T22:24:00.000Z",
+   "tema": "Mercado",
    "img": "",
    "resumo": ""
   },
@@ -161,18 +179,9 @@
    "prev": 2
   },
   {
-   "t": "Trabalhadores de frigoríficos do Uruguai anunciam nova greve após abates recuarem 38% na semana do Natal",
-   "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433707-trabalhadores-de-frigorificos-do-uruguai-anunciam-nova-greve-apos-abates-recuarem-38-na-semana-do-natal.html",
-   "data": "2026-12-30T17:28:34.000Z",
-   "tema": "Mercado",
-   "img": "",
-   "resumo": ""
-  },
-  {
    "t": "Preço do leite ao produtor cai pelo terceiro mês seguido e fecha novembro a R$ 2,49",
    "fonte": "Minuto Rural",
-   "link": "https://www.minutorural.com.br/noticia/22747/preco-do-leite-ao-produtor-cai-pelo-terceiro-mes-seguido-e-fecha-novembro-a-r-2-49",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnZFRGlPaXFFTHFLNWNBRHJKd18xX3pNYmJwMzdzUXZxdXhuS0d0T3N3dmRpZVJfY0lLV09VcFNZR2t3UnpMT1ktNHVlWVp2RFFvdHBBNHpoZlFZWndQdWJtVnpwdTVla3IzWkhHM0ZDN0VuWVlMZERKR09jLVJ4R2hPbk9GQzdFdFpMR210ZEV6NExTOXRlUFowU2NKbVZoUVM5cWZDZXBhYmxMNHRUai0wYzJFcXo5QUpYOE96ZDVLbFQtS3c?oc=5",
    "data": "2026-12-30T17:17:31.000Z",
    "tema": "Leite",
    "img": "",
@@ -206,11 +215,20 @@
    "resumo": ""
   },
   {
-   "t": "Arroba do boi gordo avança em SP nos último do ano, aponta Cepea",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-avanca-em-sp-nos-ultimo-do-ano-aponta-cepea/",
-   "data": "2026-12-30T13:08:42.000Z",
-   "tema": "Boi gordo",
+   "t": "Genética bovina: Alta supera 9 milhões de doses de sêmen comercializadas em 2026",
+   "fonte": "Minuto Rural",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGdIQU4zQ3l1ZzBFb256WlpPRDBOaVBjUVFrbHQ1VlBibG5kMU4tM1JjMDhPVms4Z1JQcS1PbXhCUDljVnFfRENCaVBBWHdYbFR5dW1wN0d4Mk1aXzRkc0tJXzA2WEJFU2tSWkdWdENicW9UQXFqN2c4LTFqZWRBZDZGbGhBMHhDLUhNT0ZTaVVacTNNazBEcXFmOVdDN1lRc1ZScGxTeUVlTXhSUWxXRXIwaTNFTGxfa25BOTZTQ19vdw?oc=5",
+   "data": "2026-12-30T14:51:05.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Milho encerra 2026 com preços entre R$ 41 e R$ 70 no Brasil, demanda enfraquecida e recuo em Chicago",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOEhBNElpNW04TzU5R0s2UHNvalByMldpUXY4eURNYjE2VzVmc2FQTG1KSzB5LVN0aW1oYzYtSUtLcW50UXRwcDE2enV2elp0ZW81ZmtEbXBOOGFyeWRXNDNsTERtWkJ0Sm4wQ3pYUW5XcTRRX1BBSmRuU3AteGVkdFpLYlJOQlp6Mm1BX0hDQWMySERILWtucTJrQmx2WWJqTURWcjAwUlhOZklxVmpzXy1VaFhHM2U3TkV2ZklnMlRJQS01QW5xVjFXODVQQWN3c1FyaF84X2FSeVlMZDNZUTNGQlVFRFBYNlRwVFZSSjlhZUQwQjNIUmdYTmp4QkhI?oc=5",
+   "data": "2026-12-30T14:20:00.000Z",
+   "tema": "Grãos",
    "img": "",
    "resumo": ""
   },
@@ -224,10 +242,28 @@
    "resumo": ""
   },
   {
+   "t": "Arroba do boi gordo avança em SP nos último do ano, aponta Cepea",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-avanca-em-sp-nos-ultimo-do-ano-aponta-cepea/",
+   "data": "2026-12-30T13:08:42.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Boi gordo segue firme e carne bovina sobe 2,3% na semana",
    "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/boi-gordo-segue-firme-e-carne-bovina-sobe-23-na-semana/",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzJwRVdld0dNLU45a0JVOEpSNUpteWp5NU1XMjNUNXZId0dDN20ydllvaEFfLTJ4MWJXQ1B3V09QblR6ak5qakJDX2dIbXUtQmZhR290WjU5MXJRVFN1V1RDTnhYRTBwTHNTYUxQRkZjMlA0a1NjZzZESXNJa2ttYzg3SWJPVTA?oc=5",
    "data": "2026-12-30T12:58:02.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
+   "t": "Boi gordo chega a R$ 390 em MS e frigoríficos apoiam reação contra restrições europeias",
+   "fonte": "Midiamax",
+   "link": "https://midiamax.com.br/cotidiano/economia/2026/boi-gordo-chega-r-390-ms-frigorificos-apoiam-reacao-contra-embargo-europeu/",
+   "data": "2026-12-30T12:12:00.000Z",
    "tema": "Boi gordo",
    "img": "",
    "resumo": ""
@@ -245,7 +281,7 @@
   {
    "t": "Boi China sobe a R$ 405/@ no Paraná e preço do boi gordo avança em cinco estados",
    "fonte": "CompreRural",
-   "link": "https://www.comprerural.com/boi-china-405-arroba-boi-gordo-cotacoes-30-dezembro-2026/",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUW5yM01Uc3FWVUZlODBIYjBfUTJWemdFV09rWWJ6SlNIMzBkQ3NVdWNjb3AzRVRDSXVXRGNPZjBQVHljV0xpZV90X05GbllvVHlSZmFUd0pOSzdzRm9lWWlvSkNNY0lnVkRCSU4wS0ViQm5ySS1ndURMTlFwWTVNSXYtbDJIQUFyRTg4dzhR?oc=5",
    "data": "2026-12-30T10:17:52.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -262,6 +298,15 @@
    "prev": 2
   },
   {
+   "t": "Leite/Cepea: Produção deve crescer menos; recuperação do preço depende da demanda",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVhWekJuQ3NNenFTa2Ftd0lwZ1JWNHBMUXdkOHNSRkotLUszUXVIMi14ZHNwZzhJemtSUUViYjlRUE1FV2daM0pGalFnVEUteHJKYU5nbkhWQTB0a3dZR19jQ3pHWjhhdElZc2lEOUxONGlOeGpGU2dKRXZqck5aRHNlWUVNX043RkVUb2xwZng4eDZrbFpzVGxNQ1YybVJ3QnJyZ3JhU2xtdE1hXzBfS1laSzVWMHFKb0g4T2hlbWxRM0VacklEM2FnTEhCLTVZMlVsTTBRaHc0ZkHSAeABQVVfeXFMTjQ4WDhGQTBFeHpiY25Ua25jUkdxa2s5TlhNd0JwcXNaS2hJV1YxS1F3MEFmcjZ0Wl92aGMwbF9aT2ZzajJxb0hUemUxWFFlRXVfNDlkZUJsWmY3alRiSnFHa1Y2LVVQX0R4XzRXVFJSbVlncU1XMmtOSmFFQ3ZYcnJONUo5SUFuLTFGM29yaGhaZHVhaHNWRW15YkI3VF9xWnFmdktzRFN4M3hTX2FYNjlGeTRhZ1pqd3g4RXdfSFlSVW9vc1NvdlFEYVVuU284alVUOEVhdG51QTFSSFJWN0M?oc=5",
+   "data": "2026-12-30T09:45:56.000Z",
+   "tema": "Leite",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Preço do boi e do frango sobem, enquanto suíno cai",
    "fonte": "Brasil 61",
    "link": "https://brasil61.com/n/preco-do-boi-e-do-frango-sobem-enquanto-suino-cai-pagr266738",
@@ -272,9 +317,18 @@
    "prev": 2
   },
   {
+   "t": "Arroba do boi gordo vai se despedindo de 2026 em alta; veja as cotações",
+   "fonte": "Canal Rural",
+   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-vai-se-despedindo-de-2026-em-alta-veja-as-cotacoes/",
+   "data": "2026-12-29T22:31:02.000Z",
+   "tema": "Boi gordo",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Reposição no RS: gado geral à média de R$ 4.710 em Caçapava do Sul",
    "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/reposicao-no-rs-gado-geral-a-media-de-r-4-710-em-cacapava-do-sul/",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTlSX29MY1lRYVhpZmh4TGxIY0FjdEZ6VEdFNXF0TjhQejBRbDYwVWJXQ3lxSXJodHJjcWpXT0RxRGlfTlRhaGhiSUtZZUVoRmtBU212Tk1ZSUdTdzFLbEpuZDRlamk5Tml6NzZtSVdlREt5OTV6VkZ3Q2dYVGFnQi1XVk1IRl9LaFBWSWRVUk11Tkth?oc=5",
    "data": "2026-12-29T21:32:13.000Z",
    "tema": "Reposição",
    "img": "",
@@ -290,6 +344,16 @@
    "resumo": ""
   },
   {
+   "t": "Com produção de quase R$ 2 bilhões, setor florestal baiano ganha Câmara Setorial",
+   "fonte": "Jornal O candeeiro",
+   "link": "https://www.jornalocandeeiro.com.br/noticia-55844-comproducaodequaser2bilhoessetorflorestalbaianoganhacamarasetorial",
+   "data": "2026-12-29T19:20:52.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": "Com uma produção avaliada em quase R$ 2 bilhões e ocupando a oitava posição no ranking nacional do valor da produção primária florestal, a Bahia passa a contar com um novo instrumento de articulação e planejamento para o desenvolvimento do setor. Instituída pela Secretaria da Agricultura,…",
+   "prev": 2
+  },
+  {
    "t": "Exportação de Soja do Brasil Deve Fechar 2026 com Alta de 4,8%; Farelo Avança 11,7%, Diz Anec",
    "fonte": "Forbes Agro",
    "link": "https://forbes.com.br/forbes-agro/2026/12/exportacao-de-soja-do-brasil-deve-fechar-2026-com-alta-de-48-farelo-avanca-117-diz-anec/",
@@ -297,6 +361,16 @@
    "tema": "Grãos",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Comércio exterior da oleaginosa foi favorecido por uma safra recorde e firme demanda externa anual",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/Larissa-tamanho-site-2026-12-29T160428.829-1200x675.png",
+   "prev": 2
+  },
+  {
+   "t": "ÁUDIO: Agricultura familiar baiana alcança R$ 14,5 bilhões em 2025, maior valor da série histórica",
+   "fonte": "ba.gov.br",
+   "link": "https://www.ba.gov.br/comunicacao/noticias/2026-12/386840/audio-agricultura-familiar-baiana-alcanca-r-145-bilhoes-em-2025-maior-valor",
+   "data": "2026-12-29T19:03:07.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": "A AGRICULTURA FAMILIAR BAIANA GEROU 14 BILHÕES E MEIO DE REAIS EM VALOR ADICIONADO EM 2025/ O MAIOR MONTANTE REGISTRADO DESDE 2010/ COM CRESCIMENTO NOMINAL DE 10,8% EM RELAÇÃO A 2024// OS DADOS SÃO DO NOVO BOLETIM DA SEI/ SUPERINTENDÊNCIA DE ESTUDOS ECONÔMICOS E SOCIAIS DA BAHIA QUE APRESENTA",
    "prev": 2
   },
   {
@@ -438,7 +512,7 @@
   {
    "t": "Boi gordo volta a ser negociado a R$ 400/@ em SP com retomada das compras pelos frigoríficos",
    "fonte": "Notícias Agrícolas",
-   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433638-boi-gordo-volta-a-ser-negociado-a-r-400-em-sp-com-retomada-das-compras-pelos-frigorificos.html",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWDRiX3dXUUJ3V3BtYktpSjROeU5vaFJ4SDhlNjRMaWl5M0VVb01hYkhEZmwtQm9hblVZR3B0YWo1c2g1ZmlJajVlQTlOc3lUTGJwRXNjZTZxdEg1YmZCdXlOWTMyMldEaXpFWE1OYnhNWmwzZlNGMWhDWmxaSnRXZEpTN3NObjBQeGY3RXBPRTRsVlF5WUpGc2U4WEJLZTNiWWw5dUNtQ1lWeV9jd1hMZW50UTVRWktfWDRrUHZETWd4bFFkci1aS2U4LWU0c0FIc3VZdW5PRmt2emt0VXpYeXllb3FZZ9IB6wFBVV95cUxObGo5blF1c2lmWHJCR1ZWSDBydHdGemZFMXkzdkRkdEZyc2pSMnBVcVQyWHhjbktWRmg1Slk4UVRXTlVJNWRxWTVRS3c0UC01TlZ4VGFuZno3UW1jcE9FNWcxODNfa2w1emJQMG9LTnpNRDFLNldUN0w2bDA1bndCbWtCQmdmeDVRZUdOTE1MbmNSc01ZQTlzQjVtMmxXenN2NVNJT2VLRVN3Um9CQ0RFY0MxOV9ZSzVQVTU5bW94YVlkcnZ6TjdvZW14czV4MVJQWEx5Xy1xWmZ2anBqaGlldjBFb2Q2TUNUcDBr?oc=5",
    "data": "2026-12-29T12:51:10.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -464,6 +538,16 @@
    "resumo": ""
   },
   {
+   "t": "Mapa publica preços mínimos da uva industrial e do suco de uva integral tinto a granel para a safra 2027",
+   "fonte": "Agrolink",
+   "link": "https://www.agrolink.com.br/noticias/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-integral-tinto-a-granel-para-a-safra-2027_522834.html",
+   "data": "2026-12-29T09:26:00.000Z",
+   "tema": "Mercado",
+   "img": "https://www.agrolink.com.br/upload/imagens-resizes/87040d577d254f7f8a99811cac733b0e_1200x630.jpg",
+   "resumo": "Mapa publicou os preços mínimos da uva industrial e do suco de uva integral tinto a granel para a safra 2027, com valores de referência da PGPM válidos nas regiões Sul, Sudeste e Nordeste",
+   "prev": 2
+  },
+  {
    "t": "Carta Grãos e Agricultura - A cotação da soja recua na segunda quinzena de dezembro, com dólar e prêmio menores",
    "fonte": "Scot Consultoria",
    "link": "https://www.scotconsultoria.com.br/noticias/cartas/61229/carta-graos-e-agricultura-a-cotacao-da-soja-recua-na-segunda-quinzena-de-dezembro-com-dolar-e-premio-menores.htm",
@@ -481,96 +565,6 @@
    "tema": "Mercado",
    "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/370a5f6f-4147-446d-a74d-91affbf45a00/og",
    "resumo": "Os preços da cevada permanecem estáveis na SFE e nos mercados à vista em EUR/kg, com oferta global ampla; a concorrência limita a alta e a perspectiva segue lateral no curto prazo.",
-   "prev": 2
-  },
-  {
-   "t": "Preços da aveia sobem na CBoT; ração na UE estável",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-da-aveia-sobem-levemente-na-cbot-enquanto-os-valores-para-racao-na-ue-ficam-estaveis",
-   "data": "2026-12-29T08:04:02.000Z",
-   "tema": "Insumos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/45385858-95b2-440c-2686-959d721efc00/og",
-   "resumo": "A aveia é negociada a EUR 0.225/kg EXW na Alemanha e EUR 0.20/kg FCA na Ucrânia, com futuros levemente mais altos, oferta estável e perspectiva de curto prazo moderadamente mais firme.",
-   "prev": 2
-  },
-  {
-   "t": "Preços do painço estáveis na Índia, 29 dez 2026: EUR 0.35/kg FCA",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-painco-estaveis-com-suporte-industrial-ao-painco-miudo-indiano",
-   "data": "2026-12-29T05:21:26.000Z",
-   "tema": "Mercado",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/c88a298a-7ebe-486b-f793-616b32506100/og",
-   "resumo": "Os preços do painço estão estáveis a EUR 0.35/kg FCA, enquanto o painço-miúdo indiano ganha demanda industrial, com estoques de qualidade restritos e perspectiva levemente altista no curto prazo.",
-   "prev": 2
-  },
-  {
-   "t": "Preços do milho estáveis na Índia, 29 dez. 2026: EUR 1.319/kg FOB",
-   "fonte": "CMB News",
-   "link": "https://commodity-board.com/precos-do-milho-estaveis-na-india-com-demanda-industrial-sustentando-o-mercado",
-   "data": "2026-12-29T05:18:40.000Z",
-   "tema": "Grãos",
-   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/415ee3bc-fc74-4836-b345-e261aab53200/og",
-   "resumo": "O milho na Índia é negociado a EUR 1.319/kg FOB, inalterado, enquanto a demanda de ração para aves, amido e etanol sustenta os preços; queda limitada no curto prazo.",
-   "prev": 2
-  },
-  {
-   "t": "Brasil — Preço do milho sofre pressão com safra recorde prevista para 2026",
-   "fonte": "Prensa Mercosur",
-   "link": "https://prensamercosur.org/2026/12/29/brasil-preco-do-milho-sofre-pressao-com-safra-recorde-prevista-para-2026/",
-   "data": "2026-12-29T04:47:02.000Z",
-   "tema": "Grãos",
-   "img": "https://aciara.com.br/wp-content/uploads/2026/12/6b3271507e47b.jpg",
-   "resumo": "O milho encerra 2026 sob pressão no Brasil, em um ambiente de safra recorde, queda dos contratos futuros na Bolsa de Chicago (CBOT) e cotações de R$ 55 a R$ 63 por saca no Sul…",
-   "prev": 2
-  },
-  {
-   "t": "Preço da soja recua a R$ 159,44 em Paranaguá (PR) e trigo sobe no RS",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/preco-da-soja-recua-a-r-159-44-em-paranagua-pr-e-trigo-sobe-no-rs-pagr266735",
-   "data": "2026-12-29T00:00:00.000Z",
-   "tema": "Grãos",
-   "img": "https://cdn.brasil61.com/1XmHPuqcekNmskyR15sSMuNi?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Demanda sustenta preços da oleaginosa em 2026 mesmo com safra recorde enquanto mercado acompanha fechamento do cereal",
-   "prev": 2
-  },
-  {
-   "t": "Preço do milho cai a R$ 65,88 enquanto café robusta sobe",
-   "fonte": "SiteBarra",
-   "link": "https://sitebarra.com.br/v8/preco-do-milho-cai-a-r-6588-enquanto-cafe-robusta-sobe/",
-   "data": "2026-12-28T23:00:00.000Z",
-   "tema": "Grãos",
-   "img": "https://sitebarra.com.br/wp-content/uploads/2026/12/Preco-do-milho-cai-a-R-6588-enquanto-cafe-robusta.webp",
-   "resumo": "O mercado agrícola brasileiro encerrou esta segunda-feira (28) com variações distintas entre os indicadores acompanhados pelo Centro de Estudos Avançados em Economia Aplicada (Cepea). No balanço anual do setor de grãos divulgado pelo centro de pesquisas, o mercado brasileiro de milho foi marcado…",
-   "prev": 2
-  },
-  {
-   "t": "Preço futuro do boi gordo para janeiro próximo da máxima no final de 2026",
-   "fonte": "Farmnews",
-   "link": "https://farmnews.com.br/mercado/preco-futuro-do-boi-gordo-para-janeiro-proximo-da-maxima-no-final-de-2026/",
-   "data": "2026-12-28T21:24:57.000Z",
-   "tema": "Boi gordo",
-   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/jan-27-bg-2.jpg",
-   "resumo": "O preço futuro do boi gordo para janeiro de 2027 voltou a subir forte no início da última semana de 2026, próximo de R$410,0 por arroba.",
-   "prev": 2
-  },
-  {
-   "t": "Temor de nova guerra comercial derruba preço da soja em Chicago",
-   "fonte": "The AgriBiz",
-   "link": "https://www.theagribiz.com/dentro-da-porteira/temor-de-nova-guerra-comercial-derruba-preco-da-soja-em-chicago/",
-   "data": "2026-12-28T20:30:56.000Z",
-   "tema": "Grãos",
-   "img": "https://uploads.theagribiz.com/2025/12/China_EUA_guerra_comercial.jpg",
-   "resumo": "“A China estava se preparando para dobrar suas compras de produtos agrícolas dos EUA. Agora, tudo isso está MORTO”, disse Donald Trump",
-   "prev": 2
-  },
-  {
-   "t": "Preço mínimo da uva industrial é fixado em R$ 1,80 por quilo para safra 2027",
-   "fonte": "Portal Agro2",
-   "link": "https://agro2.com.br/agricultura/preco-minimo-da-uva-industrial-e-fixado-em-r-180-por-quilo-para-safra-2027/",
-   "data": "2026-12-28T19:19:43.000Z",
-   "tema": "Mercado",
-   "img": "https://agro2.com.br/wp-content/uploads/2026/12/preco-minimo-uva.jpg",
-   "resumo": "O preço mínimo da uva industrial para a safra 2027 foi fixado em R$ 1,80 por quilo para os estados das regiões Sul, Sudeste e Nordeste.",
    "prev": 2
   }
  ],
