@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T20:45:50.546Z",
+ "atualizado": "2026-12-31T02:36:28.990Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -9,38 +9,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "aAyFe3m71Sk",
-     "t": "Crédito rural: quando o financiamento deixa de ser solução e vira armadilha| M&C – 01/01/2027",
-     "d": "2026-12-30T19:27:50+00:00"
-    },
-    {
-     "v": "sOEzwnZIdm0",
-     "t": "Clima Campo: acompanhe a previsão do tempo",
-     "d": "2026-12-30T19:14:32+00:00"
-    },
-    {
-     "v": "zUmuGCC9X4E",
-     "t": "Frente fria avança e provoca temporais em parte do país",
-     "d": "2026-12-30T17:06:02+00:00"
-    },
-    {
-     "v": "6kq-EAYUcpA",
-     "t": "Fertilizantes de menor pegada de carbono ganham espaço na produção de soja",
-     "d": "2026-12-30T17:05:01+00:00"
-    },
-    {
-     "v": "ocMYAQE_inI",
-     "t": "Fetaep busca ampliar apoio à agricultura familiar do Paraná em 2027",
-     "d": "2026-12-30T17:03:42+00:00"
-    },
-    {
-     "v": "5duKY6nUEP8",
-     "t": "Soja em 2027: preços, demanda e desafios para o produtor",
-     "d": "2026-12-30T17:02:37+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcmbSgSpK0dQhw3IBaBGo-g"
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -50,38 +19,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "cUfheJVVzo0",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 30/12/2026",
-     "d": "2026-12-17T14:25:15+00:00"
-    },
-    {
-     "v": "ffw8XWePdKc",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 08/01/2027",
-     "d": "2026-12-30T15:39:58+00:00"
-    },
-    {
-     "v": "o40oqWNcS9Y",
-     "t": "LIVE 04/01/2027",
-     "d": "2026-12-30T15:38:36+00:00"
-    },
-    {
-     "v": "Fu3uMD4Vxas",
-     "t": "LIVE 03/02/2027",
-     "d": "2026-12-30T15:37:22+00:00"
-    },
-    {
-     "v": "OYtooW0JbP4",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
-     "d": "2026-12-29T23:28:19+00:00"
-    },
-    {
-     "v": "ngPzCwvQwss",
-     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 29/12/2026",
-     "d": "2026-12-29T20:27:30+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCg7OGZm5onXJ-RDeGW6c7YQ"
   },
   {
    "id": "UCTQ3gFTy-6jTITsWXsYuMnA",
@@ -91,38 +29,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "HTs0Ovfcsvg",
-     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
-     "d": "2026-12-23T04:01:33+00:00"
-    },
-    {
-     "v": "MFgrl0NPnu8",
-     "t": "22/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
-     "d": "2026-12-23T01:47:14+00:00"
-    },
-    {
-     "v": "2oj-u_m5OJQ",
-     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-22T06:02:45+00:00"
-    },
-    {
-     "v": "MG1va91eLo4",
-     "t": "21/12/2026 - MASSA LEILÕES AO VIVO em JOSÉ BONIFÁCIO/SP | LEILÃO DE GADO",
-     "d": "2026-12-22T01:46:33+00:00"
-    },
-    {
-     "v": "U3-slzQv0LI",
-     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
-     "d": "2026-12-20T06:50:40+00:00"
-    },
-    {
-     "v": "lx56FgWXmKw",
-     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
-     "d": "2026-12-19T01:39:00+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCTQ3gFTy-6jTITsWXsYuMnA"
   },
   {
    "id": "UCumKvcgpO2MCQ45pi-fXf_g",
@@ -132,38 +39,7 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "recentes": [
-    {
-     "v": "59LP3d58F24",
-     "t": "Mais Pecuária | 30/12/2026",
-     "d": "2026-12-30T19:48:45+00:00"
-    },
-    {
-     "v": "Pz7-GDs-A8g",
-     "t": "Agroclima | 30/12/2026",
-     "d": "2026-12-30T19:50:32+00:00"
-    },
-    {
-     "v": "FLoQJc7lNaQ",
-     "t": "Agricultura BR 3ª Edição | 30/12/2026",
-     "d": "2026-12-30T16:25:57+00:00"
-    },
-    {
-     "v": "p4VNGplYBb8",
-     "t": "IRGA monitora El Niño e alerta produtores de arroz",
-     "d": "2026-12-30T18:06:03+00:00"
-    },
-    {
-     "v": "PWmGwoCJyww",
-     "t": "Governo de MS lança aplicativo para indicar melhores rotas e alertar sobre estragos nas rodovias",
-     "d": "2026-12-30T18:01:33+00:00"
-    },
-    {
-     "v": "beF7dWSwCdg",
-     "t": "AgriculturaBR 2 | 30/12/2026",
-     "d": "2026-12-30T15:20:06+00:00"
-    }
-   ]
+   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCumKvcgpO2MCQ45pi-fXf_g"
   }
  ]
 }
