@@ -1,16 +1,6 @@
 {
- "atualizado": "2027-01-01T18:10:30.257Z",
+ "atualizado": "2027-01-01T23:32:03.130Z",
  "itens": [
-  {
-   "t": "Suínos em 2027: preço pode subir, mas oferta e custo da ração ainda preocupam",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/agronegocio/id-765041/suinos_em_2027_preco_pode_subir_mas_oferta_e_custo_da_racao_ainda_preocupam",
-   "data": "2027-01-01T17:41:45.000Z",
-   "tema": "Insumos",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/765041.webp",
-   "resumo": "Depois de 2026 com preços baixos e lucro apertado, a suinocultura brasileira começa 2027 com chance de recuperação das cotações e mais...",
-   "prev": 2
-  },
   {
    "t": "Menos boi no mercado deve manter preço alto em 2027, mas custos preocupam",
    "fonte": "bra1.com.br",
@@ -19,16 +9,6 @@
    "tema": "Mercado",
    "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/765040.webp",
    "resumo": "A oferta de bovinos deve ficar mais ajustada em 2027, com redução gradual do rebanho e necessidade de recomposição....",
-   "prev": 2
-  },
-  {
-   "t": "Preço dos alimentos em El Salvador sobe com importações, seca e sementes caras",
-   "fonte": "bra1.com.br",
-   "link": "https://www.bra1.com.br/economia/id-765033/preco_dos_alimentos_em_el_salvador_sobe_com_importacoes_seca_e_sementes_caras",
-   "data": "2027-01-01T17:38:23.000Z",
-   "tema": "Mercado",
-   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/765033.webp",
-   "resumo": "A queda de mais de 40% na produção de milho e de mais de 50% na de feijão, a seca e a alta de fertilizantes, combustíveis e sementes...",
    "prev": 2
   },
   {
@@ -71,6 +51,16 @@
    "resumo": ""
   },
   {
+   "t": "Preços do milho caem com oferta sul-americana, 1 Jan 2027",
+   "fonte": "CMB News",
+   "link": "https://commodity-board.com/precos-do-milho-recuam-com-melhora-da-oferta-sul-americana",
+   "data": "2027-01-01T05:42:54.000Z",
+   "tema": "Grãos",
+   "img": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/faba97b8-682a-4e1f-8993-f01364fe4000/og",
+   "resumo": "Os preços globais do milho permanecem sob pressão baixista à medida que melhoram as perspectivas de produção na América do Sul, com Brasil e Argentina podendo acrescentar juntos cerca de 15 milhões de toneladas acima da…",
+   "prev": 2
+  },
+  {
    "t": "Preço da soja sobe no Paraná",
    "fonte": "Conexão Itajubá",
    "link": "https://brasil61.com/n/preco-da-soja-sobe-no-parana-pagr266741",
@@ -86,8 +76,9 @@
    "link": "https://boca.com.br/agronegocio/pecuaria-leiteira-mato-grosso-precos-desafios-2027",
    "data": "2026-12-31T17:38:30.000Z",
    "tema": "Leite",
-   "img": "",
-   "resumo": ""
+   "img": "https://images.boca.com.br/upload/imagens-resizes/37ecf722381625f9b274314fdb9b5f3d_858x483.jpg",
+   "resumo": "Em 2026, preços médios sobem, mas ainda abaixo de 2025",
+   "prev": 2
   },
   {
    "t": "Soja sobe na bolsa de Chicago após compras chinesas",
@@ -117,6 +108,16 @@
    "tema": "Reposição",
    "img": "https://farmnews.com.br/wp-content/uploads/2026/12/commodity-2026-2.jpg",
    "resumo": "O preço do boi gordo supera R$400 por arroba e pecuária lidera a valorização em 2026! Acesse e confira os dados!",
+   "prev": 2
+  },
+  {
+   "t": "Agro Brasil: boi gordo supera R$ 400 e soja fecha em alta",
+   "fonte": "Vitória News",
+   "link": "https://vitorianews.com.br/agro-brasil-boi-gordo-supera-r-400-e-soja-fecha-em-alta",
+   "data": "2026-12-31T11:38:35.000Z",
+   "tema": "Boi gordo",
+   "img": "https://vitorianews.com.br/storage/noticias/news_69c5625ec4b6e.webp",
+   "resumo": "Mercado agrícola encerra último pregão de 2026 com café arábica valorizado e novas regras de sustentabilidade no crédito rural",
    "prev": 2
   },
   {
@@ -367,7 +368,7 @@
   {
    "t": "Genética bovina: Alta supera 9 milhões de doses de sêmen comercializadas em 2026",
    "fonte": "Minuto Rural",
-   "link": "https://www.minutorural.com.br/noticia/22741/genetica-bovina-alta-supera-9-milhoes-de-doses-de-semen-comercializadas-em-2026",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGdIQU4zQ3l1ZzBFb256WlpPRDBOaVBjUVFrbHQ1VlBibG5kMU4tM1JjMDhPVms4Z1JQcS1PbXhCUDljVnFfRENCaVBBWHdYbFR5dW1wN0d4Mk1aXzRkc0tJXzA2WEJFU2tSWkdWdENicW9UQXFqN2c4LTFqZWRBZDZGbGhBMHhDLUhNT0ZTaVVacTNNazBEcXFmOVdDN1lRc1ZScGxTeUVlTXhSUWxXRXIwaTNFTGxfa25BOTZTQ19vdw?oc=5",
    "data": "2026-12-30T14:51:05.000Z",
    "tema": "Mercado",
    "img": "",
@@ -412,7 +413,7 @@
   {
    "t": "Boi gordo chega a R$ 390 em MS e frigoríficos apoiam reação contra restrições europeias",
    "fonte": "Midiamax",
-   "link": "https://midiamax.com.br/cotidiano/economia/2026/boi-gordo-chega-r-390-ms-frigorificos-apoiam-reacao-contra-embargo-europeu/",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUYtYzdHYjhfRncxXzVMN01panlFS0FCbERva1VqU2RyaTVUTlJMNXZqalB2Yk9SbXhnd0c3aGRlc3hNazAzSjNWNzloZzdoWnZiRGV1em9IQ28tZ2ZSTXRQQkFzNnd1TkpJaUY1a255RVplNmRiZDBLUDM2THJTRERXT1RRUTFhaWtqbUJtUDZVZ0d2bVlvTmxEVFVNVGF1blkzd0JqREtNRVg1dTJ6QkljcGpjMThPSzhuQm1FR1M?oc=5",
    "data": "2026-12-30T12:12:00.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -427,6 +428,15 @@
    "img": "",
    "resumo": "O preço do bezerro caminha para encerrar 2026 na máxima nominal histórica e a expectativa é de novos recordes em 2027. O preço do bezerro (Cepea, Mato Grosso do Sul) segue em alta em dezembro (primeira Figura), renovando recorde e, acima de R$3,70 mil por cabeça. Em dezembro (29), o preço da…",
    "prev": 2
+  },
+  {
+   "t": "Boi/cepea: Oferta mais restrita pode sustentar preços em 2027; custos preocupam",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433687-boi-cepea-oferta-mais-restrita-pode-sustentar-precos-em-2027-custos-preocupam.html",
+   "data": "2026-12-30T10:19:43.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": ""
   },
   {
    "t": "Boi China sobe a R$ 405/@ no Paraná e preço do boi gordo avança em cinco estados",
@@ -479,7 +489,7 @@
   {
    "t": "LEITE/CEPEA: Preço do leite ao produtor cai em novembro pelo 3º mês consecutivo - CEPEA-Esalq/USP",
    "fonte": "CEPEA-Esalq/USP",
-   "link": "https://www.cepea.org.br/br/releases/leite-cepea-preco-do-leite-ao-produtor-cai-em-novembro-pelo-3o-mes-consecutivo.aspx",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlQyZUtNWkFEMFJ2bWRMRzN2aFJUNUtkdjByNEdYREUwYXZSNDRYUXBtenltdHc5TG05X3R0SHlabWxxYVo4TzdnclFFZE9oTUt6cEp6WnJQSWtRUnJXaGNxblFCUUJqR1VMb2QxcGc0ZnctZ05qUTFUQnZQZlItcWNPVnJSRGF4bmdHc3BwUGZ0dFEzUlpnRDllNi1OdlMxS0ptaXo1c25FQlN4Vzlvekt6bXd6cXlkM1M4OQ?oc=5",
    "data": "2026-12-30T04:29:37.000Z",
    "tema": "Leite",
    "img": "",
@@ -496,72 +506,6 @@
    "prev": 2
   },
   {
-   "t": "Arroba do boi gordo vai se despedindo de 2026 em alta; veja as cotações",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-vai-se-despedindo-de-2026-em-alta-veja-as-cotacoes/",
-   "data": "2026-12-29T22:31:02.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Reposição no RS: gado geral à média de R$ 4.710 em Caçapava do Sul",
-   "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/reposicao-no-rs-gado-geral-a-media-de-r-4-710-em-cacapava-do-sul/",
-   "data": "2026-12-29T21:32:13.000Z",
-   "tema": "Reposição",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Agricultura familiar baiana alcança R$ 14,5 bilhões em 2025, maior valor da série histórica",
-   "fonte": "ba.gov.br",
-   "link": "https://www.ba.gov.br/comunicacao/noticias/2026-12/386830/agricultura-familiar-baiana-alcanca-r-145-bilhoes-em-2025-maior-valor-da",
-   "data": "2026-12-29T21:04:34.000Z",
-   "tema": "Mercado",
-   "img": "https://www.ba.gov.br/comunicacao/sites/site-comunicacao/files/styles/imagem_paginabasica_380_auto/public/2026-12/54815310223_5878ae2e29_k.jpg?itok=0O7S_9rJ",
-   "resumo": "Segmento responde por 28,9% da economia agropecuária estadual",
-   "prev": 2
-  },
-  {
-   "t": "Arroba do boi encerra 2026 a R$ 395 em Feira de Santana, alta em todo ano foi de 27,4%",
-   "fonte": "Grupo Lomes de Comunicação",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUV3WW1SdE14TW9jbjlJQU14djhfNTdRNDhCMzlHSEpfZVBfOG9RUEhLRXBka0tUdDNBYzRuSGNQZ1d1b3VMVkpUMzJSMExPaFcyUExnOHYyRUNwM3E5dE51WHBoTE56UnVLR3lvcXluRlY3dlpSdDZGY01ERnQyeDFDNUJPOGctczNSd1o5NFBqVEtSMkRsTnFiUWZmUEpkeklqd19jV0E?oc=5",
-   "data": "2026-12-29T20:25:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Arroba do boi gordo acumula alta de 27,4% em 2026 e encerra o ano a R$ 395 em Feira de Santana",
-   "fonte": "Blog do Velame",
-   "link": "https://www.blogdovelame.com/arroba-do-boi-gordo-acumula-alta-de-274-em-2026-e-encerra-o-ano-a-r-395-em-feira-de-santana/",
-   "data": "2026-12-29T20:01:17.000Z",
-   "tema": "Boi gordo",
-   "img": "https://www.blogdovelame.com/wp-content/uploads/2026/08/boi.jpeg",
-   "resumo": "Blog voltado para discutir a política de Feira de Santana.",
-   "prev": 2
-  },
-  {
-   "t": "Bezerro sobe até 40% em 2026: o que esperar dos preços em 2027?",
-   "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/bezerro-sobe-ate-40-em-2026-o-que-esperar-dos-precos-em-2027/",
-   "data": "2026-12-29T20:00:00.000Z",
-   "tema": "Reposição",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Com produção de quase R$ 2 bilhões, setor florestal baiano ganha Câmara Setorial",
-   "fonte": "Jornal O candeeiro",
-   "link": "https://www.jornalocandeeiro.com.br/noticia-55844-comproducaodequaser2bilhoessetorflorestalbaianoganhacamarasetorial",
-   "data": "2026-12-29T19:20:52.000Z",
-   "tema": "Mercado",
-   "img": "",
-   "resumo": "Com uma produção avaliada em quase R$ 2 bilhões e ocupando a oitava posição no ranking nacional do valor da produção primária florestal, a Bahia passa a contar com um novo instrumento de articulação e planejamento para o desenvolvimento do setor. Instituída pela Secretaria da Agricultura,…",
-   "prev": 2
-  },
-  {
    "t": "Exportação de Soja do Brasil Deve Fechar 2026 com Alta de 4,8%; Farelo Avança 11,7%, Diz Anec",
    "fonte": "Forbes Agro",
    "link": "https://forbes.com.br/forbes-agro/2026/12/exportacao-de-soja-do-brasil-deve-fechar-2026-com-alta-de-48-farelo-avanca-117-diz-anec/",
@@ -569,6 +513,66 @@
    "tema": "Grãos",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Comércio exterior da oleaginosa foi favorecido por uma safra recorde e firme demanda externa anual",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/Larissa-tamanho-site-2026-12-29T160428.829-1200x675.png",
+   "prev": 2
+  },
+  {
+   "t": "Preço futuro do milho: perspectiva para março de 2027 no final de 2026",
+   "fonte": "Farmnews",
+   "link": "https://www.farmnews.com.br/mercado/preco-futuro-do-milho-perspectiva-para-marco-de-2027-no-final-de-2026/",
+   "data": "2026-12-29T18:49:44.000Z",
+   "tema": "Grãos",
+   "resumo": "O preço futuro do milho, após renovar a mínima para março de 2027 em dezembro, segue em recuperação no final de 2026. Vale lembrar que o preço futuro do milho para março de 2027 foi cotado no menor valor para o vencimento em dezembro (17) e, desde então, tem mostrado recuperação (primeira…",
+   "img": "",
+   "prev": 2
+  },
+  {
+   "t": "Preço de importação de fertilizantes pelo Brasil: 2026 perde apenas para 2022",
+   "fonte": "Farmnews",
+   "link": "https://www.farmnews.com.br/mercado/preco-de-importacao-de-fertilizantes-pelo-brasil-2026-perde-apenas-para-2022/",
+   "data": "2026-12-29T16:30:21.000Z",
+   "tema": "Insumos",
+   "resumo": "O preço de importação de fertilizantes pelo Brasil em 2026 segue subindo e alcançou, na parcial até novembro, o patamar mais alto para o período do ano desde 2022. Pois é, o preço de importação de fertilizantes pelo Brasil (FOB), valor médio nominal no acumulado de 2026, até novembro, foi de…",
+   "img": "",
+   "prev": 2
+  },
+  {
+   "t": "Produção de Açúcar no Centro-Sul Sobe 104,1% na 1ª Quinzena de Dezembro",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/producao-de-acucar-no-centro-sul-sobe-1041-na-1a-quinzena-de-dezembro/",
+   "data": "2026-12-29T14:41:00.000Z",
+   "tema": "Mercado",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Resultado anual sobe 104,1%, mas fica abaixo das 540 mil toneladas esperadas por analistas e impulsiona futuros na bolsa ICE em mais de 3%",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_acucar_sacos_REUTERS_29.12.2026-1200x675.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Preço da arroba do bezerro em dezembro, de 2010 e a parcial de 2026",
+   "fonte": "Farmnews",
+   "link": "https://www.farmnews.com.br/mercado/preco-da-arroba-do-bezerro-em-dezembro-de-2010-e-a-parcial-de-2026/",
+   "data": "2026-12-29T14:03:58.000Z",
+   "tema": "Reposição",
+   "resumo": "O preço da arroba do bezerro em dezembro de 2026 foi recorde, em patamares muito acima do praticado no mesmo período dos anos anteriores. Pois é, o preço da arroba do bezerro em 2026 renovou a máxima nominal e apesar da queda em dezembro, frente ao mês anterior (primeira Figura), segue muito…",
+   "img": "",
+   "prev": 2
+  },
+  {
+   "t": "Safra de Soja 2026/27 do Brasil Cai 2,3 Milhões de Toneladas em Nova Projeção",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/safra-de-soja-2026-27-do-brasil-cai-23-milhoes-de-toneladas-em-nova-projecao/",
+   "data": "2026-12-29T13:04:00.000Z",
+   "tema": "Grãos",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Consultoria projeta queda de 3,7 milhões de toneladas ante o ciclo anterior e fica abaixo das estimativas da Conab e do USDA",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_soja_descarregamento_navio_REUTERS_29.12.2026-1200x675.jpg",
+   "prev": 2
+  },
+  {
+   "t": "Soja Cai após Trump Alertar Que Lei sobre Chips Prejudicaria Relações entre EUA e China",
+   "fonte": "Forbes Agro",
+   "link": "https://forbes.com.br/forbes-agro/2026/12/soja-cai-apos-trump-alertar-que-lei-sobre-chips-prejudicaria-relacoes-entre-eua-e-china/",
+   "data": "2026-12-28T13:47:17.000Z",
+   "tema": "Grãos",
+   "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. O risco de novas tensões comerciais entre Washington e Pequim também pesou sobre o milho e o trigo",
+   "img": "https://forbes.com.br/wp-content/uploads/2026/12/2026-12-28T114756Z_1_LYNXMPEMBR0T1_RTROPTP_4_ARGENTINA-GRAINS-SOYBEANS-1-1200x675.jpg",
    "prev": 2
   }
  ],
