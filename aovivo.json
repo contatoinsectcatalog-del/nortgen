@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T01:22:25.496Z",
+ "atualizado": "2027-01-01T09:42:15.035Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -134,6 +134,11 @@
    "erro": "sem status",
    "recentes": [
     {
+     "v": "bD7wy0H-o8Y",
+     "t": "Frente fria mantém risco de temporais na Região Sul nesta sexta-feira | 1º/01/2027",
+     "d": "2027-01-01T04:00:37+00:00"
+    },
+    {
      "v": "FLoQJc7lNaQ",
      "t": "Agricultura BR 3ª Edição | 30/12/2026",
      "d": "2026-12-31T07:29:48+00:00"
@@ -157,11 +162,6 @@
      "v": "p3FdFPXI9sg",
      "t": "Bom Dia Produtor | 30/12/2026",
      "d": "2026-12-31T00:37:46+00:00"
-    },
-    {
-     "v": "59LP3d58F24",
-     "t": "Mais Pecuária | 30/12/2026",
-     "d": "2026-12-30T22:45:19+00:00"
     }
    ]
   }

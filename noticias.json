@@ -1,6 +1,15 @@
 {
- "atualizado": "2027-01-01T01:22:25.496Z",
+ "atualizado": "2027-01-01T09:42:15.035Z",
  "itens": [
+  {
+   "t": "Mapa define preços mínimos da uva e do suco para a safra 2027",
+   "fonte": "Conexão Safra",
+   "link": "https://conexaosafra.com/vitivinicultura/mapa-define-precos-minimos-da-uva-e-do-suco-para-a-safra-2027/",
+   "data": "2027-01-01T07:28:00.000Z",
+   "tema": "Mercado",
+   "img": "",
+   "resumo": ""
+  },
   {
    "t": "Preço da soja sobe no Paraná",
    "fonte": "Conexão Itajubá",
@@ -12,16 +21,6 @@
    "prev": 2
   },
   {
-   "t": "Pecuária Leiteira em Mato Grosso: Preços e Desafios para 2027",
-   "fonte": "boca.com.br",
-   "link": "https://boca.com.br/agronegocio/pecuaria-leiteira-mato-grosso-precos-desafios-2027",
-   "data": "2026-12-31T17:38:30.000Z",
-   "tema": "Leite",
-   "img": "https://images.boca.com.br/upload/imagens-resizes/37ecf722381625f9b274314fdb9b5f3d_858x483.jpg",
-   "resumo": "Em 2026, preços médios sobem, mas ainda abaixo de 2025",
-   "prev": 2
-  },
-  {
    "t": "Uva industrial terá preço mínimo de R$ 1,80 e suco, de R$ 4,50 na safra 2027",
    "fonte": "Jornal de Beltrão",
    "link": "https://jornaldebeltrao.com.br/agro/agricultura/preco-minimo-uva-industrial-safra-2027/",
@@ -29,16 +28,6 @@
    "tema": "Mercado",
    "img": "https://cdn.jornaldebeltrao.com.br/wp-content/uploads/2026/12/uva-1.webp",
    "resumo": "Mapa fixa em R$ 1,80 o quilo da uva industrial e em R$ 4,50 o litro do suco integral tinto a granel para a safra 2027.",
-   "prev": 2
-  },
-  {
-   "t": "Brasil abre mercados na Argélia, Namíbia, Gabão e Costa Rica",
-   "fonte": "Canal Rural",
-   "link": "https://www.canalrural.com.br/economia/brasil-abre-mercados-na-argelia-namibia-gabao-e-costa-rica/",
-   "data": "2026-12-31T15:39:55.000Z",
-   "tema": "Mercado",
-   "resumo": "Novas autorizações envolvem feno, malte de cevada, ovos férteis, pintos de um dia e uvas frescas, segundo Mapa e MRE.",
-   "img": "https://imagens-cdn.canalrural.com.br/2026/11/anea-diz-que-exportacao-de-algodao-ainda-esta-distante-da-meta-da-safra-2026-27.png",
    "prev": 2
   },
   {
@@ -59,16 +48,6 @@
    "tema": "Reposição",
    "img": "https://farmnews.com.br/wp-content/uploads/2026/12/commodity-2026-2.jpg",
    "resumo": "O preço do boi gordo supera R$400 por arroba e pecuária lidera a valorização em 2026! Acesse e confira os dados!",
-   "prev": 2
-  },
-  {
-   "t": "Leite/Cepea: preço do leite ao produtor cai em novembro e chega a R$ 2,4915/litro",
-   "fonte": "MilkPoint",
-   "link": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/leitecepea-preco-do-leite-ao-produtor-cai-em-novembro-e-chega-a-r-24915litro-243449/",
-   "data": "2026-12-31T10:51:57.000Z",
-   "tema": "Leite",
-   "img": "https://www.milkpoint.com.br/img/artigo/128298/?w=1200&h=630&cf=1&vs=31122026075413",
-   "resumo": "O preço do leite ao produtor caiu em novembro frente ao de outubro. Segundo o Cepea, trata-se do terceiro mês consecutivo de baixa.",
    "prev": 2
   },
   {
@@ -250,6 +229,16 @@
    "resumo": ""
   },
   {
+   "t": "Mapa fixa preço mínimo do suco de uva integral em R$ 4,50 por litro e amplia apoio à cadeia vitivinícola em 2027",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://www.portaldoagronegocio.com.br/politica-rural/governo/noticias/mapa-fixa-preco-minimo-do-suco-de-uva-integral-em-r-4-50-por-litro-e-amplia-apoio-a-cadeia-vitivinicola-em-2027",
+   "data": "2026-12-30T16:30:00.000Z",
+   "tema": "Mercado",
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b3518878fed3.jpg",
+   "resumo": "Inclusão inédita do suco de uva integral tinto na Política de Garantia de Preços Mínimos (PGPM) busca estimular a comercialização, reduzir estoques excedentes e preservar a renda dos produtores; preço mínimo da uva industrial permanece em R$ 1,80 por quilo",
+   "prev": 2
+  },
+  {
    "t": "Arroba do boi gordo compra mais de seis sacas de milho e poder de compra do pecuarista avança 32% em um ano",
    "fonte": "Notícias Agrícolas",
    "link": "https://www.noticiasagricolas.com.br/noticias/boi/433708-arroba-do-boi-gordo-compra-mais-de-seis-sacas-de-milho-e-poder-de-compra-do-pecuarista-avanca-32-em-um-ano.html",
@@ -264,15 +253,6 @@
    "link": "https://portaldbo.com.br/com-oferta-restrita-cotacoes-do-boi-gordo-atingem-recordes-em-2026/",
    "data": "2026-12-30T15:58:29.000Z",
    "tema": "Boi gordo",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Milho encerra 2026 com preços entre R$ 41 e R$ 70 no Brasil, demanda enfraquecida e recuo em Chicago",
-   "fonte": "MINUTO MT",
-   "link": "https://minutomt.com.br/agro/milho-encerra-2026-com-precos-entre-r-41-e-r-70-no-brasil-demanda-enfraquecida-e-recuo-em-chicago/",
-   "data": "2026-12-30T15:39:24.000Z",
-   "tema": "Grãos",
    "img": "",
    "resumo": ""
   },
@@ -293,6 +273,16 @@
    "tema": "Mercado",
    "img": "",
    "resumo": ""
+  },
+  {
+   "t": "Milho encerra 2026 com preços entre R$ 41 e R$ 70 no Brasil, demanda enfraquecida e recuo em Chicago",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://www.portaldoagronegocio.com.br/agricultura/milho-e-sorgo/noticias/milho-encerra-2026-com-precos-entre-r-41-e-r-70-no-brasil-demanda-enfraquecida-e-recuo-em-chicago",
+   "data": "2026-12-30T14:20:00.000Z",
+   "tema": "Grãos",
+   "img": "https://www.portaldoagronegocio.com.br/storage/images/notices/6b350d7f522a3.jpg",
+   "resumo": "Compradores abastecidos e elevada oferta pressionam as cotações do milho no mercado físico brasileiro, enquanto riscos climáticos sustentam os contratos futuros na B3; Bolsa de Chicago opera em leve baixa nesta quarta-feira (30), de olho na demanda chinesa e na produção de etanol dos Estados Unidos.",
+   "prev": 2
   },
   {
    "t": "Arroba do boi gordo avança em SP nos últimos dias do ano, aponta Cepea",
@@ -322,10 +312,10 @@
    "resumo": ""
   },
   {
-   "t": "Boi gordo chega a R$ 390 em MS e frigoríficos apoiam reação contra restrições europeias",
-   "fonte": "Midiamax",
-   "link": "https://midiamax.com.br/cotidiano/economia/2026/boi-gordo-chega-r-390-ms-frigorificos-apoiam-reacao-contra-embargo-europeu/",
-   "data": "2026-12-30T12:12:00.000Z",
+   "t": "Carne bovina se aproxima dos R$ 28/kg no atacado, e arroba do boi gordo praticamente elimina perdas de dezembro",
+   "fonte": "Notícias Agrícolas",
+   "link": "https://www.noticiasagricolas.com.br/noticias/boi/433705-carne-bovina-se-aproxima-dos-r-28-kg-no-atacado-e-arroba-do-boi-gordo-praticamente-elimina-perdas-de-dezembro.html",
+   "data": "2026-12-30T12:35:52.000Z",
    "tema": "Boi gordo",
    "img": "",
    "resumo": ""
@@ -379,6 +369,15 @@
    "resumo": ""
   },
   {
+   "t": "LEITE/CEPEA: Preço do leite ao produtor cai em novembro pelo 3º mês consecutivo - CEPEA-Esalq/USP",
+   "fonte": "CEPEA-Esalq/USP",
+   "link": "https://www.cepea.org.br/br/releases/leite-cepea-preco-do-leite-ao-produtor-cai-em-novembro-pelo-3o-mes-consecutivo.aspx",
+   "data": "2026-12-30T04:29:37.000Z",
+   "tema": "Leite",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Preço do boi e do frango sobem, enquanto suíno cai",
    "fonte": "Brasil 61",
    "link": "https://brasil61.com/n/preco-do-boi-e-do-frango-sobem-enquanto-suino-cai-pagr266738",
@@ -405,16 +404,6 @@
    "tema": "Reposição",
    "img": "",
    "resumo": ""
-  },
-  {
-   "t": "Arroba do boi encerra 2026 a R$ 395 em Feira de Santana, alta em todo ano foi de 27,4%",
-   "fonte": "Grupo Lomes de Comunicação",
-   "link": "https://glomes.com.br/arroba-do-boi-encerra-2026-a-r-395-em-feira-de-santana-alta-em-todo-ano-foi-de-274/",
-   "data": "2026-12-29T20:25:00.000Z",
-   "tema": "Boi gordo",
-   "img": "",
-   "resumo": "",
-   "prev": 2
   },
   {
    "t": "Bezerro sobe até 40% em 2026: o que esperar dos preços em 2027?",
@@ -466,6 +455,15 @@
    "prev": 2
   },
   {
+   "t": "Agronegócio da Bahia alcança R$ 32,5 bilhões no terceiro trimestre",
+   "fonte": "Revista Let's Go Bahia",
+   "link": "https://letsgobahia.com.br/noticia/economia/agronegocio-da-bahia-alcanca-r-325-bilhoes-no-terceiro-trimestre",
+   "data": "2026-12-29T18:41:15.000Z",
+   "tema": "Nordeste",
+   "img": "",
+   "resumo": ""
+  },
+  {
    "t": "Reforma tributária: crédito presumido pode afetar preço pago ao produtor",
    "fonte": "Canal Rural",
    "link": "https://www.canalrural.com.br/economia/reforma-tributaria-credito-presumido-pode-afetar-preco-pago-ao-produtor/",
@@ -494,16 +492,6 @@
    "resumo": ""
   },
   {
-   "t": "Agricultura familiar da Bahia bate recorde com R$ 14,5 bilhões em 2025 e responde por 28,9% do campo",
-   "fonte": "Portal do Cerrado",
-   "link": "https://portaldocerrado.com/agricultura-familiar-bahia-2025/",
-   "data": "2026-12-29T17:17:33.000Z",
-   "tema": "Nordeste",
-   "img": "https://portaldocerrado.com/wp-content/uploads/2026/12/laranja-agricultura-familiar-bahia.jpg",
-   "resumo": "Agricultura familiar na Bahia gerou R$ 14,5 bilhões em 2025, o maior valor desde 2010, mas responde por 28,9% do agro, menos que em 2010.",
-   "prev": 2
-  },
-  {
    "t": "Farmnews Negócios: preço futuro do boi gordo para março de 2027 renova máxima",
    "fonte": "Farmnews",
    "link": "https://farmnews.com.br/mercado/farmnews-negocios-preco-futuro-do-boi-gordo-para-marco-de-2027-renova-maxima/",
@@ -511,6 +499,16 @@
    "tema": "Boi gordo",
    "img": "https://farmnews.com.br/wp-content/uploads/2026/12/template-208.jpg",
    "resumo": "O preço futuro do boi gordo para março de 2027 renovou a máxima para o vencimento em dezembro (28), cotado a R$415,0 por arroba.",
+   "prev": 2
+  },
+  {
+   "t": "Preço da arroba do bezerro em dezembro, de 2010 e a parcial de 2026",
+   "fonte": "Farmnews",
+   "link": "https://farmnews.com.br/mercado/preco-da-arroba-do-bezerro-em-dezembro-de-2010-e-a-parcial-de-2026/",
+   "data": "2026-12-29T16:38:46.000Z",
+   "tema": "Reposição",
+   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/boi-22072026-3.jpg",
+   "resumo": "O preço da arroba em dezembro de 2026 foi recorde, em patamares muito acima do praticado no mesmo período dos anos anteriores.",
    "prev": 2
   },
   {
@@ -531,16 +529,6 @@
    "tema": "Mercado",
    "resumo": "Forbes, a mais conceituada revista de negócios e economia do mundo. Resultado anual sobe 104,1%, mas fica abaixo das 540 mil toneladas esperadas por analistas e impulsiona futuros na bolsa ICE em mais de 3%",
    "img": "https://forbes.com.br/wp-content/uploads/2026/12/agro_acucar_sacos_REUTERS_29.12.2026-1200x675.jpg",
-   "prev": 2
-  },
-  {
-   "t": "Preço da arroba do bezerro em dezembro, de 2010 e a parcial de 2026",
-   "fonte": "Farmnews",
-   "link": "https://farmnews.com.br/mercado/preco-da-arroba-do-bezerro-em-dezembro-de-2010-e-a-parcial-de-2026/",
-   "data": "2026-12-29T14:03:58.000Z",
-   "tema": "Reposição",
-   "resumo": "O preço da arroba em dezembro de 2026 foi recorde, em patamares muito acima do praticado no mesmo período dos anos anteriores.",
-   "img": "https://farmnews.com.br/wp-content/uploads/2026/12/boi-22072026-3.jpg",
    "prev": 2
   },
   {
@@ -570,6 +558,16 @@
    "tema": "Boi gordo",
    "img": "",
    "resumo": ""
+  },
+  {
+   "t": "Preço do cacau na Bahia cai quase 6% em novembro, aponta Faeb",
+   "fonte": "Ilhéus Eventos",
+   "link": "https://ilheuseventos.com.br/noticias/economia/preco-do-cacau-na-bahia-cai-quase-6-em-novembro-aponta-faeb/",
+   "data": "2026-12-29T13:08:46.000Z",
+   "tema": "Nordeste",
+   "img": "https://ilheuseventos.com.br/site/wp-content/uploads/2026/12/cacau.jpeg",
+   "resumo": "O mercado do cacau baiano registrou mais um recuo nas cotações. Em novembro de 2026, o preço médio da arroba caiu 5,87%, passando de R$ 263,43, em outubro, para R$ 247,97. A diferença representa uma redução de R$ 15,46 por arroba, segundo levantamento da Federação...",
+   "prev": 2
   }
  ],
  "erros": [
