@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T06:00:00.776Z",
+ "atualizado": "2027-01-02T13:34:43.002Z",
  "canais": [
   {
    "id": "UCcmbSgSpK0dQhw3IBaBGo-g",
@@ -9,7 +9,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCcmbSgSpK0dQhw3IBaBGo-g"
+   "recentes": [
+    {
+     "v": "n44lIy0o2gs",
+     "t": "Agro pode produzir mais em 2027, mas custos e mercado podem limitar ganhos",
+     "d": "2027-01-01T22:30:27+00:00"
+    },
+    {
+     "v": "mfXfX2MTdYY",
+     "t": "Calor de 40°C e umidade preocupam produtores na implantação da segunda safra",
+     "d": "2027-01-01T22:30:23+00:00"
+    },
+    {
+     "v": "nsRSUr_UOUw",
+     "t": "Calor de até 40°C persiste, e chuva chega em janeiro a Curaçá (BA) | Será Que Chove?",
+     "d": "2027-01-01T22:30:11+00:00"
+    },
+    {
+     "v": "XN1E5mXaO9A",
+     "t": "Economia brasileira deve crescer 1,7% em 2026, projeta Rabobank",
+     "d": "2027-01-01T22:30:06+00:00"
+    },
+    {
+     "v": "gnSuCWljcZY",
+     "t": "CNA alerta para risco de perda de competitividade do agronegócio em 2027 | RN 01/01/2027",
+     "d": "2027-01-01T21:30:11+00:00"
+    },
+    {
+     "v": "qb1wZ1_eeyY",
+     "t": "Somente o planejamento financeiro evita que o produtor rural caia em armadilhas, diz Daoud",
+     "d": "2027-01-01T16:30:38+00:00"
+    }
+   ]
   },
   {
    "id": "UCg7OGZm5onXJ-RDeGW6c7YQ",
@@ -19,7 +50,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCg7OGZm5onXJ-RDeGW6c7YQ"
+   "recentes": [
+    {
+     "v": "R5sF2y2pDPo",
+     "t": "Especial Almir Sater | Canal Terraviva",
+     "d": "2027-01-01T18:52:40+00:00"
+    },
+    {
+     "v": "TM9UOhOnKK4",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 01/01/2027",
+     "d": "2026-12-23T14:54:57+00:00"
+    },
+    {
+     "v": "dHMGIVvfiYI",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 24/12/2026",
+     "d": "2027-01-01T10:47:31+00:00"
+    },
+    {
+     "v": "Ll4iY59R-0c",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 31/12/2026",
+     "d": "2026-12-31T23:13:21+00:00"
+    },
+    {
+     "v": "wmHxt7BTREo",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 31/12/2026",
+     "d": "2026-12-31T18:54:01+00:00"
+    },
+    {
+     "v": "cUfheJVVzo0",
+     "t": "[AO VIVO] PROGRAMAÇÃO CANAL TERRAVIVA | 30/12/2026",
+     "d": "2026-12-31T11:03:11+00:00"
+    }
+   ]
   },
   {
    "id": "UCTQ3gFTy-6jTITsWXsYuMnA",
@@ -29,7 +91,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCTQ3gFTy-6jTITsWXsYuMnA"
+   "recentes": [
+    {
+     "v": "HTs0Ovfcsvg",
+     "t": "22/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | ÚLTIMO LEILÃO DE 2026",
+     "d": "2026-12-23T04:01:33+00:00"
+    },
+    {
+     "v": "MFgrl0NPnu8",
+     "t": "22/12/2026 - BOI DE PRATA LEILÕES AO VIVO em ITURAMA/MG | LEILÃO DE GADO",
+     "d": "2026-12-23T01:47:14+00:00"
+    },
+    {
+     "v": "2oj-u_m5OJQ",
+     "t": "21/12/2026 - BOI FORTE LEILÕES AO VIVO em PROMISSÃO/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-22T06:02:45+00:00"
+    },
+    {
+     "v": "MG1va91eLo4",
+     "t": "21/12/2026 - MASSA LEILÕES AO VIVO em JOSÉ BONIFÁCIO/SP | LEILÃO DE GADO",
+     "d": "2026-12-22T01:46:33+00:00"
+    },
+    {
+     "v": "U3-slzQv0LI",
+     "t": "19/12/2026 - TADDEI LEILÕES AO VIVO em LINS/SP | ÚLTIMO LEILÃO DE LEILÃO DE GADO DO ANO",
+     "d": "2026-12-20T06:50:40+00:00"
+    },
+    {
+     "v": "lx56FgWXmKw",
+     "t": "18/12/2026 - LG LEILÕES AO VIVO em CATANDUVA/SP | LEILÃO DE GADO",
+     "d": "2026-12-19T01:39:00+00:00"
+    }
+   ]
   },
   {
    "id": "UCumKvcgpO2MCQ45pi-fXf_g",
@@ -39,7 +132,38 @@
    "video": "",
    "titulo": "",
    "erro": "sem status",
-   "erroRss": "503 https://www.youtube.com/feeds/videos.xml?channel_id=UCumKvcgpO2MCQ45pi-fXf_g"
+   "recentes": [
+    {
+     "v": "0TtbFpXO728",
+     "t": "Calor e umidade favorecem pancadas de chuva em diferentes regiões neste sábado | 02/01/2027",
+     "d": "2027-01-02T04:00:27+00:00"
+    },
+    {
+     "v": "bD7wy0H-o8Y",
+     "t": "Frente fria mantém risco de temporais na Região Sul nesta sexta-feira | 1º/01/2027",
+     "d": "2027-01-01T04:00:37+00:00"
+    },
+    {
+     "v": "FLoQJc7lNaQ",
+     "t": "Agricultura BR 3ª Edição | 30/12/2026",
+     "d": "2026-12-31T07:29:48+00:00"
+    },
+    {
+     "v": "beF7dWSwCdg",
+     "t": "AgriculturaBR 2 | 30/12/2026",
+     "d": "2026-12-31T04:34:14+00:00"
+    },
+    {
+     "v": "QdipCV_SUAA",
+     "t": "Frente fria ainda provoca chuva no Sul nesta quinta-feira | 31/12/2026",
+     "d": "2026-12-31T04:00:27+00:00"
+    },
+    {
+     "v": "ui_JaTuLGuA",
+     "t": "Canal Do Boi News | 30/12/2026",
+     "d": "2026-12-31T03:21:17+00:00"
+    }
+   ]
   }
  ]
 }
