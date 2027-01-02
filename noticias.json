@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T23:32:03.130Z",
+ "atualizado": "2027-01-02T06:00:00.776Z",
  "itens": [
   {
    "t": "Menos boi no mercado deve manter preço alto em 2027, mas custos preocupam",
@@ -121,6 +121,16 @@
    "prev": 2
   },
   {
+   "t": "Leite/Cepea: preço do leite ao produtor cai em novembro e chega a R$ 2,4915/litro",
+   "fonte": "MilkPoint",
+   "link": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/leitecepea-preco-do-leite-ao-produtor-cai-em-novembro-e-chega-a-r-24915litro-243449/",
+   "data": "2026-12-31T10:51:57.000Z",
+   "tema": "Leite",
+   "img": "https://www.milkpoint.com.br/img/artigo/128298/?w=1200&h=630&cf=1&vs=31122026075413",
+   "resumo": "O preço do leite ao produtor caiu em novembro frente ao de outubro. Segundo o Cepea, trata-se do terceiro mês consecutivo de baixa.",
+   "prev": 2
+  },
+  {
    "t": "Preço do boi gordo rompe R$400 e futuros fecham 2026 nas máximas",
    "fonte": "Farmnews",
    "link": "https://farmnews.com.br/mercado/preco-do-boi-gordo-rompe-r400-e-futuros-fecham-2026-nas-maximas/",
@@ -131,13 +141,13 @@
    "prev": 2
   },
   {
-   "t": "Boi gordo deve manter preços elevados em 2027, mas custos preocupam, indica Cepea",
+   "t": "Preço do leite ao produtor cai em novembro pelo 3º mês consecutivo",
    "fonte": "CenárioMT",
-   "link": "https://cenariomt.com.br/agro/boi-gordo-deve-manter-precos-elevados-em-2027-mas-custos-preocupam-indica-cepea/",
-   "data": "2026-12-31T09:49:04.000Z",
-   "tema": "Boi gordo",
-   "img": "https://cenariomt.com.br/wp-content/uploads/2026/09/gado-boi.webp",
-   "resumo": "Oferta menor de bovinos pode sustentar a arroba em 2027, enquanto bezerros mais caros e custos com milho pressionam a pecuária.",
+   "link": "https://cenariomt.com.br/agro/preco-do-leite-ao-produtor-cai-em-novembro-pelo-3o-mes-consecutivo/",
+   "data": "2026-12-31T09:34:27.000Z",
+   "tema": "Leite",
+   "img": "https://img.cenariomt.com.br/2026/12/pecuaria-leite.webp",
+   "resumo": "O preço do leite ao produtor caiu em novembro frente ao de outubro – trata-se do terceiro mês consecutivo de baixa. Segundo pesquisas do Cepea (Centro de Estud…",
    "prev": 2
   },
   {
@@ -340,7 +350,7 @@
   {
    "t": "Com oferta restrita, cotações do boi gordo atingem recordes em 2026",
    "fonte": "Portal DBO",
-   "link": "https://portaldbo.com.br/com-oferta-restrita-cotacoes-do-boi-gordo-atingem-recordes-em-2026/",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMzVyN0pZY2pGV2Z0dm1ZRDZsQWotZFNLenFzaTRCZW9fQkcyaHctallwcTlUWHpaTllkc2FmY2puQllXSXRDNktiUmMySm9VajVBMFdmcF9hRFB5THN3cGpGd2wtRXQydjJ5NFF0UGNWRG9RbWRkSzlaVkhwa1ZuWnJZbkJoVWRIVDE5VVJwblNOZ2RhbHo0?oc=5",
    "data": "2026-12-30T15:58:29.000Z",
    "tema": "Boi gordo",
    "img": "",
@@ -368,7 +378,7 @@
   {
    "t": "Genética bovina: Alta supera 9 milhões de doses de sêmen comercializadas em 2026",
    "fonte": "Minuto Rural",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGdIQU4zQ3l1ZzBFb256WlpPRDBOaVBjUVFrbHQ1VlBibG5kMU4tM1JjMDhPVms4Z1JQcS1PbXhCUDljVnFfRENCaVBBWHdYbFR5dW1wN0d4Mk1aXzRkc0tJXzA2WEJFU2tSWkdWdENicW9UQXFqN2c4LTFqZWRBZDZGbGhBMHhDLUhNT0ZTaVVacTNNazBEcXFmOVdDN1lRc1ZScGxTeUVlTXhSUWxXRXIwaTNFTGxfa25BOTZTQ19vdw?oc=5",
+   "link": "https://www.minutorural.com.br/noticia/22741/genetica-bovina-alta-supera-9-milhoes-de-doses-de-semen-comercializadas-em-2026",
    "data": "2026-12-30T14:51:05.000Z",
    "tema": "Mercado",
    "img": "",
@@ -487,25 +497,6 @@
    "resumo": ""
   },
   {
-   "t": "LEITE/CEPEA: Preço do leite ao produtor cai em novembro pelo 3º mês consecutivo - CEPEA-Esalq/USP",
-   "fonte": "CEPEA-Esalq/USP",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlQyZUtNWkFEMFJ2bWRMRzN2aFJUNUtkdjByNEdYREUwYXZSNDRYUXBtenltdHc5TG05X3R0SHlabWxxYVo4TzdnclFFZE9oTUt6cEp6WnJQSWtRUnJXaGNxblFCUUJqR1VMb2QxcGc0ZnctZ05qUTFUQnZQZlItcWNPVnJSRGF4bmdHc3BwUGZ0dFEzUlpnRDllNi1OdlMxS0ptaXo1c25FQlN4Vzlvekt6bXd6cXlkM1M4OQ?oc=5",
-   "data": "2026-12-30T04:29:37.000Z",
-   "tema": "Leite",
-   "img": "",
-   "resumo": ""
-  },
-  {
-   "t": "Preço do boi e do frango sobem, enquanto suíno cai",
-   "fonte": "Brasil 61",
-   "link": "https://brasil61.com/n/preco-do-boi-e-do-frango-sobem-enquanto-suino-cai-pagr266738",
-   "data": "2026-12-30T00:21:00.000Z",
-   "tema": "Mercado",
-   "img": "https://cdn.brasil61.com/rbuMiWgVC1XPGDtFAZnDRRLK?width=1200&height=630&format=webp&quality=85",
-   "resumo": "Cotações das proteínas animais acompanham pedido do Brasil para acionar Lei de Reciprocidade Econômica contra a União Europeia",
-   "prev": 2
-  },
-  {
    "t": "Exportação de Soja do Brasil Deve Fechar 2026 com Alta de 4,8%; Farelo Avança 11,7%, Diz Anec",
    "fonte": "Forbes Agro",
    "link": "https://forbes.com.br/forbes-agro/2026/12/exportacao-de-soja-do-brasil-deve-fechar-2026-com-alta-de-48-farelo-avanca-117-diz-anec/",
@@ -577,6 +568,7 @@
   }
  ],
  "erros": [
+  "Reposição: 429 https://news.google.com/rss/search?q=bezerro%20OR%20%22boi%20magro%22%20OR%20reposi%C3%A7%C3%A3o%20pre%C3%A7o%20gado%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
   "Compre Rural: 403 https://www.comprerural.com/feed/"
  ]
 }
